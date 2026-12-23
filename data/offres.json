@@ -98,6 +98,28 @@
       "angle": "Postule vite (4 jours) avec un portfolio qui mêle print, réseaux et vidéo."
     },
     {
+      "id": "jobijoba-8a40c388a17505bb",
+      "titre": "GRAPHISTE - ASSISTANT DA (F/H/X)",
+      "entreprise": "Havas",
+      "contrat": "",
+      "lieu": "Puteaux",
+      "teletravail": false,
+      "match": 72,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/56b114d4beadbaa2010463313f64f79b",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Cinema 4D",
+        "Magnific",
+        "3D",
+        "IA générative",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-19"
+    },
+    {
       "id": "jobijoba-0fa4d07356c5bd697333c42daa49b43e",
       "titre": "Social Media & Content Manager",
       "entreprise": "Léon Grosse (BTP)",
@@ -146,6 +168,78 @@
       "angle": "Envoie un portfolio de projets réalisés par toi à hr@emraude.com, avec un exemple de motion."
     },
     {
+      "id": "jobijoba-c7f3b3578fe944a6",
+      "titre": "Graphiste - Motion - Designer H/F - Mairie d'EVRY COURCOURONNES",
+      "entreprise": "Fonction publique Territoriale",
+      "contrat": "",
+      "lieu": "Évry-Courcouronnes",
+      "teletravail": false,
+      "match": 65,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/d9179252c9988461bd29179d44f7c05d",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "motion",
+      "motsTrouves": [
+        "Motion",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-18"
+    },
+    {
+      "id": "jobijoba-e59323c99a7f33e6",
+      "titre": "Motion Designer & Vidéo — Créatif, Autonome - €1.800 Par Mois - Temps Partiel",
+      "entreprise": "EXPONENS",
+      "contrat": "",
+      "lieu": "Le Pré-Saint-Gervais",
+      "teletravail": false,
+      "match": 65,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/eafb01f52dd270ff9441857e2220aef0",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "motion",
+      "motsTrouves": [
+        "Motion designer",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-16"
+    },
+    {
+      "id": "jobijoba-338c05ffb1245f1b",
+      "titre": "Motion design et montage vidéo pour les réseaux sociaux - Paris F/H",
+      "entreprise": "ALTRION",
+      "contrat": "CDI",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 65,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/5a799d46d00a74508cb9fce529709209",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "motion",
+      "motsTrouves": [
+        "Motion design",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-16"
+    },
+    {
+      "id": "jobijoba-16242a5c959fb2a7",
+      "titre": "Graphiste - Motion - Designer H/F",
+      "entreprise": "Cdg 69",
+      "contrat": "CDI",
+      "lieu": "Essonne",
+      "teletravail": false,
+      "match": 65,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/4674ab2a62b4c135b8ff4938efd671e2",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "motion",
+      "motsTrouves": [
+        "Motion",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-11"
+    },
+    {
       "id": "jobijoba-c16bb9e886bed2d0c1d020132a019d26",
       "titre": "Chargé(e) de communication",
       "entreprise": "Mairie du Mesnil-Saint-Denis",
@@ -167,36 +261,648 @@
         "Horaires variables selon les événements"
       ],
       "angle": "Propose de prendre en main les réseaux et la vidéo de la ville."
+    },
+    {
+      "id": "jobijoba-2bcd385985aa796d",
+      "titre": "Graphiste Powerpoint Bureautique (H/F) - €26 Par Heure",
+      "entreprise": "Actual",
+      "contrat": "",
+      "lieu": "Gentilly",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/008d596df0eb1ecc34bd0ffba01c44a2",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-22"
+    },
+    {
+      "id": "jobijoba-d0265a0c11cf453e",
+      "titre": "Photographe- Vidéaste- Monteur (h/f) - Fontenay-sous-Bois",
+      "entreprise": "Fonction publique Territoriale",
+      "contrat": "",
+      "lieu": "Fontenay-sous-Bois",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/bad551ae3ec901c70a5d6599a049c120",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Vidéaste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-22"
+    },
+    {
+      "id": "jobijoba-30aa9ee5dc4fa093",
+      "titre": "Vidéaste Social Media F/H",
+      "entreprise": "Reworld Media Factory",
+      "contrat": "CDI",
+      "lieu": "Boulogne-Billancourt",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/cf26418f3a0c3ee392af167f5b6a9f52",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Vidéaste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-21"
+    },
+    {
+      "id": "jobijoba-c72a9205308d7c94",
+      "titre": "Graphiste - €1.752,9 - €2.200 Par Mois - Temps Partiel",
+      "entreprise": "Global Beauty Industrie",
+      "contrat": "",
+      "lieu": "Boulogne-Billancourt",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/f48a98352fcc1ed3cb515e637be18d07",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-21"
+    },
+    {
+      "id": "jobijoba-b280a463cc9f18cc",
+      "titre": "Directeur Artistique Web Full-Stack - Marseille, Cdi - €3.000 - €5.000 Par Mois",
+      "entreprise": "Jalis",
+      "contrat": "CDI",
+      "lieu": "Le Pré-Saint-Gervais",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/277f5ac0942ec2a300c317adc56e073a",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-21"
+    },
+    {
+      "id": "jobijoba-6ec6f1d9f6115287",
+      "titre": "Directeur Artistique Label (H/F) - €2.720 Par Mois",
+      "entreprise": "Magic House",
+      "contrat": "",
+      "lieu": "Le Pré-Saint-Gervais",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/8c704f655ed641f1c29624c7b30f1358",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-21"
+    },
+    {
+      "id": "jobijoba-83aa9ca17fed4b8f",
+      "titre": "Directeur artistique",
+      "entreprise": "Ministère De La Justice",
+      "contrat": "",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/fdb028cc3c9545abe7e85dce97ec9176",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-21"
+    },
+    {
+      "id": "jobijoba-6534ef17f06c8c92",
+      "titre": "Brand Designer - €1.200 A Month",
+      "entreprise": "Greenly",
+      "contrat": "",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/df0a1703cf9cbe607cb9bb7ff8545e65",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Brand designer",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-21"
+    },
+    {
+      "id": "jobijoba-ebd492da43e8aa1f",
+      "titre": "Content Creator - €38.000 Par An",
+      "entreprise": "Horace",
+      "contrat": "",
+      "lieu": "Montrouge",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/fc675f5e1cd7de95d01b4219241231e7",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Content creator",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-21"
+    },
+    {
+      "id": "jobijoba-11e317f56d6e43cb",
+      "titre": "Vidéaste (H/F)",
+      "entreprise": "Triangle Intérim Solutions RH",
+      "contrat": "Freelance",
+      "lieu": "Cergy",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/50d77234cfccb5a82c9ee1724888c7c3",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Vidéaste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-20"
+    },
+    {
+      "id": "jobijoba-08ffc43cef7e1c97",
+      "titre": "Graphiste h/F - Alfortville",
+      "entreprise": "Fonction publique Territoriale",
+      "contrat": "",
+      "lieu": "Alfortville",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/27d271df77fda86341f5ab897d08dbfc",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-20"
+    },
+    {
+      "id": "jobijoba-3d628b9be8f39e45",
+      "titre": "Graphiste H/F",
+      "entreprise": "Beaumarly",
+      "contrat": "",
+      "lieu": "Paris 4ème",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/2d00887fb2c844228ef5e5b6c6117636",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-19"
+    },
+    {
+      "id": "jobijoba-c24c782a68603e25",
+      "titre": "PARIS MATCH - Monteur Vidéo (H/F) - CDI",
+      "entreprise": "groupe-les-echos-le-parisien",
+      "contrat": "CDI",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/5f9e96d62d2c0bc9bd6845ec4c3363d9",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Monteur vidéo",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-18"
+    },
+    {
+      "id": "jobijoba-010d5cbce3f5c42f",
+      "titre": "Photographe Vidéaste (h/f)",
+      "entreprise": "Cdg 69",
+      "contrat": "CDI",
+      "lieu": "Seine-Saint-Denis",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/81bec7c806b6ee21e6d5a9b156d3b1c5",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Vidéaste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-18"
+    },
+    {
+      "id": "jobijoba-50a4e044ddb1dca0",
+      "titre": "Graphiste (F/H) - CDD - CDD",
+      "entreprise": "Edi8",
+      "contrat": "CDD",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/a5ab0454db0cea2bf7d5b6d3a6d29fbc",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-18"
+    },
+    {
+      "id": "jobijoba-2e500ea13b87c318",
+      "titre": "Graphiste - Mairie de La VERRIERE",
+      "entreprise": "Fonction publique Territoriale",
+      "contrat": "",
+      "lieu": "La Verrière",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/ac178cc88b4487cb748bc1d44d62499f",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-18"
+    },
+    {
+      "id": "jobijoba-4cc365d71c08714e",
+      "titre": "DIRECTEUR ARTISTIQUE - SCÈNES DE GUYANCOURT",
+      "entreprise": "VILLE DE GUYANCOURT",
+      "contrat": "",
+      "lieu": "Guyancourt",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/0a3fe0bcdce88b644c1d2b386556055d",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-18"
+    },
+    {
+      "id": "jobijoba-debc5bb74854318b",
+      "titre": "Social Content Creator en CDI",
+      "entreprise": "Altavia",
+      "contrat": "CDI",
+      "lieu": "Saint-Ouen-sur-Seine",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/2d749a8ee191ff83ec1ac7a198e0ce6e",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Content creator",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-18"
+    },
+    {
+      "id": "jobijoba-ac2c45e686c158cf",
+      "titre": "Un Videaste Jri (H/F) - Region Ile De La Reunion",
+      "entreprise": "Fonction publique Territoriale",
+      "contrat": "",
+      "lieu": "Saint-Denis",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/eb74b8b2ba650eca8a400b4ad536df67",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Vidéaste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-17"
+    },
+    {
+      "id": "jobijoba-4f87df25d046f0ef",
+      "titre": "DIRECTEUR ARTISTIQUE - SCÈNES DE GUYANCOURT (h/f)",
+      "entreprise": "Cdg 69",
+      "contrat": "CDI",
+      "lieu": "Yvelines",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/a3528a76e5bd5d231a3f5d8731bc2a2c",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-17"
+    },
+    {
+      "id": "jobijoba-2c23036c0fe5a129",
+      "titre": "Assistant Directeur Artistique Luxe H/F",
+      "entreprise": "Sintel",
+      "contrat": "",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/fe9549f60e52bab0a32f7d38b39160b3",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-17"
+    },
+    {
+      "id": "jobijoba-5dd601ff3d6e0025",
+      "titre": "Vidéaste (h/f)",
+      "entreprise": "Cdg 69",
+      "contrat": "CDI",
+      "lieu": "Seine-Saint-Denis",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/989022b6214cd0604eaa83fa9eefd192",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Vidéaste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-16"
+    },
+    {
+      "id": "jobijoba-8fd6d6133b12befb",
+      "titre": "Directeur Artistique - Creative Lab (F/H)",
+      "entreprise": "Bayard",
+      "contrat": "",
+      "lieu": "Malakoff",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/9ae0b7a5c685167a9dd4af1f5d4c3aa1",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-16"
+    },
+    {
+      "id": "jobijoba-53b661191fa19871",
+      "titre": "Directrice Artistique Packaging — Ia, Typographie & Images - €30.000 - €32.000 Par An",
+      "entreprise": "Agence de publicité",
+      "contrat": "",
+      "lieu": "Montrouge",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/b095a7627622454ccaf810393304d916",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directrice artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-16"
+    },
+    {
+      "id": "jobijoba-a7afcf6fb6d260eb",
+      "titre": "Directeur Artistique - Creative Lab (F/H)",
+      "entreprise": "Entreprise non précisée",
+      "contrat": "CDI",
+      "lieu": "Malakoff",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/0d993be63637c8f3bca98f134daf1bb7",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-16"
+    },
+    {
+      "id": "jobijoba-d7b15ccdc77dffa1",
+      "titre": "Vidéaste (H/F)",
+      "entreprise": "Entreprise non précisée",
+      "contrat": "CDI",
+      "lieu": "Cergy",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/f52a85b7a8cc69a4cc76677bb43df7f9",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Vidéaste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-15"
+    },
+    {
+      "id": "jobijoba-707062e9a54b9a31",
+      "titre": "Directeur Artistique Web Full-Stack — Impact & Design - €3.000 - €5.000 Par Mois",
+      "entreprise": "Agence De Design Web",
+      "contrat": "",
+      "lieu": "Le Pré-Saint-Gervais",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/2dad6e6ea8b9f56e1d4afcfd43a37d3e",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-15"
+    },
+    {
+      "id": "jobijoba-d7c46c3b1f7cefee",
+      "titre": "Photographe- Vidéaste- Monteur (h/f)",
+      "entreprise": "Cdg 69",
+      "contrat": "CDI",
+      "lieu": "Val-de-Marne",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/bd96003efc0f3223c573310a3b1e4deb",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Vidéaste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-11"
+    },
+    {
+      "id": "jobijoba-1ffc73281e0f8f37",
+      "titre": "Community Manager & Content Creator",
+      "entreprise": "kawa-coffee",
+      "contrat": "",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/db7417ed66b25186ce2e407160de14ed",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Content creator",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-11"
+    },
+    {
+      "id": "jobijoba-e13686ae2334a398",
+      "titre": "Directeur Artistique Senior Packaging H/F - €48.000 - €50.000 Par An",
+      "entreprise": "Approach People Recruitment",
+      "contrat": "",
+      "lieu": "Montrouge",
+      "teletravail": false,
+      "match": 40,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/d7ae175dae75f1400a25ea0d95ca7520",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-22"
+    },
+    {
+      "id": "jobijoba-7774bb20f1078551",
+      "titre": "Directeur Artistique (Confirmé / Senior) - F/H",
+      "entreprise": "Havas",
+      "contrat": "",
+      "lieu": "Puteaux",
+      "teletravail": false,
+      "match": 40,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/dfc1e4ba6cc52e2a2abd4c15b3a878b6",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-20"
+    },
+    {
+      "id": "jobijoba-4a0d0e31802a63ae",
+      "titre": "DIRECTEUR ARTISTIQUE (CONFIRMÉ / SENIOR) - F/H",
+      "entreprise": "Havas Life Paris",
+      "contrat": "",
+      "lieu": "Puteaux",
+      "teletravail": false,
+      "match": 40,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/f6a918df18c8473d32e684c35ab7ce9d",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-19"
+    },
+    {
+      "id": "jobijoba-cd62a38909680e84",
+      "titre": "DIRECTEUR ARTISTIQUE (CONFIRMÉ / SENIOR) - F/H",
+      "entreprise": "Havas Health & You",
+      "contrat": "",
+      "lieu": "Puteaux",
+      "teletravail": false,
+      "match": 40,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/e986eaac5faff2a1a3ffeffc3d2c7a09",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-18"
+    },
+    {
+      "id": "jobijoba-c0d79f3fd3cc04ef",
+      "titre": "Senior Brand Designer H/F - €40.000 - €45.000 Par An",
+      "entreprise": "Dougs",
+      "contrat": "",
+      "lieu": "Gentilly",
+      "teletravail": false,
+      "match": 40,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/c62fd6abd6a520d79bdf98fdb6c5a58a",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T15:35+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Brand designer",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-15"
     }
   ],
   "tendances": [
     {
       "nom": "5 à 8 ans en stratégie social media",
-      "pct": 14
+      "pct": 2
     },
     {
       "nom": "Montage vidéo (y compris avec IA)",
-      "pct": 14
+      "pct": 2
     },
     {
       "nom": "Meta Business, Google Ads",
-      "pct": 14
+      "pct": 2
     },
     {
       "nom": "Anglais",
-      "pct": 14
+      "pct": 2
     },
     {
       "nom": "Disponible week-ends, déplacements",
-      "pct": 14
+      "pct": 2
     },
     {
       "nom": "Adobe Creative Cloud, Canva, CapCut",
-      "pct": 14
+      "pct": 2
     }
   ],
-  "conseil": "Autour de Rambouillet, ce sont surtout des postes de chargé de communication en collectivité et des social media managers qui sortent, presque tous avec de la vidéo. Commence par la Fédération Française de Cyclisme : ton passé sur le Tour de France est un argument que personne d'autre n'aura.",
-  "derniereVeille": "2026-12-23T15:25+01:00",
+  "conseil": "Nouvelle offre à saisir : « GRAPHISTE - ASSISTANT DA (F/H/X) » chez Havas (72 %). Postule aujourd'hui, tant qu'elle est fraîche.",
+  "derniereVeille": "2026-12-23T15:35+01:00",
   "sources": [
     {
       "nom": "Pages carrière",
@@ -230,8 +936,14 @@
     {
       "nom": "Adzuna",
       "statut": "bloque",
-      "raison": "Clé Adzuna absente (à ajouter dans les réglages secrets du dépôt).",
+      "raison": "Pas de clé Adzuna : source facultative, non utilisée.",
       "offres": 0
+    },
+    {
+      "nom": "Jobijoba",
+      "statut": "ok",
+      "lues": 288,
+      "offres": 39
     },
     {
       "nom": "Arbeitnow",
