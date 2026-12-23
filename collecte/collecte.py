@@ -235,6 +235,8 @@ def source_entreprises(reg, rapport):
                 lot = ATS[outil](e["slug"], e["nom"])
             except Exception:
                 continue
+            if not lot:
+                continue  # Certains outils répondent même pour une entreprise inconnue : on exige au moins une offre.
             for o in lot:
                 o["source"] = "Page carrière"
                 o["ref"] = f"{outil}-{e['slug']}-{o['ref']}"
@@ -493,7 +495,7 @@ def main():
             s["entreprises"] = rapport.get("entreprises_trouvees", [])
     if rapport.get("entreprises_introuvables"):
         sources.append({"nom": "Pages carrière non trouvées", "statut": "bloque",
-                        "raison": "Outil de recrutement inconnu : " + ", ".join(rapport["entreprises_introuvables"])})
+                        "raison": "Aucune offre lisible pour le moment : " + ", ".join(rapport["entreprises_introuvables"])})
 
     garder = MAINTENANT - timedelta(days=reg["garder_jours"])
     offres = [o for o in existantes.values() if (date_iso(o.get("publiee") or o.get("reperee")) or MAINTENANT) >= garder]

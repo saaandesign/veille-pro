@@ -28,7 +28,7 @@ Tout se règle dans [`reglages.json`](reglages.json), modifiable directement sur
 - `cercle1`, `cercle2`, `cercle3` : les intitulés recherchés, du plus proche au plus large ;
 - `outils` et `mots_ia` : ce qui fait monter la note ;
 - `exclure_titre` et `exclure_entreprise` : ce qui élimine une offre ;
-- `entreprises` : la liste des pages carrière à surveiller. Le robot trouve seul l'outil de recrutement de chaque entreprise (Lever, Greenhouse, Ashby, Recruitee, SmartRecruiters, Workable). Celles qu'il ne trouve pas sont listées dans l'app, à la source « Pages carrière non trouvées ». On peut alors corriger `slug` (le nom de l'entreprise dans l'adresse de sa page carrière) ou retirer l'entreprise ;
+- `entreprises` : la liste des pages carrière à surveiller. Le robot trouve seul l'outil de recrutement de chaque entreprise (Lever, Greenhouse, Ashby, Recruitee, SmartRecruiters, Workable). Celles où il ne trouve aucune offre sont listées dans l'app, à la source « Pages carrière non trouvées » (soit elles ne recrutent pas en ce moment, soit leur adresse est différente). On peut alors corriger `slug` (le nom de l'entreprise dans l'adresse de sa page carrière) ou retirer l'entreprise ;
 - `alerte` : la note minimale et l'ancienneté maximale pour recevoir une alerte.
 
 Les mots-clés envoyés depuis le profil de l'app sont aussi pris en compte.
