@@ -30,7 +30,7 @@
   ],
 
   "exclure_titre": [
-    "stage", "stagiaire", "intern", "internship", "alternance", "alternant", "alternante", "apprenti",
+    "stage", "stagiaire", "intern", "bénévolat", "bénévole", "volunteer", "internship", "alternance", "alternant", "alternante", "apprenti",
     "apprentissage", "work-study", "work study", "v.i.e", "volontariat international", "werkstudent", "working student",
     "bachelor", "école", "ecole", "formation", "formateur", "formatrice", "enseignant", "professeur",
     "coordinateur pédagogique", "coordinatrice pédagogique", "ux designer", "ui designer", "product designer",
@@ -57,6 +57,12 @@
     ],
     "mots_teletravail": ["remote", "télétravail", "teletravail", "full remote", "100% remote", "anywhere", "à distance"]
   },
+
+  "jobijoba_metiers": [
+    "Motion designer", "Motion design", "Graphiste motion designer", "Monteur video", "Videaste",
+    "Graphiste", "Directeur artistique", "Brand designer", "Content creator", "Designer graphique"
+  ],
+  "jobijoba_regions": ["Ile-de-France"],
 
   "adzuna_mots": "motion motiondesign graphiste vidéaste videaste monteur designer créatif creatif IA AI artistique brand content vidéo video",
 
