@@ -1,5 +1,5 @@
 {
-  "miseAJour": "2026-12-14",
+  "miseAJour": "2026-12-23",
   "exemple": false,
   "offres": [
     {
@@ -98,31 +98,6 @@
       "angle": "Postule vite (4 jours) avec un portfolio qui mêle print, réseaux et vidéo."
     },
     {
-      "id": "caese-chargee-communication-360",
-      "titre": "Chargé(e) de communication 360",
-      "entreprise": "Agglomération de l'Étampois Sud-Essonne",
-      "contrat": "Fonction publique ou contrat 1 an renouvelable",
-      "lieu": "Étampes (91), 17 km de Dourdan",
-      "teletravail": false,
-      "publiee": "2026-11-24",
-      "match": 70,
-      "lien": "https://choisirleservicepublic.gouv.fr/offre-emploi/O091261124000026/",
-      "pourquoi": "Le poste le plus proche de Dourdan : réseaux sociaux, reportages photo et idéalement montage vidéo. Candidature jusqu'au 23 janvier 2027, prise de poste le 1er février.",
-      "missions": [
-        "Rédiger pour le magazine, le site et les réseaux",
-        "Reportages et photos",
-        "Contenus numériques",
-        "Événements ponctuels"
-      ],
-      "attendus": [
-        "Licence ou master en communication",
-        "Rédaction",
-        "Réseaux sociaux et CMS",
-        "Photo, montage vidéo apprécié"
-      ],
-      "angle": "Mets en avant la photo et le montage vidéo, rares chez les candidats en collectivité."
-    },
-    {
       "id": "jobijoba-0fa4d07356c5bd697333c42daa49b43e",
       "titre": "Social Media & Content Manager",
       "entreprise": "Léon Grosse (BTP)",
@@ -171,25 +146,6 @@
       "angle": "Envoie un portfolio de projets réalisés par toi à hr@emraude.com, avec un exemple de motion."
     },
     {
-      "id": "jobijoba-0c02c6881d9b4a906d1a9b61fe97b949",
-      "titre": "Graphiste",
-      "entreprise": "Université Paris-Saclay",
-      "contrat": "CDD",
-      "lieu": "Gif-sur-Yvette (91), 21 km de Dourdan",
-      "teletravail": false,
-      "publiee": "2026-11-27",
-      "match": 66,
-      "lien": "https://www.jobijoba.com/fr/redirect/offer/54/0c02c6881d9b4a906d1a9b61fe97b949",
-      "pourquoi": "Graphisme pur à 20 minutes de Dourdan. Fiche non lisible automatiquement : à vérifier en ouvrant le lien.",
-      "missions": [
-        "Création graphique pour l'université"
-      ],
-      "attendus": [
-        "Suite Adobe (à confirmer)"
-      ],
-      "angle": "Postule vite, l'annonce a 17 jours."
-    },
-    {
       "id": "jobijoba-c16bb9e886bed2d0c1d020132a019d26",
       "titre": "Chargé(e) de communication",
       "entreprise": "Mairie du Mesnil-Saint-Denis",
@@ -211,124 +167,78 @@
         "Horaires variables selon les événements"
       ],
       "angle": "Propose de prendre en main les réseaux et la vidéo de la ville."
-    },
-    {
-      "id": "jobijoba-f01f79f7e2407b309ff4b4ad11fb9a85",
-      "titre": "Responsable communication",
-      "entreprise": "CRMA Aero Repair (groupe Air France-KLM)",
-      "contrat": "CDI",
-      "lieu": "Élancourt (78), 16 km de Rambouillet",
-      "teletravail": false,
-      "publiee": "2026-11-26",
-      "match": 60,
-      "lien": "https://www.jobijoba.com/fr/annonce/54/f01f79f7e2407b309ff4b4ad11fb9a85",
-      "pourquoi": "CDI à 40 k€, avec les 70 ans de l'entreprise à organiser. Plus stratégie et management que création, Bac+5 et anglais courant demandés.",
-      "missions": [
-        "Piloter la communication interne et externe",
-        "Organiser les 70 ans de CRMA",
-        "Site, réseaux, événements",
-        "Encadrer alternants et stagiaires"
-      ],
-      "attendus": [
-        "Bac+5 communication",
-        "Logiciels de création graphique",
-        "Gestion de budget",
-        "Anglais courant"
-      ],
-      "angle": "Vends un anniversaire d'entreprise en vidéo et en contenus : c'est concret et dans tes cordes."
     }
   ],
   "tendances": [
     {
-      "nom": "Réseaux sociaux",
-      "pct": 90
+      "nom": "5 à 8 ans en stratégie social media",
+      "pct": 14
     },
     {
-      "nom": "Montage vidéo",
-      "pct": 50
+      "nom": "Montage vidéo (y compris avec IA)",
+      "pct": 14
     },
     {
-      "nom": "Suite Adobe / Canva",
-      "pct": 40
-    },
-    {
-      "nom": "Suivi des KPI",
-      "pct": 40
+      "nom": "Meta Business, Google Ads",
+      "pct": 14
     },
     {
       "nom": "Anglais",
-      "pct": 40
+      "pct": 14
     },
     {
-      "nom": "Événementiel",
-      "pct": 40
+      "nom": "Disponible week-ends, déplacements",
+      "pct": 14
+    },
+    {
+      "nom": "Adobe Creative Cloud, Canva, CapCut",
+      "pct": 14
     }
   ],
   "conseil": "Autour de Rambouillet, ce sont surtout des postes de chargé de communication en collectivité et des social media managers qui sortent, presque tous avec de la vidéo. Commence par la Fédération Française de Cyclisme : ton passé sur le Tour de France est un argument que personne d'autre n'aura.",
-  "derniereVeille": "2026-12-14T15:20:00+01:00",
+  "derniereVeille": "2026-12-23T15:25+01:00",
   "sources": [
     {
-      "nom": "Jobijoba",
+      "nom": "Pages carrière",
       "statut": "ok",
-      "offres": 8,
-      "motsCles": [
-        "communication",
-        "graphiste",
-        "community manager",
-        "content manager",
-        "chef de projet digital",
-        "motion designer",
-        "vidéaste",
-        "directeur artistique",
-        "designer"
-      ],
-      "raison": "Rayon 30 km autour de Rambouillet et de Dourdan (paramètre perimeter=30). Les liens « redirect/offer » restent bloqués par l'anti-robot."
-    },
-    {
-      "nom": "Choisir le service public",
-      "statut": "ok",
-      "offres": 1,
-      "motsCles": [
-        "chargé de communication",
-        "social media manager",
-        "graphiste"
-      ],
-      "raison": "Fiches lisibles via moteur de recherche ; la page de recherche du site refuse la lecture. La date se lit dans la référence (ex. O091261124… = 24/11/2026)."
-    },
-    {
-      "nom": "RemoteFR",
-      "statut": "ok",
-      "offres": 1,
-      "motsCles": [
-        "marketing",
-        "design"
-      ],
-      "raison": "Offres 100 % télétravail lisibles, avec date ; peu d'offres en France."
-    },
-    {
-      "nom": "Welcome to the Jungle",
-      "statut": "ok",
+      "lues": 739,
       "offres": 0,
-      "motsCles": [
-        "social media manager télétravail"
-      ],
-      "raison": "Page métier « télétravail » introuvable (404)."
+      "entreprises": [
+        "Jellyfish (ashby)",
+        "Homa (workable)",
+        "Photoroom (ashby)",
+        "Artefact (greenhouse)",
+        "Alan (ashby)",
+        "Dailymotion (smartrecruiters)",
+        "Back Market (ashby)",
+        "Qonto (ashby)",
+        "Doctolib (ashby)",
+        "Ledger (ashby)",
+        "Swile (lever)",
+        "BlaBlaCar (lever)",
+        "Contentsquare (lever)",
+        "Vestiaire Collective (lever)",
+        "Malt (lever)",
+        "Pigment (lever)",
+        "Hugging Face (workable)",
+        "Dust (ashby)",
+        "H Company (ashby)",
+        "Nabla (ashby)",
+        "Poolside (ashby)"
+      ]
     },
     {
-      "nom": "Indeed",
+      "nom": "Adzuna",
       "statut": "bloque",
-      "offres": 0,
-      "motsCles": [
-        "full remote social media"
-      ],
-      "raison": "Lecture refusée par le site."
+      "raison": "Clé Adzuna absente (à ajouter dans les réglages secrets du dépôt).",
+      "offres": 0
     },
     {
-      "nom": "HelloWork, LinkedIn, APEC, Cadremploi, France Travail",
-      "statut": "bloque",
-      "offres": 0,
-      "motsCles": [],
-      "raison": "Non relancés : bloqués lors des veilles précédentes."
+      "nom": "Arbeitnow",
+      "statut": "ok",
+      "lues": 900,
+      "offres": 0
     }
-  ]
+  ],
+  "motsClesProfil": []
 }
