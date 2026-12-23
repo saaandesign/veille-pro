@@ -785,6 +785,96 @@
       "publiee": "2026-12-11"
     },
     {
+      "id": "arbeitnow-fb7e2f663694be5a",
+      "titre": "Content Creator – Gastronomie & Univers du Luxe Premium (F/H)",
+      "entreprise": "CULINARY AGENCY",
+      "contrat": "CDI",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.arbeitnow.fr/jobs/companies/culinary-agency/content-creator-gastronomie-univers-du-luxe-premium-f-h-paris-344418",
+      "source": "Arbeitnow",
+      "reperee": "2026-12-23T21:33+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Content creator",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-23"
+    },
+    {
+      "id": "jobijoba-5184f19e08ef1474",
+      "titre": "graphiste",
+      "entreprise": "Cdg 69",
+      "contrat": "CDI",
+      "lieu": "Essonne",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/221244657a649d752f6368cd2cf47b13",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T21:33+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-23"
+    },
+    {
+      "id": "jobijoba-4f45b077b24cf39d",
+      "titre": "graphiste",
+      "entreprise": "Mairie de JUVISY-SUR-ORGE",
+      "contrat": "CDI",
+      "lieu": "Juvisy-sur-Orge",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/05dd052f8d5266c817f2e8ab2238d0e0",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T21:33+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-23"
+    },
+    {
+      "id": "jobijoba-8560a99c13d6ed5c",
+      "titre": "Graphiste H/F",
+      "entreprise": "Groupe Beaumarly",
+      "contrat": "CDI",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/0158f3b68fbe2bac5cd2f4b46715a7fb",
+      "source": "Jobijoba",
+      "reperee": "2026-12-23T21:33+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-18"
+    },
+    {
+      "id": "pagecarriere-d3087d24d63f701a",
+      "titre": "Senior Visual Designer (x/f/m)",
+      "entreprise": "Doctolib",
+      "contrat": "Freelance",
+      "lieu": "Paris",
+      "teletravail": true,
+      "match": 45,
+      "lien": "https://jobs.ashbyhq.com/doctolib/1dee3cce-d2c0-404c-a190-2b98aafd964c",
+      "source": "Page carrière",
+      "reperee": "2026-12-23T21:33+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Visual designer",
+        "Télétravail"
+      ],
+      "publiee": "2026-12-16"
+    },
+    {
       "id": "jobijoba-e13686ae2334a398",
       "titre": "Directeur Artistique Senior Packaging H/F - €48.000 - €50.000 Par An",
       "entreprise": "Approach People Recruitment",
@@ -901,14 +991,14 @@
       "pct": 2
     }
   ],
-  "conseil": "Nouvelle offre à saisir : « GRAPHISTE - ASSISTANT DA (F/H/X) » chez Havas (72 %). Postule aujourd'hui, tant qu'elle est fraîche.",
-  "derniereVeille": "2026-12-23T15:35+01:00",
+  "conseil": "Nouvelle offre à saisir : « Content Creator – Gastronomie & Univers du Luxe Premium (F/H) » chez CULINARY AGENCY (50 %). Postule aujourd'hui, tant qu'elle est fraîche.",
+  "derniereVeille": "2026-12-23T21:33+01:00",
   "sources": [
     {
       "nom": "Pages carrière",
       "statut": "ok",
-      "lues": 739,
-      "offres": 0,
+      "lues": 742,
+      "offres": 1,
       "entreprises": [
         "Jellyfish (ashby)",
         "Homa (workable)",
@@ -942,14 +1032,14 @@
     {
       "nom": "Jobijoba",
       "statut": "ok",
-      "lues": 288,
-      "offres": 39
+      "lues": 290,
+      "offres": 3
     },
     {
       "nom": "Arbeitnow",
       "statut": "ok",
       "lues": 900,
-      "offres": 0
+      "offres": 1
     }
   ],
   "motsClesProfil": []
