@@ -1,19 +1,21 @@
-import urllib.request, re, sys
+import urllib.request, re
 UA="VeillePro/1.0 (veille personnelle d'offres d'emploi)"
 def get(u):
     try:
         r=urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":UA,"Accept":"text/html"}),timeout=25)
-        return r.status, r.read().decode("utf-8","replace")
+        return r.status, r.geturl(), r.read().decode("utf-8","replace")
     except Exception as e:
-        return str(e), ""
-for u in ["https://www.jobijoba.com/robots.txt","https://www.hellowork.com/robots.txt"]:
-    s,t=get(u); print("=====",u,s); print(t[:2500])
-for u in ["https://www.jobijoba.com/fr/query/?what=motion+designer&where=Paris&where_type=city&perimeter=30",
-          "https://www.hellowork.com/fr-fr/emploi/metier_motion-designer-ville_paris-75000.html"]:
-    s,t=get(u); print("=====",u,s,len(t))
-    print("ld+json:", len(re.findall(r'application/ld\+json',t)))
-    i=t.find("otion"); 
-    links=re.findall(r'href="([^"]*(?:annonce|emplois)/[^"]+)"',t)[:8]; print("liens:",links)
-    for m in re.finditer(r'<script[^>]+ld\+json[^>]*>(.{0,1500})',t,re.S): print("LD:",m.group(1)[:1500]); break
-    j=t.find(links[0]) if links else -1
-    print("CONTEXTE:", re.sub(r"\s+"," ",t[max(0,j-1500):j+1500]) if j>0 else "")
+        return str(e), u, ""
+for u in ["https://fr.jooble.org/robots.txt","https://ixdf.org/robots.txt"]:
+    s,_,t=get(u); print("=====",u,s); print(t[:1500])
+for u in ["https://www.jobijoba.com/fr/emploi/Motion+designer/Ile-de-France",
+          "https://www.jobijoba.com/fr/emploi/Motion+designer/Paris",
+          "https://www.jobijoba.com/fr/emploi/Motion+designer",
+          "https://fr.jooble.org/emploi-motion-designer/Paris",
+          "https://ixdf.org/jobs?q=motion+designer&location=Paris"]:
+    s,f,t=get(u); print("=====",u,s,f,len(t))
+    titres=re.findall(r'offer-header-title">\s*([^<]+)',t)[:10]; print("titres jobijoba:",titres)
+    dates=re.findall(r'publication_date">\s*([^<]+)',t)[:10]; print("dates:",dates)
+    print("annonces:",len(re.findall(r'/fr/annonce/',t)), "| ld:",len(re.findall('ld\\+json',t)))
+    if "jooble" in u or "ixdf" in u:
+        print(re.sub(r"\s+"," ",re.sub(r"<script.*?</script>|<style.*?</style>","",t,flags=re.S))[:3000])
