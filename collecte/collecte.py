@@ -303,7 +303,8 @@ def source_entreprises(reg, rapport):
                     o["ref"] = f"wttj-{o['ref']}"
                 offres += lot
                 trouvees.append(f"{e['nom']} (Welcome to the Jungle)")
-            except Exception:
+            except Exception as err:
+                rapport.setdefault("erreurs_wttj", []).append(f"{e['nom']} : {type(err).__name__} {str(err)[:80]}")
                 introuvables.append(e["nom"])
     rapport["entreprises_trouvees"] = trouvees
     rapport["entreprises_introuvables"] = introuvables
@@ -588,6 +589,7 @@ def main():
         print(f"   {o['match']:3d} % {o['titre']} · {o['entreprise']} · {o['lieu']} · {o.get('publiee', '?')} · {o['source']}")
     if essai:
         print("Entreprises trouvées :", ", ".join(rapport.get("entreprises_trouvees", [])))
+        print("Welcome to the Jungle :", " | ".join(rapport.get("erreurs_wttj", [])[:6]))
         print("Offres au titre proche du profil, avant les filtres de zone et de date :")
         vus = 0
         for o in brutes:
