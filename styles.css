@@ -232,3 +232,34 @@ body.locked { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   .daruma .look, .daruma .blink { animation: none; }
 }
+
+/* ---------- Prospection ---------- */
+.week { margin: 14px 0 6px; padding: 16px; border-radius: 14px; background: var(--card); }
+.week-h { display: flex; align-items: baseline; gap: 10px; }
+.week-h b { font-family: var(--f-title); font-weight: 300; font-size: 28px; color: var(--red); font-variant-numeric: tabular-nums; }
+.week-h span { color: var(--muted); font-size: 13px; }
+.week-dots { display: flex; gap: 6px; margin-top: 10px; }
+.week-dots i { flex: 1; height: 4px; border-radius: 4px; background: var(--line); }
+.week-dots i.on { background: var(--red); }
+.chip .n { opacity: .6; font-variant-numeric: tabular-nums; }
+.offer.prosp { grid-template-columns: 1fr; }
+.niv { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; font-weight: 500; color: var(--muted); }
+.niv.reve { color: var(--red); }
+.niv.sur { color: var(--paper); }
+.btn.add { margin-top: 18px; width: 100%; }
+.why.due { border: 1px solid var(--red); }
+.why.due b { font-weight: 500; }
+.pform { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+.pform input, .pform textarea, .pform select { width: 100%; font: inherit; font-size: 15px; color: var(--paper); background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.pform select option { color: var(--ink); }
+.pform textarea { resize: vertical; }
+.pform :focus { outline: 2px solid var(--red); outline-offset: 1px; }
+.tpl { padding: 12px 0; border-bottom: 1px solid var(--line); display: flex; flex-direction: column; gap: 6px; }
+.tpl b { font-family: var(--f-title); font-weight: 400; }
+.tpl-row { display: flex; gap: 8px; }
+.tpl-row .btn { flex: 1; text-align: center; text-decoration: none; }
+.tab[data-badge]:not([data-badge=""])::before {
+  content: attr(data-badge); position: absolute; top: 8px; right: calc(50% - 44px); min-width: 16px; height: 16px; padding: 0 4px;
+  border-radius: 999px; background: var(--red); color: var(--paper); font-size: 10px; font-weight: 500; line-height: 16px; text-align: center;
+}
+.tab { font-size: 13px; }

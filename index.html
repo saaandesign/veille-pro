@@ -72,6 +72,15 @@
     <div id="stages"></div>
   </section>
 
+  <section class="view" id="v-prosp" hidden>
+    <h2>Prospection</h2>
+    <p class="lead">Candidatures spontanées : 5 entreprises bien choisies par semaine, avec une preuve faite pour elles.</p>
+    <div class="week" id="pWeek"></div>
+    <div class="sort" id="pFiltres" role="group" aria-label="Filtrer les entreprises"></div>
+    <div id="pList"></div>
+    <button class="btn ghost add" id="pAdd">Ajouter une entreprise</button>
+  </section>
+
   <section class="view" id="v-trend" hidden>
     <h2>Tendances</h2>
     <p class="lead" id="trendLead">Ce que les recruteurs demandent en ce moment.</p>
@@ -88,6 +97,7 @@
 <nav class="nav"><div class="tabs" role="tablist">
   <button class="tab" role="tab" aria-selected="true" data-v="v-offres">Offres</button>
   <button class="tab" role="tab" aria-selected="false" data-v="v-cand">Candidatures</button>
+  <button class="tab" role="tab" aria-selected="false" data-v="v-prosp">Prospection</button>
   <button class="tab" role="tab" aria-selected="false" data-v="v-trend">Tendances</button>
 </div></nav>
 
@@ -99,6 +109,7 @@
     <input class="p-name" id="pNom" placeholder="Prénom Nom" autocomplete="name">
     <div class="field"><label for="pLieu">Localisation</label><input id="pLieu" placeholder="Ex. Rambouillet, ou 100 % télétravail" autocomplete="address-level2"></div>
     <div class="field"><label for="pLinkedin">Profil LinkedIn</label><input id="pLinkedin" type="url" inputmode="url" placeholder="https://www.linkedin.com/in/…"></div>
+    <div class="field"><label for="pShowreel">Lien du showreel</label><input id="pShowreel" type="url" inputmode="url" placeholder="https://vimeo.com/…"><p class="hint">Ajouté tout seul dans les messages de prospection.</p></div>
     <div class="field">
       <label for="pKeyInput">Mots-clés de recherche</label>
       <div class="key-row"><input id="pKeyInput" placeholder="Ex. brand designer, motion" enterkeyhint="done"><button class="btn small" id="pKeyAdd">Ajouter</button></div>
@@ -117,5 +128,6 @@
 <div class="sheet-bg" id="sheetBg" hidden><div class="sheet" role="dialog" aria-modal="true" id="sheet"></div></div>
 
 <script src="app.js"></script>
+<script src="prospection.js"></script>
 </body>
 </html>
