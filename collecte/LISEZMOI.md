@@ -33,6 +33,8 @@ Tout se règle dans [`reglages.json`](reglages.json), modifiable directement sur
 
 Les mots-clés envoyés depuis le profil de l'app sont aussi pris en compte.
 
+Bon à savoir : les petits studios et agences de la liste de prospection spontanée (Barrage, Supermint, Gorille, Bengale…) ne publient pas leurs offres dans un outil lisible par un robot, et Welcome to the Jungle refuse la lecture automatique. Ils sont donc suivis par la prospection spontanée, et leurs annonces remontent quand même via Adzuna quand elles sont diffusées sur les sites d'emploi.
+
 ## La clé Adzuna
 
 Adzuna rassemble des milliers de sites d'emploi français. Sa clé est gratuite pour une recherche personnelle :

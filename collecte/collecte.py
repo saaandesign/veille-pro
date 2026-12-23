@@ -100,12 +100,6 @@ def lire_json(url, entetes=None, essais=2):
     raise derniere
 
 
-def lire_texte(url):
-    req = urllib.request.Request(url, headers={"User-Agent": AGENT, "Accept": "text/html"})
-    with urllib.request.urlopen(req, timeout=25) as r:
-        return r.read().decode("utf-8", "replace")
-
-
 # ---------------------------------------------------------------- sources
 # Chaque source renvoie une liste d'offres « brutes » au même format :
 # {titre, entreprise, lieu, teletravail, contrat, publiee(datetime|None), lien, texte, source, ref}
@@ -226,52 +220,6 @@ def ats_workable(slug, nom):
     } for o in data.get("jobs", [])]
 
 
-def offre_jsonld(page):
-    """Lit la fiche structurée (JobPosting) d'une page d'offre, si elle existe."""
-    for bloc in re.findall(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', page, re.S):
-        try:
-            d = json.loads(bloc)
-        except json.JSONDecodeError:
-            continue
-        for x in d if isinstance(d, list) else d.get("@graph", [d]):
-            if isinstance(x, dict) and x.get("@type") == "JobPosting":
-                return x
-    return {}
-
-
-def wttj(slug, nom, reg):
-    """Page « offres » d'une entreprise sur Welcome to the Jungle. Les fiches ne sont lues que si l'intitulé colle au profil."""
-    base = "https://www.welcometothejungle.com"
-    page = lire_texte(f"{base}/fr/companies/{slug}/jobs")
-    liens = dict.fromkeys(re.findall(rf'href="(/fr/companies/{re.escape(slug)}/jobs/[a-z0-9_\-]+)"', page))
-    mots = reg["cercle1"] + reg["cercle2"] + reg["cercle3"]
-    offres = []
-    for lien in liens:
-        brut = lien.rsplit("/", 1)[-1]
-        titre = re.sub(r"_[a-z\-]+$", "", brut).replace("-", " ")
-        if not premier(normal(titre), mots):
-            offres.append({"titre": titre, "entreprise": nom, "lieu": "", "teletravail": None, "contrat": "",
-                           "publiee": None, "lien": base + lien, "texte": "", "ref": brut})
-            continue
-        time.sleep(1)
-        try:
-            j = offre_jsonld(lire_texte(base + lien))
-        except Exception:
-            j = {}
-        lieux = j.get("jobLocation") or []
-        lieux = lieux if isinstance(lieux, list) else [lieux]
-        ville = ", ".join(filter(None, [((l.get("address") or {}).get("addressLocality") or "") for l in lieux if isinstance(l, dict)]))
-        offres.append({
-            "titre": html.unescape(j.get("title") or titre), "entreprise": nom, "lieu": ville or brut.rsplit("_", 1)[-1],
-            "teletravail": (j.get("jobLocationType") == "TELECOMMUTE") or None,
-            "contrat": " ".join(j["employmentType"]) if isinstance(j.get("employmentType"), list) else (j.get("employmentType") or ""),
-            "publiee": date_iso(j.get("datePosted")), "lien": base + lien, "texte": nettoyer_html(j.get("description", "")), "ref": brut,
-        })
-    if not liens:
-        raise ValueError("aucune offre")
-    return offres
-
-
 ATS = {
     "lever": ats_lever, "greenhouse": ats_greenhouse, "ashby": ats_ashby,
     "recruitee": ats_recruitee, "smartrecruiters": ats_smartrecruiters, "workable": ats_workable,
@@ -296,16 +244,7 @@ def source_entreprises(reg, rapport):
             trouvees.append(f"{e['nom']} ({outil})")
             break
         else:
-            try:
-                lot = wttj(e.get("wttj") or e["slug"], e["nom"], reg)
-                for o in lot:
-                    o["source"] = "Page carrière"
-                    o["ref"] = f"wttj-{o['ref']}"
-                offres += lot
-                trouvees.append(f"{e['nom']} (Welcome to the Jungle)")
-            except Exception as err:
-                rapport.setdefault("erreurs_wttj", []).append(f"{e['nom']} : {type(err).__name__} {str(err)[:80]}")
-                introuvables.append(e["nom"])
+            introuvables.append(e["nom"])
     rapport["entreprises_trouvees"] = trouvees
     rapport["entreprises_introuvables"] = introuvables
     return offres
@@ -589,7 +528,6 @@ def main():
         print(f"   {o['match']:3d} % {o['titre']} · {o['entreprise']} · {o['lieu']} · {o.get('publiee', '?')} · {o['source']}")
     if essai:
         print("Entreprises trouvées :", ", ".join(rapport.get("entreprises_trouvees", [])))
-        print("Welcome to the Jungle :", " | ".join(rapport.get("erreurs_wttj", [])[:6]))
         print("Offres au titre proche du profil, avant les filtres de zone et de date :")
         vus = 0
         for o in brutes:
