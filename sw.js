@@ -1,7 +1,7 @@
 // Service worker : permet d'ouvrir l'app même sans réseau.
 // Les fichiers de l'app sont gardés en cache ; la veille (data/offres.json) est toujours
 // demandée en ligne d'abord, et la dernière version connue sert de secours hors ligne.
-const CACHE = "veille-pro-v4";
+const CACHE = "veille-pro-v5";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "data/offres.json",
   "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
 
@@ -28,8 +28,8 @@ self.addEventListener("fetch", (e) => {
   if (sameOrigin && (url.pathname.includes("/data/") || req.mode === "navigate" || url.pathname.endsWith(".js") || url.pathname.endsWith(".css"))) {
     e.respondWith(
       fetch(req).then((res) => {
-        const copy = res.clone();
-        caches.open(CACHE).then((c) => c.put(req, copy));
+        // On ne garde en secours que les réponses valides (jamais une page d'erreur).
+        if (res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); }
         return res;
       }).catch(() => caches.match(req).then((r) => r || caches.match("index.html")))
     );
@@ -39,8 +39,7 @@ self.addEventListener("fetch", (e) => {
   // Cache d'abord pour les icônes et les polices.
   e.respondWith(
     caches.match(req).then((hit) => hit || fetch(req).then((res) => {
-      const copy = res.clone();
-      caches.open(CACHE).then((c) => c.put(req, copy));
+      if (res.ok || res.type === "opaque") { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); }
       return res;
     }))
   );

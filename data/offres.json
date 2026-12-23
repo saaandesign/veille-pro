@@ -1,688 +1,334 @@
 {
-  "miseAJour": "2026-11-11",
+  "miseAJour": "2026-12-14",
   "exemple": false,
   "offres": [
     {
-      "id": "jobijoba-53c47ff0337604b9f9c4ee190f13e69d",
-      "titre": "Monteur vidéo / motion designer (freelance)",
-      "entreprise": "Média audiovisuel public (via Collective.work)",
-      "contrat": "Freelance",
-      "lieu": "Paris",
+      "id": "jobijoba-912b7b6d3f52dceb55f20956fe550d35",
+      "titre": "Digital & Content Manager",
+      "entreprise": "Fédération Française de Cyclisme",
+      "contrat": "Non précisé",
+      "lieu": "Montigny-le-Bretonneux (78), 20 km de Rambouillet",
       "teletravail": false,
-      "publiee": "2026-11-11",
-      "match": 88,
-      "lien": "https://www.jobijoba.com/fr/annonce/54/53c47ff0337604b9f9c4ee190f13e69d",
-      "pourquoi": "Publiée ce matin : montage d'actu pour les réseaux, motion et tournage au smartphone pour un média public. Ton passé broadcast et ton travail social media collent parfaitement. 350 € par jour, 3 mois renouvelables dès le 30 novembre, sur place à 90 %.",
-      "missions": [
-        "Monter et finaliser des vidéos d'actualité pour les réseaux",
-        "Créer des animations en motion design",
-        "Faire les miniatures et les carrousels",
-        "Tourner au smartphone"
-      ],
-      "attendus": [
-        "Montage vidéo",
-        "Motion design",
-        "Formats courts (Reels, TikTok)",
-        "2 ans d'expérience",
-        "Français écrit parfait"
-      ],
-      "angle": "Postule aujourd'hui avec 2 vidéos d'actu courtes montées par toi et rappelle tes années broadcast (Roland-Garros, TF1, Tour de France)."
-    },
-    {
-      "id": "jobijoba-b0247ed5ddf6cdf09fad9258744b1ef1",
-      "titre": "DA vidéo / vidéo IA / motion designer",
-      "entreprise": "CHERRY (groupe Amalthea)",
-      "contrat": "CDI",
-      "lieu": "Paris 8e",
-      "teletravail": true,
-      "publiee": "2026-11-05",
+      "publiee": "2026-12-05",
       "match": 86,
-      "lien": "https://www.jobijoba.com/fr/annonce/54/b0247ed5ddf6cdf09fad9258744b1ef1",
-      "pourquoi": "Le poste réunit direction artistique, montage, motion et IA : c'est ton profil couteau suisse. 35 à 40 k€, télétravail possible après l'intégration.",
+      "lien": "https://www.jobijoba.com/fr/annonce/54/912b7b6d3f52dceb55f20956fe550d35",
+      "pourquoi": "Social media dans le sport, avec un studio et une web TV à gérer : c'est ta famille n°3 et ton passé broadcast sur le Tour de France parle directement au cyclisme. Seul frein : 5 à 8 ans de pilotage social media demandés.",
       "missions": [
-        "Imaginer les concepts et assurer la direction artistique",
-        "Faire les storyboards",
-        "Monter et animer des vidéos pensées pour les réseaux",
-        "Utiliser les outils d'IA en création"
+        "Définir la ligne éditoriale des réseaux de la FFC (équipe de France, événements)",
+        "Créer du contenu et lancer des campagnes social media et display",
+        "Gérer le studio et la web TV",
+        "Encadrer stagiaires, alternants et prestataires"
       ],
       "attendus": [
-        "After Effects",
-        "Premiere Pro",
-        "DaVinci Resolve",
-        "Montage vidéo",
-        "Motion design",
-        "IA générative",
-        "Portfolio ou bande démo"
-      ],
-      "angle": "Envoie une bande démo d'une minute qui mélange tes montages, ton motion et un projet fait avec Magnific ou une autre IA."
-    },
-    {
-      "id": "wttj-france-medias-monde-graphiste-motion-designer",
-      "titre": "Graphiste - motion designer",
-      "entreprise": "France Médias Monde (France 24, RFI)",
-      "contrat": "CDI",
-      "lieu": "Issy-les-Moulineaux (92)",
-      "teletravail": true,
-      "publiee": "2026-11-03",
-      "match": 84,
-      "lien": "https://www.welcometothejungle.com/fr/companies/france-medias-monde/jobs/graphiste-motion-designer-h-f_issy-les-moulineaux",
-      "pourquoi": "Habillage d'antenne et direction artistique pour des chaînes d'info : ton passé d'opérateur broadcast est un vrai plus. 40 à 45 k€, 3 à 5 ans demandés.",
-      "missions": [
-        "Diriger les projets graphiques du groupe",
-        "Garder un habillage d'antenne cohérent entre les chaînes",
-        "Faire respecter les chartes graphiques",
-        "Relire le travail des graphistes, motion designers et prestataires"
-      ],
-      "attendus": [
-        "Suite Adobe",
-        "After Effects",
-        "Premiere Pro",
-        "Motion design",
-        "Typographie",
-        "3 ans d'expérience"
-      ],
-      "angle": "Mets en avant que tu connais la télé de l'intérieur (régie, direct) et montre un habillage ou une charte que tu as déclinée en animation."
-    },
-    {
-      "id": "hellowork-84736484",
-      "titre": "Social Media & Content Coordinator",
-      "entreprise": "RESEE",
-      "contrat": "CDI",
-      "lieu": "Paris",
-      "teletravail": false,
-      "publiee": "2026-10-23",
-      "match": 76,
-      "lien": "https://www.hellowork.com/fr-fr/emplois/84736484.html",
-      "pourquoi": "Tout y est : Reels, visuels, shootings. Le poste est un peu en dessous de ton niveau (1 an demandé, environ 2 100 à 2 660 € brut par mois).",
-      "missions": [
-        "Gérer le calendrier éditorial et les réseaux au quotidien",
-        "Tourner et monter des Reels",
-        "Créer les visuels réseaux",
-        "Coordonner les shootings photo"
-      ],
-      "attendus": [
-        "Formats courts (Reels, TikTok)",
-        "Montage vidéo",
-        "Création graphique",
-        "Prise de vue",
-        "Anglais"
-      ],
-      "angle": "Mets en avant que tu sais tout faire seul, du tournage au visuel, et négocie le salaire vers le haut."
-    },
-    {
-      "id": "jobijoba-62140fa64e60aa2626f1def28d243d49",
-      "titre": "Directeur artistique senior social media",
-      "entreprise": "Mioche Studio",
-      "contrat": "CDI",
-      "lieu": "Paris",
-      "teletravail": false,
-      "publiee": "2026-11-05",
-      "match": 76,
-      "lien": "https://www.jobijoba.com/fr/annonce/54/62140fa64e60aa2626f1def28d243d49",
-      "pourquoi": "Direction artistique de campagnes réseaux sociaux en studio : pile ton expérience Ogilvy et SAAAN CRTN. Le mot « senior » peut faire peur, mais le salaire (40 à 43 k€) reste accessible. L'annonce détaillée est courte : vérifie les attendus.",
-      "missions": [
-        "Superviser la création des campagnes social media",
-        "Encadrer la production des contenus"
-      ],
-      "attendus": [
-        "Direction artistique",
-        "Création graphique",
-        "Formats courts (Reels, TikTok)"
-      ],
-      "angle": "Présente 3 campagnes social media complètes (idée, visuels, vidéo) et ton rôle à chaque étape."
-    },
-    {
-      "id": "jobijoba-9eeac58224be99c7e48d26f82b6aceb0",
-      "titre": "Directeur artistique sport (freelance)",
-      "entreprise": "Team Inside",
-      "contrat": "Freelance",
-      "lieu": "Paris",
-      "teletravail": false,
-      "publiee": "2026-11-09",
-      "match": 74,
-      "lien": "https://www.jobijoba.com/fr/annonce/54/9eeac58224be99c7e48d26f82b6aceb0",
-      "pourquoi": "Une mission de DA dans le sport, ton terrain (PSG, Roland-Garros, Tour de France). La fiche complète n'a pas pu être lue : vérifie la durée et l'expérience demandée.",
-      "missions": [
-        "Assurer la direction artistique de contenus sport"
-      ],
-      "attendus": [
-        "Direction artistique",
-        "Création graphique"
-      ],
-      "angle": "Ouvre ton message sur tes années au bord des terrains en broadcast, puis montre un visuel sport que tu as créé."
-    },
-    {
-      "id": "hellowork-84720256",
-      "titre": "Social Media Manager",
-      "entreprise": "Distribution technique (via Michael Page)",
-      "contrat": "CDI",
-      "lieu": "Paris",
-      "teletravail": false,
-      "publiee": "2026-10-23",
-      "match": 72,
-      "lien": "https://www.hellowork.com/fr-fr/emplois/84720256.html",
-      "pourquoi": "Poste complet (stratégie, contenus visuels et vidéo, reporting) mais secteur B2B technique, moins créatif.",
-      "missions": [
-        "Définir et piloter la stratégie social media",
-        "Tenir le calendrier et publier",
-        "Créer des contenus visuels, rédactionnels et vidéo",
-        "Animer la communauté et faire le reporting"
-      ],
-      "attendus": [
-        "Outils de planification social media",
-        "Montage vidéo",
-        "Création graphique",
-        "Suivi des KPI"
-      ],
-      "angle": "Présente-toi comme celui qui rend un secteur technique visuel et vivant, exemples à l'appui."
-    },
-    {
-      "id": "jobijoba-c9ade078a40570f1ed64e36fa9cdbf4f",
-      "titre": "Content creator UGC",
-      "entreprise": "Digital Prod",
-      "contrat": "CDI",
-      "lieu": "Paris 4e",
-      "teletravail": true,
-      "publiee": "2026-11-11",
-      "match": 72,
-      "lien": "https://www.jobijoba.com/fr/annonce/54/c9ade078a40570f1ed64e36fa9cdbf4f",
-      "pourquoi": "Annonce publiée ce matin. Ce studio cherche des profils qui écrivent, tournent et montent des vidéos courtes. La fiche complète n'a pas pu être lue : vérifie qu'il ne s'agit pas surtout de face caméra.",
-      "missions": [
-        "Écrire et tourner des vidéos courtes façon UGC",
-        "Monter pour Reels, TikTok et Shorts",
-        "Ajouter sous-titres et animations"
-      ],
-      "attendus": [
-        "Montage vidéo",
-        "Formats courts (Reels, TikTok)",
-        "DaVinci Resolve",
-        "Suite Adobe"
-      ],
-      "angle": "Postule vite avec 3 vidéos verticales tournées et montées par toi, accroche dans les 2 premières secondes."
-    },
-    {
-      "id": "jobijoba-ae3a2e7c4c463b13459e57e872928aa8",
-      "titre": "Directeur artistique",
-      "entreprise": "Horace (soins pour hommes)",
-      "contrat": "À vérifier",
-      "lieu": "Paris",
-      "teletravail": false,
-      "publiee": "2026-11-03",
-      "match": 72,
-      "lien": "https://www.jobijoba.com/fr/annonce/54/ae3a2e7c4c463b13459e57e872928aa8",
-      "pourquoi": "Poste de brand designer côté marque : identité visuelle sur photo, vidéo, boutique et packaging. 42 à 50 k€. Le contrat n'est pas indiqué.",
-      "missions": [
-        "Porter l'identité visuelle de la marque",
-        "Diriger les visuels photo et vidéo",
-        "Décliner sur le packaging et en boutique"
-      ],
-      "attendus": [
-        "Direction artistique",
-        "Identité visuelle",
-        "Suite Adobe"
-      ],
-      "angle": "Montre une identité que tu as créée et déclinée sur plusieurs supports (print, vidéo, réseaux)."
-    },
-    {
-      "id": "jobijoba-a83f08d7dc61a5af9178d32c193b6815",
-      "titre": "Graphiste créatif print et web",
-      "entreprise": "Ville de Versailles",
-      "contrat": "À vérifier",
-      "lieu": "Versailles (78)",
-      "teletravail": false,
-      "publiee": "2026-11-03",
-      "match": 70,
-      "lien": "https://www.jobijoba.com/fr/annonce/54/a83f08d7dc61a5af9178d32c193b6815",
-      "pourquoi": "Proche de chez toi, avec print, web et motion design. Poste public : le contrat (titulaire ou contractuel) est à vérifier. 3 à 4 ans demandés.",
-      "missions": [
-        "Créer les supports print (60 %) et web (40 %)",
-        "Faire vivre la charte graphique",
-        "Réaliser roughs et illustrations"
-      ],
-      "attendus": [
-        "Suite Adobe",
-        "After Effects",
-        "Motion design",
-        "3 ans d'expérience"
-      ],
-      "angle": "Montre des affiches et une animation courte pour une collectivité ou un événement local."
-    },
-    {
-      "id": "jobijoba-fe756d686f2e5816832c08bf6232de19",
-      "titre": "Motion designer",
-      "entreprise": "Nexton",
-      "contrat": "CDI",
-      "lieu": "Paris",
-      "teletravail": false,
-      "publiee": "2026-11-10",
-      "match": 68,
-      "lien": "https://www.jobijoba.com/fr/annonce/54/fe756d686f2e5816832c08bf6232de19",
-      "pourquoi": "Annonce d'hier pour du motion design pur, au format Rive (animations intégrées dans des apps ou sites). Le logiciel Rive est peut-être nouveau pour toi. La fiche complète n'a pas pu être lue.",
-      "missions": [
-        "Créer des animations en motion design",
-        "Livrer des fichiers Rive prêts à intégrer"
-      ],
-      "attendus": [
-        "Motion design",
-        "Rive"
-      ],
-      "angle": "Dis franchement que tu apprends Rive et montre tes meilleures animations After Effects."
-    },
-    {
-      "id": "jobijoba-046bfc26622754a006b0637205d3d43d",
-      "titre": "Content creator",
-      "entreprise": "Culinary Agency",
-      "contrat": "À vérifier",
-      "lieu": "Paris",
-      "teletravail": false,
-      "publiee": "2026-11-10",
-      "match": 66,
-      "lien": "https://www.jobijoba.com/fr/annonce/54/046bfc26622754a006b0637205d3d43d",
-      "pourquoi": "Annonce d'hier dans une agence culinaire, création de contenus pour les réseaux. 35 k€. La fiche complète n'a pas pu être lue.",
-      "missions": [
-        "Créer des contenus pour les réseaux des clients"
-      ],
-      "attendus": [
-        "Formats courts (Reels, TikTok)",
-        "Montage vidéo"
-      ],
-      "angle": "Joins une vidéo courte de produit filmée et montée par toi, avec un vrai rythme."
-    },
-    {
-      "id": "hellowork-85315030",
-      "titre": "Chef de projet communication & marketing senior",
-      "entreprise": "leZèbre (assurance)",
-      "contrat": "CDI",
-      "lieu": "Antony (92)",
-      "teletravail": true,
-      "publiee": "2026-11-09",
-      "match": 65,
-      "lien": "https://www.hellowork.com/fr-fr/emplois/85315030.html",
-      "pourquoi": "Annonce toute fraîche et bien payée (42 à 48 k€), avec réseaux et contenus. Mais elle mêle emailing et relations presse, et vise 4 à 8 ans d'expérience.",
-      "missions": [
-        "Gérer les réseaux sociaux, emailings et newsletters",
-        "Coordonner les contenus et le calendrier éditorial",
-        "Gérer les relations presse",
-        "Piloter les campagnes et deux alternants"
-      ],
-      "attendus": [
-        "Brevo",
-        "Suivi des KPI",
-        "Création graphique",
-        "IA générative",
-        "Gestion de projet"
-      ],
-      "angle": "Mets en avant ta gestion de projet (Extreme Agency, SAAAN CRTN) et ton côté couteau suisse créatif."
-    },
-    {
-      "id": "jobijoba-69630cf344638000908d29c9ce86c73f",
-      "titre": "Directeur artistique packaging",
-      "entreprise": "Olivier Mery",
-      "contrat": "CDI",
-      "lieu": "Clichy (92)",
-      "teletravail": true,
-      "publiee": "2026-11-06",
-      "match": 62,
-      "lien": "https://www.jobijoba.com/fr/annonce/54/69630cf344638000908d29c9ce86c73f",
-      "pourquoi": "DA en CDI avec télétravail partiel, mais centré sur le packaging, moins sur la vidéo. 32 à 36 k€.",
-      "missions": [
-        "Créer et décliner des packagings"
-      ],
-      "attendus": [
-        "Direction artistique",
-        "Suite Adobe",
-        "Création graphique"
-      ],
-      "angle": "Mets en avant ton sens de l'identité visuelle et ta rigueur sur les fichiers d'impression."
-    },
-    {
-      "id": "hellowork-85107947",
-      "titre": "Community Officer (plateformes digitales)",
-      "entreprise": "Daikin",
-      "contrat": "CDI",
-      "lieu": "Nanterre (92)",
-      "teletravail": true,
-      "publiee": "2026-11-03",
-      "match": 60,
-      "lien": "https://www.hellowork.com/fr-fr/emplois/85107947.html",
-      "pourquoi": "Annonce récente avec réseaux et vidéos courtes, mais une bonne part du poste est le site web et l'outil Adobe Experience Manager, qu'ils exigent.",
-      "missions": [
-        "Gérer le site daikin.fr",
-        "Gérer Facebook, Instagram et YouTube",
-        "Créer des vidéos courtes",
-        "Faire du SEO et des tests"
-      ],
-      "attendus": [
-        "Adobe Experience Manager",
-        "Montage vidéo",
-        "Formats courts (Reels, TikTok)",
-        "Suivi des KPI",
-        "Anglais"
-      ],
-      "angle": "À tenter si tu es prêt à apprendre AEM : dis-le franchement et mise sur la vidéo."
-    },
-    {
-      "id": "jobijoba-8cc2f4347c8338967e948bbc59f18810",
-      "titre": "Social media manager",
-      "entreprise": "Pullman Paris Montparnasse",
-      "contrat": "À vérifier",
-      "lieu": "Paris 14e",
-      "teletravail": false,
-      "publiee": "2026-11-07",
-      "match": 60,
-      "lien": "https://www.jobijoba.com/fr/annonce/54/8cc2f4347c8338967e948bbc59f18810",
-      "pourquoi": "Réseaux d'un grand hôtel parisien, 3 400 à 3 700 € brut par mois. La fiche complète n'a pas pu être lue : vérifie la part de création.",
-      "missions": [
-        "Gérer les réseaux sociaux de l'hôtel"
-      ],
-      "attendus": [
-        "Community management",
-        "Création de contenus"
-      ],
-      "angle": "Propose une idée de série vidéo courte sur les coulisses de l'hôtel."
-    },
-    {
-      "id": "jobijoba-81c073566b70179fefc8598ab1363c16",
-      "titre": "Spécialiste CRM et réseaux sociaux BMW Motorrad",
-      "entreprise": "BMW",
-      "contrat": "CDI",
-      "lieu": "Yvelines",
-      "teletravail": false,
-      "publiee": "2026-11-09",
-      "match": 58,
-      "lien": "https://www.jobijoba.com/fr/annonce/54/81c073566b70179fefc8598ab1363c16",
-      "pourquoi": "Belle marque moto avec un côté événementiel, et annonce récente. Mais le poste est surtout CRM et fidélisation, loin de la création.",
-      "missions": [
-        "Piloter le plan CRM de la marque",
-        "Mener des actions de fidélisation et conquête",
-        "Animer les réseaux de BMW Motorrad France",
-        "Coordonner les agences média, créa et community"
-      ],
-      "attendus": [
-        "Suivi des KPI",
-        "Qlik",
-        "Emailing / CRM",
-        "Gestion d'agences"
-      ],
-      "angle": "Mets en avant ta coordination de prestataires et propose une idée de contenu moto/événement."
-    },
-    {
-      "id": "jobijoba-a399ad2a3efda76bee56495741656c5f",
-      "titre": "Graphiste",
-      "entreprise": "Sodexo",
-      "contrat": "CDD",
-      "lieu": "Guyancourt (78)",
-      "teletravail": false,
-      "publiee": "2026-11-09",
-      "match": 58,
-      "lien": "https://www.jobijoba.com/fr/annonce/54/a399ad2a3efda76bee56495741656c5f",
-      "pourquoi": "CDD de graphiste dans les Yvelines, utile pour sortir vite du travail alimentaire. 2 100 € brut par mois, en dessous de ton niveau. La fiche complète n'a pas pu être lue.",
-      "missions": [
-        "Créer des supports de communication"
-      ],
-      "attendus": [
-        "Création graphique",
-        "Suite Adobe"
-      ],
-      "angle": "Présente-le comme une mission courte où tu es opérationnel dès le premier jour."
-    },
-    {
-      "id": "jobijoba-4ff273ec0161544c8560f26d62dfae06",
-      "titre": "Global social media manager",
-      "entreprise": "Delsey",
-      "contrat": "À vérifier",
-      "lieu": "Paris",
-      "teletravail": false,
-      "publiee": "2026-11-10",
-      "match": 56,
-      "lien": "https://www.jobijoba.com/fr/annonce/54/4ff273ec0161544c8560f26d62dfae06",
-      "pourquoi": "Annonce d'hier pour une marque connue, mais poste international plutôt stratégie que création. Anglais probablement exigé. La fiche complète n'a pas pu être lue.",
-      "missions": [
-        "Piloter les réseaux sociaux de la marque à l'international"
-      ],
-      "attendus": [
-        "Stratégie social media",
+        "5 à 8 ans en stratégie social media",
+        "Montage vidéo (y compris avec IA)",
+        "Meta Business, Google Ads",
         "Anglais",
-        "Suivi des KPI"
+        "Disponible week-ends, déplacements"
       ],
-      "angle": "Montre ce que tu sais produire toi-même, pas seulement piloter."
+      "angle": "Ouvre sur le Tour de France et la vidéo broadcast, puis montre un compte que tu as fait grandir avec des chiffres avant/après."
     },
     {
-      "id": "jobijoba-23118404e4edf0dfbe0c55a55544c3bb",
-      "titre": "Chargé de marketing digital",
-      "entreprise": "Groupe grande consommation (via Delassalle & Partners)",
-      "contrat": "CDD",
-      "lieu": "Les Ulis (91)",
-      "teletravail": true,
-      "publiee": "2026-10-27",
-      "match": 55,
-      "lien": "https://www.jobijoba.com/fr/annonce/54/23118404e4edf0dfbe0c55a55544c3bb",
-      "pourquoi": "Proche de chez toi et bien payé (35 à 40 k€), mais très orienté SEO, publicité payante et CRM plutôt que création.",
+      "id": "jobijoba-5567e49c429081f150eaf09798e6f7f2",
+      "titre": "Chargé de communication numérique",
+      "entreprise": "Mairie de Versailles",
+      "contrat": "Fonction publique (titulaire ou contractuel)",
+      "lieu": "Versailles (78), 27 km de Rambouillet",
+      "teletravail": false,
+      "publiee": "2026-12-07",
+      "match": 82,
+      "lien": "https://www.emploi-territorial.fr/offre/o078261207000067-charge-communication-numerique",
+      "pourquoi": "Réseaux sociaux (dont TikTok et YouTube) et création de vidéos, animations et photos : très proche de ton quotidien. 2 à 5 ans demandés, outils que tu maîtrises (Adobe, CapCut).",
       "missions": [
-        "Gérer le site web et le SEO",
-        "Animer les réseaux (calendrier, publication)",
-        "Gérer le CRM et l'automatisation",
-        "Piloter campagnes payantes et influence"
+        "Co-administrer les réseaux sociaux, le site et l'appli de la Ville",
+        "Créer des vidéos, animations, photos et articles",
+        "Suivre les statistiques et l'e-réputation",
+        "Monter des opérations spéciales (jeux-concours)"
       ],
       "attendus": [
-        "SEO",
-        "Google Ads, Meta Ads",
-        "Google Analytics",
-        "Canva ou Suite Adobe",
-        "Emailing / CRM"
+        "Adobe Creative Cloud, Canva, CapCut",
+        "Agorapulse, Meta Business Suite",
+        "2 à 5 ans d'expérience",
+        "Soirées et week-ends ponctuels"
       ],
-      "angle": "Utile comme mission courte pour sortir du travail alimentaire : appuie sur ta partie réseaux et création."
+      "angle": "Montre 2 ou 3 formats courts institutionnels ou événementiels et insiste sur ta capacité à tourner et monter seul."
+    },
+    {
+      "id": "jobijoba-0a010de48f91d691d21ef2d8b1775c2f",
+      "titre": "Social media manager",
+      "entreprise": "Université Paris-Saclay (OVSQ, Académie spatiale d'Île-de-France)",
+      "contrat": "CDD 1 an",
+      "lieu": "Guyancourt (78), 22 km de Rambouillet",
+      "teletravail": false,
+      "publiee": "2026-12-03",
+      "match": 74,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/0a010de48f91d691d21ef2d8b1775c2f",
+      "pourquoi": "Vrai poste de social media manager près de chez toi, accessible (première expérience appréciée). Moins créatif : animation de communautés et événements. Candidature jusqu'au 30 janvier 2027, prise de poste le 1er février.",
+      "missions": [
+        "Animer Instagram et LinkedIn",
+        "Mobiliser étudiants, chercheurs et industriels",
+        "Organiser ou couvrir des événements"
+      ],
+      "attendus": [
+        "Bac+2 à Master en communication",
+        "CMS et outils de contenu web",
+        "Mesure d'audience",
+        "Anglais B1-B2"
+      ],
+      "angle": "Propose d'ajouter de la vidéo courte à leurs réseaux : c'est ce qui manque dans l'annonce et c'est ton point fort."
+    },
+    {
+      "id": "jobijoba-45d659686e2f3a7437201f2e195d6e83",
+      "titre": "Chargé(e) de communication",
+      "entreprise": "SOLIHA",
+      "contrat": "CDI",
+      "lieu": "Magny-les-Hameaux (78), 19 km de Rambouillet",
+      "teletravail": false,
+      "publiee": "2026-12-10",
+      "match": 72,
+      "lien": "https://www.jobijoba.com/fr/redirect/offer/54/45d659686e2f3a7437201f2e195d6e83",
+      "pourquoi": "CDI tout récent avec création de vidéos dans les missions, dans une association de l'habitat. Annonce complète non lisible automatiquement : à vérifier en ouvrant le lien.",
+      "missions": [
+        "Communication de l'association",
+        "Création de vidéos"
+      ],
+      "attendus": [
+        "À lire sur l'annonce"
+      ],
+      "angle": "Postule vite (4 jours) avec un portfolio qui mêle print, réseaux et vidéo."
+    },
+    {
+      "id": "caese-chargee-communication-360",
+      "titre": "Chargé(e) de communication 360",
+      "entreprise": "Agglomération de l'Étampois Sud-Essonne",
+      "contrat": "Fonction publique ou contrat 1 an renouvelable",
+      "lieu": "Étampes (91), 17 km de Dourdan",
+      "teletravail": false,
+      "publiee": "2026-11-24",
+      "match": 70,
+      "lien": "https://choisirleservicepublic.gouv.fr/offre-emploi/O091261124000026/",
+      "pourquoi": "Le poste le plus proche de Dourdan : réseaux sociaux, reportages photo et idéalement montage vidéo. Candidature jusqu'au 23 janvier 2027, prise de poste le 1er février.",
+      "missions": [
+        "Rédiger pour le magazine, le site et les réseaux",
+        "Reportages et photos",
+        "Contenus numériques",
+        "Événements ponctuels"
+      ],
+      "attendus": [
+        "Licence ou master en communication",
+        "Rédaction",
+        "Réseaux sociaux et CMS",
+        "Photo, montage vidéo apprécié"
+      ],
+      "angle": "Mets en avant la photo et le montage vidéo, rares chez les candidats en collectivité."
+    },
+    {
+      "id": "jobijoba-0fa4d07356c5bd697333c42daa49b43e",
+      "titre": "Social Media & Content Manager",
+      "entreprise": "Léon Grosse (BTP)",
+      "contrat": "Non précisé (probablement CDI)",
+      "lieu": "Versailles (78), 27 km de Rambouillet",
+      "teletravail": false,
+      "publiee": "2026-12-12",
+      "match": 70,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/0fa4d07356c5bd697333c42daa49b43e",
+      "pourquoi": "Stratégie social media, production texte/photo/vidéo et campagnes sponsorisées pour un groupe de 3 000 personnes. 6 ans minimum demandés : à tenter si tu comptes tes années indépendant et Ogilvy.",
+      "missions": [
+        "Stratégie social media et calendrier éditorial",
+        "Piloter la production photo et vidéo",
+        "Campagnes sponsorisées",
+        "Programme d'ambassadeurs salariés"
+      ],
+      "attendus": [
+        "6 ans d'expérience minimum",
+        "Contenu visuel et vidéo",
+        "Pilotage par les KPI"
+      ],
+      "angle": "Présente-toi comme quelqu'un qui pilote ET produit, avec des résultats chiffrés."
+    },
+    {
+      "id": "remotefr-emraude-da-digital",
+      "titre": "Directeur artistique digital UX/UI",
+      "entreprise": "Emraude (agence, clients luxe)",
+      "contrat": "Freelance",
+      "lieu": "100 % télétravail",
+      "teletravail": true,
+      "publiee": "2026-12-12",
+      "match": 70,
+      "lien": "https://remotefr.com/emploi-teletravail/directeur-artistique-digital--directrice-artistique-digitale--uxui--expriences-interactives-recQ1H2slUOM8Zgra",
+      "pourquoi": "Freelance 100 % à distance, 3,5 à 5 jours par semaine, en DA pour des formations digitales de marques de luxe. Demande surtout de l'UX/UI et Figma : à toi de voir si ça te tente.",
+      "missions": [
+        "Définir l'univers visuel (moodboards 2D/3D)",
+        "Concevoir parcours UX/UI et design systems",
+        "Produire écrans et assets"
+      ],
+      "attendus": [
+        "3 ans de DA digitale",
+        "Figma, Photoshop, Illustrator",
+        "IA créative",
+        "Motion apprécié"
+      ],
+      "angle": "Envoie un portfolio de projets réalisés par toi à hr@emraude.com, avec un exemple de motion."
+    },
+    {
+      "id": "jobijoba-0c02c6881d9b4a906d1a9b61fe97b949",
+      "titre": "Graphiste",
+      "entreprise": "Université Paris-Saclay",
+      "contrat": "CDD",
+      "lieu": "Gif-sur-Yvette (91), 21 km de Dourdan",
+      "teletravail": false,
+      "publiee": "2026-11-27",
+      "match": 66,
+      "lien": "https://www.jobijoba.com/fr/redirect/offer/54/0c02c6881d9b4a906d1a9b61fe97b949",
+      "pourquoi": "Graphisme pur à 20 minutes de Dourdan. Fiche non lisible automatiquement : à vérifier en ouvrant le lien.",
+      "missions": [
+        "Création graphique pour l'université"
+      ],
+      "attendus": [
+        "Suite Adobe (à confirmer)"
+      ],
+      "angle": "Postule vite, l'annonce a 17 jours."
+    },
+    {
+      "id": "jobijoba-c16bb9e886bed2d0c1d020132a019d26",
+      "titre": "Chargé(e) de communication",
+      "entreprise": "Mairie du Mesnil-Saint-Denis",
+      "contrat": "Fonction publique",
+      "lieu": "Le Mesnil-Saint-Denis (78), 13 km de Rambouillet",
+      "teletravail": false,
+      "publiee": "2026-12-10",
+      "match": 62,
+      "lien": "https://www.emploi-territorial.fr/offre/o078261104001500-charge-e-communication",
+      "pourquoi": "Le plus proche de Rambouillet. Republiée le 10 décembre, mais première parution le 4 novembre : sans doute peu de candidats retenus. Poste généraliste (supports, web, protocole).",
+      "missions": [
+        "Supports de communication et charte graphique",
+        "Communication web et numérique",
+        "Communication institutionnelle et protocole"
+      ],
+      "attendus": [
+        "Outils informatiques",
+        "Organisation",
+        "Horaires variables selon les événements"
+      ],
+      "angle": "Propose de prendre en main les réseaux et la vidéo de la ville."
+    },
+    {
+      "id": "jobijoba-f01f79f7e2407b309ff4b4ad11fb9a85",
+      "titre": "Responsable communication",
+      "entreprise": "CRMA Aero Repair (groupe Air France-KLM)",
+      "contrat": "CDI",
+      "lieu": "Élancourt (78), 16 km de Rambouillet",
+      "teletravail": false,
+      "publiee": "2026-11-26",
+      "match": 60,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/f01f79f7e2407b309ff4b4ad11fb9a85",
+      "pourquoi": "CDI à 40 k€, avec les 70 ans de l'entreprise à organiser. Plus stratégie et management que création, Bac+5 et anglais courant demandés.",
+      "missions": [
+        "Piloter la communication interne et externe",
+        "Organiser les 70 ans de CRMA",
+        "Site, réseaux, événements",
+        "Encadrer alternants et stagiaires"
+      ],
+      "attendus": [
+        "Bac+5 communication",
+        "Logiciels de création graphique",
+        "Gestion de budget",
+        "Anglais courant"
+      ],
+      "angle": "Vends un anniversaire d'entreprise en vidéo et en contenus : c'est concret et dans tes cordes."
     }
   ],
   "tendances": [
     {
-      "nom": "Suite Adobe",
-      "pct": 40
-    },
-    {
-      "nom": "Création graphique",
-      "pct": 40
+      "nom": "Réseaux sociaux",
+      "pct": 90
     },
     {
       "nom": "Montage vidéo",
-      "pct": 35
+      "pct": 50
     },
     {
-      "nom": "Formats courts (Reels, TikTok)",
-      "pct": 30
-    },
-    {
-      "nom": "Motion design",
-      "pct": 25
+      "nom": "Suite Adobe / Canva",
+      "pct": 40
     },
     {
       "nom": "Suivi des KPI",
-      "pct": 25
+      "pct": 40
+    },
+    {
+      "nom": "Anglais",
+      "pct": 40
+    },
+    {
+      "nom": "Événementiel",
+      "pct": 40
     }
   ],
-  "conseil": "La suite Adobe et la création graphique arrivent en tête, juste devant le montage vidéo : ouvre ton portfolio sur une bande démo d'une minute (visuels, montage, motion) et postule aujourd'hui à la mission de monteur pour le média public.",
-  "derniereVeille": "2026-11-11T13:35:00+01:00",
+  "conseil": "Autour de Rambouillet, ce sont surtout des postes de chargé de communication en collectivité et des social media managers qui sortent, presque tous avec de la vidéo. Commence par la Fédération Française de Cyclisme : ton passé sur le Tour de France est un argument que personne d'autre n'aura.",
+  "derniereVeille": "2026-12-14T15:20:00+01:00",
   "sources": [
     {
       "nom": "Jobijoba",
       "statut": "ok",
-      "offres": 13,
+      "offres": 8,
       "motsCles": [
+        "communication",
         "graphiste",
-        "motion designer",
-        "directeur artistique",
-        "brand designer",
         "community manager",
-        "content creator",
-        "social media manager"
+        "content manager",
+        "chef de projet digital",
+        "motion designer",
+        "vidéaste",
+        "directeur artistique",
+        "designer"
       ],
-      "raison": "Paris complet ; Yvelines et Essonne seulement pour « graphiste » (limite de lecture atteinte). Certaines fiches renvoient vers un site partenaire protégé par un contrôle anti-robot."
+      "raison": "Rayon 30 km autour de Rambouillet et de Dourdan (paramètre perimeter=30). Les liens « redirect/offer » restent bloqués par l'anti-robot."
+    },
+    {
+      "nom": "Choisir le service public",
+      "statut": "ok",
+      "offres": 1,
+      "motsCles": [
+        "chargé de communication",
+        "social media manager",
+        "graphiste"
+      ],
+      "raison": "Fiches lisibles via moteur de recherche ; la page de recherche du site refuse la lecture. La date se lit dans la référence (ex. O091261124… = 24/11/2026)."
+    },
+    {
+      "nom": "RemoteFR",
+      "statut": "ok",
+      "offres": 1,
+      "motsCles": [
+        "marketing",
+        "design"
+      ],
+      "raison": "Offres 100 % télétravail lisibles, avec date ; peu d'offres en France."
     },
     {
       "nom": "Welcome to the Jungle",
       "statut": "ok",
-      "offres": 1,
-      "motsCles": [
-        "graphiste",
-        "motion designer",
-        "brand designer",
-        "directeur artistique"
-      ],
-      "raison": "La recherche est interdite (robots.txt) ; les pages métier et les fiches se lisent, avec des dates approximatives (« il y a 8 jours »)."
-    },
-    {
-      "nom": "HelloWork",
-      "statut": "bloque",
       "offres": 0,
       "motsCles": [
-        "graphiste",
-        "motion designer",
-        "directeur artistique",
-        "designer graphique",
-        "monteur vidéo",
-        "brand designer",
-        "vidéaste",
-        "social media manager",
-        "content manager",
-        "community manager",
-        "chef de projet digital",
-        "chargé de communication digitale"
+        "social media manager télétravail"
       ],
-      "raison": "Les pages métier par ville ont été refusées par le site (erreur puis limite de requêtes dépassée)."
-    },
-    {
-      "nom": "Profil Culture",
-      "statut": "ok",
-      "offres": 0,
-      "motsCles": [
-        "design",
-        "graphisme"
-      ],
-      "raison": "Lisible, mais les 30 offres les plus récentes datent du 22 au 26 octobre."
+      "raison": "Page métier « télétravail » introuvable (404)."
     },
     {
       "nom": "Indeed",
-      "statut": "ok",
-      "offres": 0,
-      "motsCles": [
-        "motion designer"
-      ],
-      "raison": "Lisible, mais presque uniquement des alternances ; les fiches passent par un lien interdit (robots.txt)."
-    },
-    {
-      "nom": "France Travail",
       "statut": "bloque",
       "offres": 0,
       "motsCles": [
-        "graphiste"
-      ],
-      "raison": "Recherche interdite (robots.txt) ; les fiches trouvées par moteur de recherche datent de 2025."
-    },
-    {
-      "nom": "APEC",
-      "statut": "bloque",
-      "offres": 0,
-      "motsCles": [
-        "directeur artistique"
-      ],
-      "raison": "Connexion obligatoire."
-    },
-    {
-      "nom": "Meteojob",
-      "statut": "bloque",
-      "offres": 0,
-      "motsCles": [
-        "graphiste"
+        "full remote social media"
       ],
       "raison": "Lecture refusée par le site."
     },
     {
-      "nom": "Cadremploi",
+      "nom": "HelloWork, LinkedIn, APEC, Cadremploi, France Travail",
       "statut": "bloque",
       "offres": 0,
-      "motsCles": [
-        "directeur artistique"
-      ],
-      "raison": "Blocage anti-robot."
-    },
-    {
-      "nom": "Glassdoor",
-      "statut": "bloque",
-      "offres": 0,
-      "motsCles": [
-        "graphiste"
-      ],
-      "raison": "Lecture refusée par le site."
-    },
-    {
-      "nom": "LinkedIn Jobs",
-      "statut": "bloque",
-      "offres": 0,
-      "motsCles": [
-        "motion designer"
-      ],
-      "raison": "Interdit (robots.txt)."
-    },
-    {
-      "nom": "Talent.io",
-      "statut": "bloque",
-      "offres": 0,
-      "motsCles": [
-        "designer"
-      ],
-      "raison": "Interdit (robots.txt)."
-    },
-    {
-      "nom": "Malt",
-      "statut": "bloque",
-      "offres": 0,
-      "motsCles": [
-        "motion designer",
-        "graphiste"
-      ],
-      "raison": "Connexion obligatoire pour voir les missions."
-    },
-    {
-      "nom": "Freelance Radar",
-      "statut": "bloque",
-      "offres": 0,
-      "motsCles": [
-        "graphiste",
-        "motion designer"
-      ],
-      "raison": "Connexion obligatoire (et le site ne couvre pas les plateformes françaises)."
-    },
-    {
-      "nom": "Sites carrières (agences, clubs)",
-      "statut": "bloque",
-      "offres": 0,
-      "motsCles": [
-        "directeur artistique",
-        "motion designer",
-        "vidéaste"
-      ],
-      "raison": "Publicis : offres chargées en JavaScript ; Havas : interdit (robots.txt) ; BETC : pas d'offre sur la page ; PSG : page introuvable."
-    },
-    {
-      "nom": "Recherche web",
-      "statut": "ok",
-      "offres": 0,
-      "motsCles": [
-        "brand designer",
-        "designer graphique",
-        "graphiste",
-        "graphiste motion",
-        "motion designer",
-        "directeur artistique",
-        "DA junior",
-        "créatif digital",
-        "content creator",
-        "vidéaste monteur",
-        "social media designer",
-        "chef de projet social media",
-        "social media manager"
-      ],
-      "raison": "Environ 40 pistes vérifiées : offres fermées, trop anciennes ou sans date fiable (ex. Orus, brand designer, sans date)."
+      "motsCles": [],
+      "raison": "Non relancés : bloqués lors des veilles précédentes."
     }
   ]
 }

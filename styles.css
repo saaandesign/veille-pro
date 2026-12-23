@@ -40,11 +40,11 @@ body {
 .wish svg { width: 132px; height: auto; display: block; margin-bottom: 6px; }
 .wish-title { font-family: var(--f-title); font-weight: 400; font-size: 20px; margin: 0; line-height: 1.2; }
 .prog { margin-top: 2px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--red); font-weight: 500; }
-#eyeInk { transition: y .8s ease, height .8s ease; }
 
 /* Titres de section */
 h2 { font-family: var(--f-title); font-weight: 300; font-size: 24px; margin: 0 0 4px; }
 .lead { color: var(--muted); font-size: 13px; margin: 0 0 8px; }
+.lead.warn { color: var(--red); }
 
 /* Liste des offres */
 .offer {
@@ -61,8 +61,6 @@ h2 { font-family: var(--f-title); font-weight: 300; font-size: 24px; margin: 0 0
 .age.late { color: var(--red); }
 .applied { font-size: 11px; color: var(--paper); background: var(--card); border-radius: 999px; padding: 1px 8px; }
 .applied.ready { background: var(--red); }
-.ready-box { margin-top: 18px; padding: 14px; border-radius: 14px; border: 1px solid var(--red); font-size: 14px; display: flex; flex-direction: column; gap: 10px; }
-.ready-box b { font-weight: 500; }
 .btn.apply { display: block; text-align: center; text-decoration: none; background: var(--red); border-color: var(--red); color: var(--paper); }
 .pc { font-family: var(--f-title); font-weight: 300; font-size: 26px; color: var(--red); font-variant-numeric: tabular-nums; line-height: 1; }
 .pc small { font-size: 13px; }
@@ -73,7 +71,7 @@ h2 { font-family: var(--f-title); font-weight: 300; font-size: 24px; margin: 0 0
 .chip { flex: none; font: inherit; font-size: 13px; color: var(--muted); background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: 6px 13px; cursor: pointer; }
 .chip[aria-pressed="true"] { color: var(--ink); background: var(--paper); border-color: var(--paper); }
 .chip:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
-.fresh { font-size: 10px; letter-spacing: .08em; text-transform: uppercase; font-weight: 500; color: var(--ink); background: var(--red); color: var(--paper); border-radius: 999px; padding: 1px 7px; }
+.fresh { font-size: 10px; letter-spacing: .08em; text-transform: uppercase; font-weight: 500; background: var(--red); color: var(--paper); border-radius: 999px; padding: 1px 7px; }
 
 /* Coulisses */
 .h-sub { margin-top: 36px; font-size: 20px; }
@@ -122,7 +120,7 @@ h2 { font-family: var(--f-title); font-weight: 300; font-size: 24px; margin: 0 0
 /* Fiche détail */
 .sheet-bg { position: fixed; inset: 0; background: rgba(0, 0, 0, .55); z-index: 20; display: flex; align-items: flex-end; justify-content: center; }
 .sheet {
-  width: 100%; max-width: 520px; max-height: 88%; overflow-y: auto; background: var(--ink); border-top: 1px solid var(--line); border-radius: 22px 22px 0 0;
+  width: 100%; max-width: 520px; max-height: 88%; overflow-y: auto; overscroll-behavior: contain; background: var(--ink); border-top: 1px solid var(--line); border-radius: 22px 22px 0 0;
   padding-top: 12px; padding-bottom: calc(24px + env(safe-area-inset-bottom, 0px));
   padding-left: max(22px, env(safe-area-inset-left, 0px)); padding-right: max(22px, env(safe-area-inset-right, 0px));
 }
@@ -150,7 +148,6 @@ h2 { font-family: var(--f-title); font-weight: 300; font-size: 24px; margin: 0 0
   .sheet { animation: up .22s ease-out; }
   @keyframes up { from { transform: translateY(30px); opacity: .6; } }
 }
-@media (prefers-reduced-motion: reduce) { #eyeInk { transition: none; } }
 
 /* ---------- Daruma animé ---------- */
 .daruma .look { animation: look 7s ease-in-out infinite; }
@@ -187,12 +184,11 @@ h2 { font-family: var(--f-title); font-weight: 300; font-size: 24px; margin: 0 0
 .profile-btn { flex: none; width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--line); background: transparent; color: var(--paper); display: grid; place-items: center; cursor: pointer; margin-top: 4px; }
 .profile-btn svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; }
 .profile-btn:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
-#wishArt svg { width: 132px; height: auto; display: block; margin-bottom: 6px; }
 
 /* ---------- Profil ---------- */
 body.locked { overflow: hidden; }
 .profile { position: fixed; inset: 0; z-index: 30; background: rgba(0, 0, 0, .55); display: flex; align-items: flex-end; justify-content: center; }
-.profile .page { width: 100%; max-width: 520px; height: 94%; overflow-y: auto; background: var(--ink); border-top: 1px solid var(--line); border-radius: 22px 22px 0 0;
+.profile .page { width: 100%; max-width: 520px; height: 94%; overflow-y: auto; overscroll-behavior: contain; background: var(--ink); border-top: 1px solid var(--line); border-radius: 22px 22px 0 0;
   padding-top: 12px; padding-bottom: calc(32px + env(safe-area-inset-bottom, 0px));
   padding-left: max(22px, env(safe-area-inset-left, 0px)); padding-right: max(22px, env(safe-area-inset-right, 0px)); }
 .p-top { display: flex; justify-content: space-between; align-items: center; }
