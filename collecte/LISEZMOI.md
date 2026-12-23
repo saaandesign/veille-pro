@@ -11,7 +11,7 @@ Il tourne sur GitHub, gratuitement, et n'utilise pas Claude : il ne consomme rie
 
 ## Ce qu'il fait
 
-1. Il lit les sources : les pages carrière des entreprises de ta liste, Adzuna et Arbeitnow.
+1. Il lit les sources : les pages métier de Jobijoba en Île-de-France (motion designer, graphiste, monteur vidéo, directeur artistique…), les pages carrière des entreprises de ta liste et Arbeitnow. Adzuna s'ajoute si une clé est fournie.
 2. Il garde les CDI, CDD et missions freelance à Paris, Rambouillet, Dourdan et 30 km autour, ou en télétravail complet, publiées il y a 14 jours ou moins. Il écarte les stages, alternances et postes hors sujet.
 3. Il note chaque offre sur 100 :
    - intitulé motion ou IA : 55 points ; brand, graphisme ou vidéo : 40 ; social media avec vidéo : 20 ;
@@ -28,6 +28,7 @@ Tout se règle dans [`reglages.json`](reglages.json), modifiable directement sur
 - `cercle1`, `cercle2`, `cercle3` : les intitulés recherchés, du plus proche au plus large ;
 - `outils` et `mots_ia` : ce qui fait monter la note ;
 - `exclure_titre` et `exclure_entreprise` : ce qui élimine une offre ;
+- `jobijoba_metiers` : les métiers dont le robot lit la page sur Jobijoba ;
 - `entreprises` : la liste des pages carrière à surveiller. Le robot trouve seul l'outil de recrutement de chaque entreprise (Lever, Greenhouse, Ashby, Recruitee, SmartRecruiters, Workable). Celles où il ne trouve aucune offre sont listées dans l'app, à la source « Pages carrière non trouvées » (soit elles ne recrutent pas en ce moment, soit leur adresse est différente). On peut alors corriger `slug` (le nom de l'entreprise dans l'adresse de sa page carrière) ou retirer l'entreprise ;
 - `alerte` : la note minimale et l'ancienneté maximale pour recevoir une alerte.
 
@@ -35,7 +36,7 @@ Les mots-clés envoyés depuis le profil de l'app sont aussi pris en compte.
 
 Bon à savoir : les petits studios et agences de la liste de prospection spontanée (Barrage, Supermint, Gorille, Bengale…) ne publient pas leurs offres dans un outil lisible par un robot, et Welcome to the Jungle refuse la lecture automatique. Ils sont donc suivis par la prospection spontanée, et leurs annonces remontent quand même via Adzuna quand elles sont diffusées sur les sites d'emploi.
 
-## La clé Adzuna
+## La clé Adzuna (facultative)
 
 Adzuna rassemble des milliers de sites d'emploi français. Sa clé est gratuite pour une recherche personnelle :
 

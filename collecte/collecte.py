@@ -191,16 +191,19 @@ def source_jobijoba(reg):
                 titre = re.search(r'offer-header-title">\s*([^<]+)', bloc)
                 if not (lien and titre):
                     continue
-                features = [nettoyer_html(f) for f in re.findall(r'<span class="feature">(.*?)</span>\s*</span>|<span class="feature">(.*?)</span>', bloc, re.S) for f in f if f]
-                entreprise = re.search(r'&quot;customerName&quot;:&quot;(.*?)&quot;', bloc)
+                feats = re.findall(r'icon-([a-z-]+)"></span>\s*</span>\s*<span>([^<]+)</span>', bloc)
+                par_type = {}
+                for icone, valeur in feats:
+                    par_type.setdefault(icone, []).append(html.unescape(valeur).strip())
+                marque = re.search(r'&quot;brand&quot;:&quot;(.*?)&quot;', bloc)
+                entreprise = (par_type.get("apartment") or [""])[0] or (html.unescape(marque.group(1)) if marque and marque.group(1) != "none" else "")
                 date = re.search(r'publication_date">\s*([^<]+)', bloc)
                 desc = re.search(r'class="description">(.*?)</span>\s*</div>', bloc, re.S)
-                lieu = re.search(r'icon-map-marker.*?<span>([^<]+)</span>', bloc, re.S)
                 offres.append({
                     "titre": html.unescape(titre.group(1)).strip(),
-                    "entreprise": html.unescape(entreprise.group(1)).replace("\\/", "/") if entreprise else "",
-                    "lieu": html.unescape(lieu.group(1)).strip() if lieu else "", "teletravail": None,
-                    "contrat": " ".join(features), "publiee": date_jobijoba(date.group(1)) if date else None,
+                    "entreprise": entreprise.replace("\\/", "/"),
+                    "lieu": (par_type.get("map-marker") or [""])[0], "teletravail": None,
+                    "contrat": " ".join(par_type.get("register", [])), "publiee": date_jobijoba(date.group(1)) if date else None,
                     "lien": lien.group(1), "texte": nettoyer_html(desc.group(1)) if desc else "",
                     "source": "Jobijoba", "ref": lien.group(1).rsplit("/", 1)[-1], "zone_sure": region != "",
                 })
