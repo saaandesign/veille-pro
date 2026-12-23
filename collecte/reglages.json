@@ -1,0 +1,90 @@
+{
+  "_lisezmoi": "Réglages du robot de collecte. Tu peux modifier ce fichier directement sur GitHub : ajouter un mot-clé, une entreprise ou un mot à exclure. Le robot relit ce fichier à chaque passage.",
+
+  "cercle1": [
+    "motion designer", "motion design", "motion graphic", "graphiste motion", "monteur motion",
+    "ai designer", "ai motion", "designer ia", "créatif ia", "creatif ia", "ai artist", "artiste ia",
+    "ai content creator", "ai content producer", "ai creative", "designer génératif", "génératif",
+    "content designer vidéo", "animateur 2d", "motion"
+  ],
+  "cercle2": [
+    "brand designer", "directeur artistique", "directrice artistique", "direction artistique",
+    "vidéaste", "videaste", "monteur vidéo", "monteuse vidéo", "monteur video", "video editor",
+    "content creator", "créateur de contenu", "créatrice de contenu", "social media designer",
+    "designer graphique", "graphiste", "graphic designer", "visual designer", "creative designer", "art director"
+  ],
+  "cercle3": [
+    "social media manager", "social creative", "content manager", "chargé de communication digitale",
+    "chargée de communication digitale", "community manager", "chef de projet digital"
+  ],
+  "cercle3_exige": ["vidéo", "video", "motion", "montage", "ia", "ai", "intelligence artificielle", "génératif", "generative", "after effects", "premiere"],
+
+  "outils": [
+    "After Effects", "Premiere Pro", "DaVinci Resolve", "Cavalry", "Rive", "Cinema 4D", "Blender",
+    "Illustrator", "Photoshop", "Figma", "CapCut", "Midjourney", "Runway", "Kling", "Veo", "Sora",
+    "Firefly", "Magnific", "ComfyUI", "Stable Diffusion", "Lottie", "3D"
+  ],
+  "mots_ia": [
+    "ia générative", "ia generative", "intelligence artificielle", "generative ai", "genai",
+    "midjourney", "runway", "comfyui", "stable diffusion", "firefly", "kling", "sora", "veo", "magnific", "ai-generated", "outils d'ia", "outils ia"
+  ],
+
+  "exclure_titre": [
+    "stage", "stagiaire", "intern", "internship", "alternance", "alternant", "alternante", "apprenti",
+    "apprentissage", "work-study", "work study", "v.i.e", "volontariat international", "werkstudent", "working student",
+    "bachelor", "école", "ecole", "formation", "formateur", "formatrice", "enseignant", "professeur",
+    "coordinateur pédagogique", "coordinatrice pédagogique", "ux designer", "ui designer", "product designer",
+    "ux/ui", "ui/ux", "développeur", "developer", "engineer", "ingénieur", "data scientist"
+  ],
+  "titre_trop_senior": ["senior", "lead", "head of", "principal", "directeur de création", "creative director", "manager senior"],
+  "exclure_entreprise": ["ernesto", "hiring & apply", "bras droit des dirigeants", "studi", "adopte"],
+
+  "zone": {
+    "villes_adzuna": [
+      { "where": "Paris", "distance": 30 },
+      { "where": "Rambouillet", "distance": 30 },
+      { "where": "Dourdan", "distance": 30 }
+    ],
+    "mots_ok": [
+      "paris", "île-de-france", "ile-de-france", "idf", "hauts-de-seine", "yvelines", "essonne",
+      "seine-saint-denis", "val-de-marne", "val-d'oise", "boulogne", "issy", "levallois", "neuilly",
+      "courbevoie", "puteaux", "la défense", "la defense", "nanterre", "saint-denis", "montreuil",
+      "pantin", "clichy", "saint-ouen", "ivry", "vincennes", "versailles", "saint-quentin-en-yvelines",
+      "guyancourt", "rambouillet", "dourdan", "massy", "palaiseau", "saclay", "évry", "evry", "étampes",
+      "etampes", "les ulis", "orsay", "arpajon", "trappes", "plaisir", "vélizy", "velizy", "meudon",
+      "sèvres", "sevres", "rueil", "malakoff", "montrouge", "gentilly", "bagnolet", "romainville",
+      "aubervilliers", "le pré-saint-gervais", "suresnes", "saint-cloud", "chatou", "saint-germain-en-laye"
+    ],
+    "mots_teletravail": ["remote", "télétravail", "teletravail", "full remote", "100% remote", "anywhere", "à distance"]
+  },
+
+  "adzuna_mots": "motion motiondesign graphiste vidéaste videaste monteur designer créatif creatif IA AI artistique brand content vidéo video",
+
+  "entreprises": [
+    { "nom": "Jellyfish", "slug": "jellyfish", "ats": "ashby" },
+    { "nom": "Homa", "slug": "homa-games", "ats": "workable" },
+    { "nom": "Photoroom", "slug": "photoroom", "ats": "ashby" },
+    { "nom": "Artefact", "slug": "artefact", "ats": "greenhouse" },
+    { "nom": "Alan", "slug": "alan", "ats": "ashby" },
+    { "nom": "Dailymotion", "slug": "dailymotion", "ats": "smartrecruiters" },
+    { "nom": "Back Market", "slug": "backmarket", "ats": "ashby" },
+    { "nom": "Qonto", "slug": "qonto", "ats": "ashby" },
+    { "nom": "Doctolib", "slug": "doctolib", "ats": "ashby" },
+    { "nom": "Ledger", "slug": "ledger", "ats": "ashby" },
+    { "nom": "Swile", "slug": "swile", "ats": "lever" },
+    { "nom": "BlaBlaCar", "slug": "blablacar", "ats": "lever" },
+    { "nom": "Contentsquare", "slug": "contentsquare", "ats": "lever" },
+    { "nom": "Vestiaire Collective", "slug": "vestiairecollective", "ats": "lever" },
+    { "nom": "Malt", "slug": "malt", "ats": "lever" },
+    { "nom": "Pigment", "slug": "pigment", "ats": "lever" },
+    { "nom": "Hugging Face", "slug": "huggingface", "ats": "workable" },
+    { "nom": "Dust", "slug": "dust", "ats": "ashby" },
+    { "nom": "H Company", "slug": "hcompany", "ats": "ashby" },
+    { "nom": "Nabla", "slug": "nabla", "ats": "ashby" },
+    { "nom": "Poolside", "slug": "poolside", "ats": "ashby" }
+  ],
+
+  "alerte": { "note_min": 70, "jours_max": 2, "max_par_passage": 5, "mention": "@saaancrtn" },
+  "garder_jours": 21,
+  "jours_max_collecte": 14
+}
