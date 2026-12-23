@@ -1,0 +1,262 @@
+{
+  "miseAJour": "2026-12-23",
+  "familles": {
+    "studio-ia": "Studios et maisons de production avec une activité IA",
+    "agence": "Agences de pub et social media",
+    "sport": "Sport et événementiel",
+    "marque": "Marques avec un studio créatif interne",
+    "freelance": "Studios pour des missions freelance"
+  },
+  "niveaux": {
+    "reve": "Rêve",
+    "bon": "Bon match",
+    "sur": "Sûr"
+  },
+  "entreprises": [
+    {
+      "id": "barrage",
+      "nom": "Barrage (groupe Bonjour Paris)",
+      "famille": "studio-ia",
+      "niveau": "reve",
+      "signal": "Studio IA lancé en février 2026, orienté luxe",
+      "aVerifier": "Anglais (équipes à New York et Shanghai)",
+      "lien": "https://www.cbnews.fr/node/98862"
+    },
+    {
+      "id": "supermint-division-ia",
+      "nom": "Supermint, division IA",
+      "famille": "studio-ia",
+      "niveau": "reve",
+      "signal": "Division IA créée en juillet 2025",
+      "lien": "https://www.cbnews.fr/node/93947"
+    },
+    {
+      "id": "fred-farid-studio-ai-magination",
+      "nom": "Fred & Farid, studio [Ai]magination",
+      "famille": "studio-ia",
+      "niveau": "reve",
+      "signal": "Studio de production IA depuis janvier 2024, profils mixtes créa et IA",
+      "lien": "https://www.cbnews.fr/node/81369"
+    },
+    {
+      "id": "versus",
+      "nom": "Versus (groupe Heroiks)",
+      "famille": "studio-ia",
+      "niveau": "reve",
+      "signal": "Agence 100 % IA lancée en septembre 2025, environ 15 personnes, spots TV entièrement en IA",
+      "aVerifier": "Anglais (Paris, Berlin, Bangkok)",
+      "lien": "https://www.cbnews.fr/node/94905"
+    },
+    {
+      "id": "studio-ia-de-betc-fullsix-et-prose-on-pixels",
+      "nom": "Studio IA de BETC Fullsix et Prose On Pixels (Havas, Pantin)",
+      "famille": "studio-ia",
+      "niveau": "bon",
+      "signal": "Studio IA depuis 2023 ; BETC Fullsix a aussi cherché un assistant motion en alternance",
+      "lien": "https://www.cbnews.fr/conseil/betc-fullsix-prose-on-pixels-france-lancent-studio-ia"
+    },
+    {
+      "id": "pavillon-noir-studio-ia",
+      "nom": "Pavillon Noir, Studio IA",
+      "famille": "studio-ia",
+      "niveau": "bon",
+      "signal": "Studio IA depuis juin 2024 (Renault, Ray-Ban, Dacia, Benetton)",
+      "lien": "https://www.cbnews.fr/node/85763"
+    },
+    {
+      "id": "nouvelle-vague-studio-ia",
+      "nom": "Nouvelle Vague, Studio IA",
+      "famille": "studio-ia",
+      "niveau": "bon",
+      "signal": "Studio IA lancé en mars 2024",
+      "lien": "https://lareclame.fr/nouvellevague/news/lagence-lance-son-studio-ia"
+    },
+    {
+      "id": "nouveau-monde-studio-reli-ai-f",
+      "nom": "Nouveau Monde, studio Reli[AI]f (groupe Ceetadel)",
+      "famille": "studio-ia",
+      "niveau": "bon",
+      "signal": "Studio créatif IA depuis septembre 2024",
+      "lien": "https://www.cbnews.fr/node/87188"
+    },
+    {
+      "id": "il-est-une-fois",
+      "nom": "IL EST UNE FOIS (Paris 6e)",
+      "famille": "studio-ia",
+      "niveau": "bon",
+      "signal": "100 % vidéo IA, équipe de 4 : plutôt des missions freelance",
+      "lien": "https://www.lafabriquedunet.fr/agences/pages/agences-video-ia"
+    },
+    {
+      "id": "gorille",
+      "nom": "Gorille (Paris 1er)",
+      "famille": "studio-ia",
+      "niveau": "bon",
+      "signal": "20 personnes, moitié de l'activité en vidéo IA, fait du motion",
+      "lien": "https://www.lafabriquedunet.fr/agences/pages/agences-video-ia"
+    },
+    {
+      "id": "interactive-studio",
+      "nom": "Interactive Studio (Paris 17e)",
+      "famille": "studio-ia",
+      "niveau": "bon",
+      "signal": "Films, pubs et avatars en IA",
+      "lien": "https://obeevi.fr/blog/les-7-meilleures-agences-video-ia-en-france-en-2026"
+    },
+    {
+      "id": "alt-studio",
+      "nom": "Alt-Studio (Antony)",
+      "famille": "studio-ia",
+      "niveau": "bon",
+      "signal": "Films 3D pour le luxe, décors générés par IA",
+      "aVerifier": "3D",
+      "lien": "https://www.lafabriquedunet.fr/agences/pages/agences-video-ia"
+    },
+    {
+      "id": "bengale",
+      "nom": "Bengale (Paris 10e)",
+      "famille": "studio-ia",
+      "niveau": "bon",
+      "signal": "40 % vidéo IA, références Rolex, Lancôme, Martell",
+      "lien": "https://www.lafabriquedunet.fr/agences/pages/agences-motion-design-ile-de-france-paris"
+    },
+    {
+      "id": "polaire-studios",
+      "nom": "Polaire Studios (Paris 19e)",
+      "famille": "studio-ia",
+      "niveau": "sur",
+      "signal": "Équipe de 6, moitié vidéo IA, motion",
+      "lien": "https://www.lafabriquedunet.fr/agences/pages/agences-video-ia"
+    },
+    {
+      "id": "kyma-production",
+      "nom": "Kyma Production (Paris)",
+      "famille": "studio-ia",
+      "niveau": "sur",
+      "signal": "Équipe de 5, 80 % vidéo IA",
+      "lien": "https://www.lafabriquedunet.fr/agences/pages/agences-video-ia"
+    },
+    {
+      "id": "vaaden",
+      "nom": "VAADEN (Paris)",
+      "famille": "studio-ia",
+      "niveau": "sur",
+      "signal": "Équipe de 6, moitié vidéo IA, motion",
+      "lien": "https://www.lafabriquedunet.fr/agences/pages/agences-video-ia"
+    },
+    {
+      "id": "obeevi",
+      "nom": "Obeevi (Malakoff)",
+      "famille": "studio-ia",
+      "niveau": "sur",
+      "signal": "Équipe de 10, 70 % vidéo IA, motion et aftermovies",
+      "lien": "https://www.lafabriquedunet.fr/agences/pages/agences-video-ia"
+    },
+    {
+      "id": "signs-films",
+      "nom": "SIGNS Films (Ivry-sur-Seine)",
+      "famille": "studio-ia",
+      "niveau": "sur",
+      "signal": "Films de marque et luxe, offre vidéo IA",
+      "lien": "https://www.lafabriquedunet.fr/agences/pages/agences-video-ia"
+    },
+    {
+      "id": "ogilvy-paris",
+      "nom": "Ogilvy Paris",
+      "famille": "agence",
+      "niveau": "reve",
+      "signal": "Ton ancienne agence : passe par tes anciens collègues"
+    },
+    {
+      "id": "angie",
+      "nom": "Angie",
+      "famille": "agence",
+      "niveau": "bon",
+      "signal": "Agence française qui a mis l'IA dans tous ses services",
+      "lien": "https://www.cbnews.fr/lq5847291c/bien-nees-les-agences-ia-natives.html"
+    },
+    {
+      "id": "jellyfish",
+      "nom": "Jellyfish",
+      "famille": "agence",
+      "niveau": "bon",
+      "signal": "IA dans toute la chaîne créative, outil maison",
+      "aVerifier": "Anglais (groupe international)",
+      "lien": "https://www.cbnews.fr/lq5847291c/bien-nees-les-agences-ia-natives.html"
+    },
+    {
+      "id": "extreme-agency",
+      "nom": "Extreme Agency (Clichy)",
+      "famille": "agence",
+      "niveau": "sur",
+      "signal": "Ton ancienne agence en alternance"
+    },
+    {
+      "id": "sportfive",
+      "nom": "Sportfive",
+      "famille": "sport",
+      "niveau": "reve",
+      "signal": "Marketing sportif avec social media, branding et contenus (Ligue nationale de rugby, Decathlon)",
+      "aVerifier": "Anglais (groupe international)",
+      "lien": "https://jai-un-pote-dans-la.com/agence/sportfive/"
+    },
+    {
+      "id": "aso-organisateur-du-tour-de-france",
+      "nom": "ASO, organisateur du Tour de France",
+      "famille": "sport",
+      "niveau": "reve",
+      "signal": "Tu as travaillé sur le Tour 2019",
+      "aVerifier": "Existence d'une équipe de contenus en interne"
+    },
+    {
+      "id": "eligans",
+      "nom": "Eligans (Sports by Eligans)",
+      "famille": "sport",
+      "niveau": "bon",
+      "signal": "Contenus sport pour la FFT, Roland-Garros, ASO : ton univers",
+      "aVerifier": "Article de 2022, activité actuelle",
+      "lien": "https://www.cbnews.fr/node/68557"
+    },
+    {
+      "id": "euro-media",
+      "nom": "Euro Media",
+      "famille": "sport",
+      "niveau": "sur",
+      "signal": "Ton ancien employeur (PSG, NBA Paris Games)"
+    },
+    {
+      "id": "gravity-media",
+      "nom": "Gravity Media",
+      "famille": "sport",
+      "niveau": "sur",
+      "signal": "Ton ancien employeur (Roland-Garros)",
+      "aVerifier": "Anglais (groupe international)"
+    },
+    {
+      "id": "mistral-ai",
+      "nom": "Mistral AI",
+      "famille": "marque",
+      "niveau": "reve",
+      "signal": "A recruté un motion designer en CDI (offre fermée), IA en atout",
+      "aVerifier": "Anglais ; l'offre demandait plus de 5 ans de motion",
+      "lien": "https://www.welcometothejungle.com/fr/companies/mistral-ai/jobs/motion-designer_paris"
+    },
+    {
+      "id": "homa",
+      "nom": "Homa (jeux mobiles)",
+      "famille": "marque",
+      "niveau": "bon",
+      "signal": "A recruté un motion designer en juin 2026, avec usage de l'IA demandé",
+      "aVerifier": "Anglais ; 3D (Blender, Unity)",
+      "lien": "https://www.ziprecruiter.fr/jobs/551312700-motion-designer-gaming-a-homa"
+    },
+    {
+      "id": "moonky",
+      "nom": "Moonky (Paris 17e)",
+      "famille": "freelance",
+      "niveau": "sur",
+      "signal": "Studio vidéo et motion de 8 personnes (Sodexo)",
+      "lien": "https://www.lafabriquedunet.fr/agences/pages/agences-motion-design-ile-de-france-paris"
+    }
+  ]
+}

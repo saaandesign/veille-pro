@@ -10,6 +10,7 @@ complète le jour où l'on signe.
   (récente, moyenne ou ancienne) et une fiche détaillée pour chaque offre.
 - **Candidatures** : « J'ai postulé », puis Relancée, Entretien, Signé ou Refus.
   Ces informations restent uniquement sur le téléphone.
+- **Prospection** : les candidatures spontanées. Une liste d'entreprises (studios IA, agences, sport, marques, studios freelance), classées « rêve », « bon match » ou « sûr », avec des étapes (À étudier, Prêt, Contacté, Relancé, Réponse, Rendez-vous, Pas maintenant), des rappels de relance à 5 et 12 jours et de recontact à 3 mois, un compteur de 5 contacts par semaine et les modèles de messages à copier. Les contacts (noms, e-mails, LinkedIn) restent uniquement sur le téléphone.
 - **Tendances** : les compétences et outils les plus demandés, avec un conseil.
 
 ## Comment elle est faite
@@ -87,3 +88,21 @@ Rempli par le fil « Rédiger mes lettres de motivation » quand une candidature
 ```
 
 Étapes : Prête, Envoyée, Relancée, Entretien, Signé, Refus. Une candidature « Prête » affiche un bouton « Postuler » (lien ou e-mail), puis « C'est envoyé ».
+
+## Format de `data/prospects.json`
+
+La liste des entreprises à prospecter. Le dépôt est public : uniquement des noms d'entreprises et des infos publiques, jamais le nom ni l'e-mail d'une personne.
+
+```json
+{
+  "miseAJour": "2026-12-23",
+  "familles": { "studio-ia": "Studios et maisons de production avec une activité IA" },
+  "niveaux": { "reve": "Rêve", "bon": "Bon match", "sur": "Sûr" },
+  "entreprises": [
+    { "id": "kyma-production", "nom": "Kyma Production (Paris)", "famille": "studio-ia", "niveau": "sur",
+      "signal": "Équipe de 5, 80 % vidéo IA", "aVerifier": "facultatif", "lien": "https://…" }
+  ]
+}
+```
+
+Garder le même `id` quand une entreprise est mise à jour : c'est lui qui relie l'entreprise au suivi enregistré sur le téléphone.

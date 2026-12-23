@@ -367,6 +367,7 @@ async function renderProfile() {
   $("#pNom").value = profile.nom || "";
   $("#pLieu").value = profile.localisation || "";
   $("#pLinkedin").value = profile.linkedin || "";
+  $("#pShowreel").value = profile.showreel || "";
   $("#pKeys").innerHTML = (profile.motsCles || []).map((k, n) => `<span class="tag key">${esc(k)}<button aria-label="Retirer ${esc(k)}" data-k="${n}">×</button></span>`).join("")
     || '<span class="hint">Aucun mot-clé pour l\'instant.</span>';
   $$("#pKeys [data-k]").forEach((b) => (b.onclick = () => { profile.motsCles.splice(Number(b.dataset.k), 1); saveProfile(); renderProfile(); }));
@@ -491,6 +492,7 @@ async function refresh() {
   }
   await mergeRemote();
   renderAll();
+  if (typeof loadProspects === "function") await loadProspects();
 }
 
 function renderAll() { renderList(); renderStages(); renderTrends(); paintEye(); }
@@ -524,6 +526,7 @@ function wire() {
   $("#pNom").oninput = (e) => { profile.nom = e.target.value; saveProfile(); };
   $("#pLieu").oninput = (e) => { profile.localisation = e.target.value; saveProfile(); };
   $("#pLinkedin").oninput = (e) => { profile.linkedin = e.target.value; saveProfile(); };
+  $("#pShowreel").oninput = (e) => { profile.showreel = e.target.value.trim(); saveProfile(); };
   $("#pKeyAdd").onclick = addKeyword;
   $("#pKeyInput").onkeydown = (e) => { if (e.key === "Enter") { e.preventDefault(); addKeyword(); } };
   $("#pSend").onclick = sendToVeille;
