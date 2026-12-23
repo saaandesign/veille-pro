@@ -107,7 +107,7 @@ def lire_json(url, entetes=None, essais=2):
 def source_adzuna(reg):
     app_id, app_key = os.environ.get("ADZUNA_APP_ID"), os.environ.get("ADZUNA_APP_KEY")
     if not (app_id and app_key):
-        raise RuntimeError("Clé Adzuna absente (à ajouter dans les réglages secrets du dépôt).")
+        raise RuntimeError("Pas de clé Adzuna : source facultative, non utilisée.")
     offres = []
     for ville in reg["zone"]["villes_adzuna"]:
         for page in (1, 2):
@@ -148,6 +148,65 @@ def source_arbeitnow(reg):
         if not data.get("links", {}).get("next"):
             break
         time.sleep(1)
+    return offres
+
+
+MOIS = {"janvier": 1, "fevrier": 2, "mars": 3, "avril": 4, "mai": 5, "juin": 6, "juillet": 7,
+        "aout": 8, "septembre": 9, "octobre": 10, "novembre": 11, "decembre": 12}
+
+
+def date_jobijoba(texte):
+    """« Il y a 11 h », « Il y a 3 jours », « 21 décembre » → datetime UTC, ou None."""
+    t = normal(texte).strip()
+    m = re.search(r"il y a (\d+)\s*(min|h|heure|j|jour)", t)
+    if m:
+        n, u = int(m.group(1)), m.group(2)
+        return MAINTENANT - (timedelta(minutes=n) if u == "min" else timedelta(hours=n) if u[0] == "h" else timedelta(days=n))
+    if "aujourd" in t:
+        return MAINTENANT
+    if "hier" in t:
+        return MAINTENANT - timedelta(days=1)
+    m = re.search(r"(\d{1,2})\s+([a-z]+)", t)
+    if m and m.group(2) in MOIS:
+        d = datetime(MAINTENANT.year, MOIS[m.group(2)], int(m.group(1)), 12, tzinfo=timezone.utc)
+        return d.replace(year=d.year - 1) if d > MAINTENANT + timedelta(days=1) else d
+    return None
+
+
+def source_jobijoba(reg):
+    """Pages métier de Jobijoba (autorisées par son robots.txt, contrairement à sa recherche)."""
+    offres, lues = [], 0
+    for metier in reg["jobijoba_metiers"]:
+        for region in reg["jobijoba_regions"]:
+            url = f"https://www.jobijoba.com/fr/emploi/{urllib.parse.quote_plus(metier)}/{region}"
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": AGENT, "Accept": "text/html"})
+                with urllib.request.urlopen(req, timeout=25) as r:
+                    page = r.read().decode("utf-8", "replace")
+            except urllib.error.HTTPError:
+                continue
+            lues += 1
+            for bloc in re.split(r'<div class="offer" data-id="ad_', page)[1:]:
+                lien = re.search(r'href="(https://www\.jobijoba\.com/fr/annonce/[^"]+)"', bloc)
+                titre = re.search(r'offer-header-title">\s*([^<]+)', bloc)
+                if not (lien and titre):
+                    continue
+                features = [nettoyer_html(f) for f in re.findall(r'<span class="feature">(.*?)</span>\s*</span>|<span class="feature">(.*?)</span>', bloc, re.S) for f in f if f]
+                entreprise = re.search(r'&quot;customerName&quot;:&quot;(.*?)&quot;', bloc)
+                date = re.search(r'publication_date">\s*([^<]+)', bloc)
+                desc = re.search(r'class="description">(.*?)</span>\s*</div>', bloc, re.S)
+                lieu = re.search(r'icon-map-marker.*?<span>([^<]+)</span>', bloc, re.S)
+                offres.append({
+                    "titre": html.unescape(titre.group(1)).strip(),
+                    "entreprise": html.unescape(entreprise.group(1)).replace("\\/", "/") if entreprise else "",
+                    "lieu": html.unescape(lieu.group(1)).strip() if lieu else "", "teletravail": None,
+                    "contrat": " ".join(features), "publiee": date_jobijoba(date.group(1)) if date else None,
+                    "lien": lien.group(1), "texte": nettoyer_html(desc.group(1)) if desc else "",
+                    "source": "Jobijoba", "ref": lien.group(1).rsplit("/", 1)[-1], "zone_sure": region != "",
+                })
+            time.sleep(1.5)
+    if not lues:
+        raise RuntimeError("Aucune page métier lisible.")
     return offres
 
 
@@ -446,6 +505,7 @@ def main():
     for nom, fonction in [
         ("Pages carrière", lambda r: source_entreprises(r, rapport)),
         ("Adzuna", source_adzuna),
+        ("Jobijoba", source_jobijoba),
         ("Arbeitnow", source_arbeitnow),
     ]:
         try:
