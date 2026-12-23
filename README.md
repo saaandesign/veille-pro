@@ -68,6 +68,8 @@ Au bout d'une minute, l'app est disponible à l'adresse `https://saaandesign.git
 }
 ```
 
+Champs facultatifs, pour une collecte automatique sans rédaction : `pourquoi`, `missions`, `attendus` et `angle` peuvent être vides ou absents. `source` (ex. « Adzuna »), `reperee` (date et heure ISO du premier repérage, affichée « repérée il y a 40 min »), `famille` (`motion-ia`, `motion`, `brand-video`, `social`) et `motsTrouves` (mots repérés dans l'annonce, qui expliquent la note quand `pourquoi` est vide). `communs` liste les compétences en commun avec le profil. Sans `publiee`, l'âge de l'offre se calcule depuis `reperee`.
+
 Tri dans l'app : « À saisir » (par défaut) classe par match moins 3 points par jour d'ancienneté ; les offres de plus de 14 jours sont masquées, avec un bouton pour les afficher.
 
 Mettre `"exemple": true` affiche « Offres d'exemple » en haut de la liste.

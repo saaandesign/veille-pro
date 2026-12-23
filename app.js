@@ -15,7 +15,9 @@ const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-mo
 
 let data = { offres: [], tendances: [] };
 let cand = readJSON(STORE_KEY, {});
-let profile = readJSON(PROFILE_KEY, { nom: "", localisation: "", linkedin: "", motsCles: [] });
+// Mots-clés proposés au départ : le positionnement motion designer et IA (le social media passe en dernier).
+const DEFAULT_KEYS = ["motion designer", "AI designer", "AI motion designer", "créatif IA", "graphiste motion", "monteur motion designer", "brand designer"];
+let profile = readJSON(PROFILE_KEY, { nom: "", localisation: "", linkedin: "", motsCles: DEFAULT_KEYS.slice() });
 // Tri : "priorite" met en tête les offres fraîches et compatibles, pour postuler parmi les premiers.
 let sortMode = "priorite";
 let showOld = false;
@@ -42,7 +44,19 @@ const ageCls = (d) => (d <= 7 ? "new" : d <= 21 ? "" : "late");
 const ageTxt = (d) => (d === 0 ? "Aujourd'hui" : d === 1 ? "Hier" : `Il y a ${d} j`);
 // Score de priorité : le match compte, mais chaque jour d'ancienneté coûte 3 points.
 const matchOf = (o) => Number(o.match) || 0;
-const priority = (o) => matchOf(o) - 3 * ageDays(o.publiee);
+// Date de l'offre : sa publication, sinon le jour où la veille l'a repérée.
+const dateOf = (o) => o.publiee || (o.reperee ? String(o.reperee).slice(0, 10) : "");
+const ageOf = (o) => ageDays(dateOf(o));
+// « repérée il y a 40 min » : depuis quand la veille a vu l'offre pour la première fois.
+function sinceTxt(iso) {
+  const t = new Date(iso);
+  if (!iso || isNaN(t)) return "";
+  const min = Math.max(0, Math.round((Date.now() - t) / 60000));
+  if (min < 60) return `repérée il y a ${min} min`;
+  if (min < 48 * 60) return `repérée il y a ${Math.round(min / 60)} h`;
+  return "";
+}
+const priority = (o) => matchOf(o) - 3 * ageOf(o);
 // N'accepte que les liens web ou e-mail, pour qu'un lien mal formé dans la veille ne puisse rien exécuter.
 const safeUrl = (u) => (/^(https?:|mailto:)/i.test(String(u || "").trim()) ? String(u).trim() : "");
 const fmtDay = (t, opts) => t.toLocaleDateString("fr-FR", opts);
@@ -115,12 +129,12 @@ function renderList() {
   const L = $("#list");
   const sorters = {
     priorite: (a, b) => priority(b) - priority(a),
-    match: (a, b) => matchOf(b) - matchOf(a) || ageDays(a.publiee) - ageDays(b.publiee),
+    match: (a, b) => matchOf(b) - matchOf(a) || ageOf(a) - ageOf(b),
   };
   const all = [...data.offres].sort(sorters[sortMode] || sorters.priorite);
-  const oldCount = all.filter((o) => ageDays(o.publiee) > OLD_DAYS).length;
-  const offres = showOld ? all : all.filter((o) => ageDays(o.publiee) <= OLD_DAYS);
-  const recent = all.filter((o) => ageDays(o.publiee) <= 7).length;
+  const oldCount = all.filter((o) => ageOf(o) > OLD_DAYS).length;
+  const offres = showOld ? all : all.filter((o) => ageOf(o) <= OLD_DAYS);
+  const recent = all.filter((o) => ageOf(o) <= 7).length;
   const tg = $("#toggleOld");
   tg.hidden = oldCount === 0;
   tg.textContent = showOld ? "Masquer les offres de plus de 2 semaines" : `Voir aussi ${oldCount} offre${oldCount > 1 ? "s" : ""} de plus de 2 semaines`;
@@ -137,12 +151,12 @@ function renderList() {
   $("#lead").classList.toggle("warn", !!stale);
   L.innerHTML = "";
   offres.forEach((o) => {
-    const d = ageDays(o.publiee);
+    const d = ageOf(o);
     const b = document.createElement("button");
     b.className = "offer" + (d > 21 ? " old" : "");
     b.innerHTML = `<span class="o-txt"><p class="o-title">${esc(o.titre)}</p>
       <span class="o-sub">${esc(o.entreprise)} · ${esc(o.contrat)} · ${esc(o.lieu)}</span>
-      <span class="meta">${d <= 2 ? '<span class="fresh">Tout frais</span>' : ""}<span class="age ${ageCls(d)}">${ageTxt(d)}</span>${cand[o.id] ? `<span class="applied${cand[o.id].etape === "Prête" ? " ready" : ""}">${esc(cand[o.id].etape)}</span>` : ""}</span></span>
+      <span class="meta">${d <= 2 ? '<span class="fresh">Tout frais</span>' : ""}<span class="age ${ageCls(d)}">${sinceTxt(o.reperee) || ageTxt(d)}</span>${cand[o.id] ? `<span class="applied${cand[o.id].etape === "Prête" ? " ready" : ""}">${esc(cand[o.id].etape)}</span>` : ""}</span></span>
       <span class="pc">${matchOf(o)}<small>%</small></span>`;
     b.onclick = () => openSheet(o);
     L.appendChild(b);
@@ -208,6 +222,7 @@ const BASE_SKILLS = ["adobe", "photoshop", "illustrator", "indesign", "premiere"
 function commonSkills(o) {
   if (Array.isArray(o.communs) && o.communs.length) return o.communs;
   const keys = [...BASE_SKILLS, ...(profile.motsCles || []).map((k) => k.toLowerCase())];
+  if (!(o.attendus || []).length && Array.isArray(o.motsTrouves)) return o.motsTrouves;
   return (o.attendus || []).filter((a) => { const s = " " + a.toLowerCase() + " "; return keys.some((k) => s.includes(k)); });
 }
 
@@ -218,16 +233,17 @@ const isEmail = (t) => t && t.includes("@") && !t.includes("://");
 function openSheet(o) {
   const c = cand[o.id];
   const i = c ? STAGES.indexOf(c.etape) : -1;
-  const d = o.publiee ? ageDays(o.publiee) : null;
+  const d = dateOf(o) ? ageOf(o) : null;
+  const why = o.pourquoi || (Array.isArray(o.motsTrouves) && o.motsTrouves.length ? "Repéré dans l'annonce : " + o.motsTrouves.join(", ") + "." : "");
   const list = (arr) => (arr && arr.length ? arr : null);
   const communs = commonSkills(o);
   const notYetSent = !c || c.etape === "Prête";
   const canAdvance = c && !notYetSent && c.etape !== "Signé" && c.etape !== "Refus";
 
   $("#sheet").innerHTML = `<div class="grip"></div>
-    ${d !== null && o.publiee ? `<span class="age ${ageCls(d)}">Publiée ${ageTxt(d).toLowerCase()}</span>` : ""}
+    ${d !== null ? `<span class="age ${ageCls(d)}">${o.publiee ? "Publiée " + ageTxt(d).toLowerCase() : sinceTxt(o.reperee) ? "" : "Repérée " + ageTxt(d).toLowerCase()}${o.publiee && sinceTxt(o.reperee) ? " · " : ""}${sinceTxt(o.reperee)}${o.source ? " · " + esc(o.source) : ""}</span>` : ""}
     <h3>${esc(o.titre)}</h3><span class="o-sub">${esc(o.entreprise)}${o.contrat ? " · " + esc(o.contrat) : ""}${o.lieu ? " · " + esc(o.lieu) : ""}</span>
-    ${o.pourquoi ? `<div class="why"><span class="pc">${matchOf(o)}<small>%</small></span><p>${esc(o.pourquoi)}</p></div>` : ""}
+    <div class="why"><span class="pc">${matchOf(o)}<small>%</small></span><p>${esc(why || "Compatibilité estimée avec ton profil.")}</p></div>
     ${communs.length ? `<div class="sec"><h4>Ce qui matche avec ton profil</h4><div class="tags">${communs.map((x) => `<span class="tag match">${esc(x)}</span>`).join("")}</div></div>` : ""}
     ${list(o.missions) ? `<div class="sec"><h4>Missions</h4><ul>${o.missions.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
     ${list(o.attendus) ? `<div class="sec"><h4>Ce qu'ils attendent</h4><div class="tags">${o.attendus.map((x) => `<span class="tag">${esc(x)}</span>`).join("")}</div></div>` : ""}
