@@ -30,7 +30,7 @@
   ],
 
   "exclure_titre": [
-    "stage", "stagiaire", "intern", "internship", "alternance", "alternant", "alternante", "apprenti",
+    "stage", "stagiaire", "intern", "bénévolat", "bénévole", "volunteer", "internship", "alternance", "alternant", "alternante", "apprenti",
     "apprentissage", "work-study", "work study", "v.i.e", "volontariat international", "werkstudent", "working student",
     "bachelor", "école", "ecole", "formation", "formateur", "formatrice", "enseignant", "professeur",
     "coordinateur pédagogique", "coordinatrice pédagogique", "ux designer", "ui designer", "product designer",
