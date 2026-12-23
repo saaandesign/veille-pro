@@ -525,6 +525,15 @@ def main():
     for o in nouvelles[:15]:
         print(f"   {o['match']:3d} % {o['titre']} · {o['entreprise']} · {o['lieu']} · {o.get('publiee', '?')} · {o['source']}")
     if essai:
+        print("Entreprises trouvées :", ", ".join(rapport.get("entreprises_trouvees", [])))
+        print("Offres au titre proche du profil, avant les filtres de zone et de date :")
+        vus = 0
+        for o in brutes:
+            t = normal(o.get("titre", ""))
+            if premier(t, reg["cercle1"] + reg["cercle2"]) and vus < 40:
+                vus += 1
+                d = o["publiee"].date().isoformat() if o.get("publiee") else "?"
+                print(f"   {o['titre']} · {o['entreprise']} · {o.get('lieu')} · {d} · zone={dans_la_zone(o, reg)} · {o['source']}")
         print("Mode essai : rien n'est écrit.")
         return
 
