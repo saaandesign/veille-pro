@@ -20,7 +20,7 @@ let profile = readJSON(PROFILE_KEY, { nom: "", localisation: "", linkedin: "", m
 let sortMode = "priorite";
 let showOld = false;
 const OLD_DAYS = 14; // au-delà, l'offre est masquée par défaut : trop tard pour être parmi les premiers
-try { sortMode = localStorage.getItem("veille-pro:tri") || "priorite"; } catch (e) {}
+try { sortMode = localStorage.getItem("veille-pro:tri") === "match" ? "match" : "priorite"; } catch (e) {}
 
 function readJSON(key, fallback) {
   try { return JSON.parse(localStorage.getItem(key) || "null") || fallback; } catch (e) { return fallback; }
@@ -41,7 +41,14 @@ function ageDays(iso) {
 const ageCls = (d) => (d <= 7 ? "new" : d <= 21 ? "" : "late");
 const ageTxt = (d) => (d === 0 ? "Aujourd'hui" : d === 1 ? "Hier" : `Il y a ${d} j`);
 // Score de priorité : le match compte, mais chaque jour d'ancienneté coûte 3 points.
-const priority = (o) => (Number(o.match) || 0) - 3 * ageDays(o.publiee);
+const matchOf = (o) => Number(o.match) || 0;
+const priority = (o) => matchOf(o) - 3 * ageDays(o.publiee);
+// N'accepte que les liens web ou e-mail, pour qu'un lien mal formé dans la veille ne puisse rien exécuter.
+const safeUrl = (u) => (/^(https?:|mailto:)/i.test(String(u || "").trim()) ? String(u).trim() : "");
+const fmtDay = (t, opts) => t.toLocaleDateString("fr-FR", opts);
+const fmtTime = (t) => t.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
+// Infos d'une candidature : celles de l'offre si elle est encore dans la veille, sinon celles gardées sur le téléphone.
+const offerById = (id) => (data.offres || []).find((x) => String(x.id) === String(id));
 
 /* ---------- Daruma ---------- */
 
@@ -108,8 +115,7 @@ function renderList() {
   const L = $("#list");
   const sorters = {
     priorite: (a, b) => priority(b) - priority(a),
-    recent: (a, b) => ageDays(a.publiee) - ageDays(b.publiee) || b.match - a.match,
-    match: (a, b) => b.match - a.match,
+    match: (a, b) => matchOf(b) - matchOf(a) || ageDays(a.publiee) - ageDays(b.publiee),
   };
   const all = [...data.offres].sort(sorters[sortMode] || sorters.priorite);
   const oldCount = all.filter((o) => ageDays(o.publiee) > OLD_DAYS).length;
@@ -118,14 +124,17 @@ function renderList() {
   const tg = $("#toggleOld");
   tg.hidden = oldCount === 0;
   tg.textContent = showOld ? "Masquer les offres de plus de 2 semaines" : `Voir aussi ${oldCount} offre${oldCount > 1 ? "s" : ""} de plus de 2 semaines`;
-  let maj = "";
-  if (data.derniereVeille) {
-    const t = new Date(data.derniereVeille);
-    maj = ` · veille du ${t.toLocaleDateString("fr-FR", { day: "numeric", month: "short" })} à ${t.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" })}`;
-  } else if (data.miseAJour) {
-    maj = ` · mise à jour le ${new Date(data.miseAJour + "T00:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long" })}`;
+  // Date du dernier passage de la veille : si elle date de plus de 2 jours, on le dit clairement.
+  const last = data.derniereVeille ? new Date(data.derniereVeille) : data.miseAJour ? new Date(data.miseAJour + "T12:00:00") : null;
+  const stale = last && !isNaN(last) && Date.now() - last > 2 * 86400000;
+  let lead = data.exemple ? "Offres d'exemple" : `${recent} nouvelle${recent > 1 ? "s" : ""} cette semaine`;
+  if (last && !isNaN(last)) {
+    lead = stale
+      ? `Veille en pause : dernier passage le ${fmtDay(last, { day: "numeric", month: "long" })}`
+      : `${lead} · veille du ${fmtDay(last, { day: "numeric", month: "short" })} à ${fmtTime(last)}`;
   }
-  $("#lead").textContent = (data.exemple ? "Offres d'exemple" : `${recent} nouvelle${recent > 1 ? "s" : ""} cette semaine`) + maj;
+  $("#lead").textContent = lead;
+  $("#lead").classList.toggle("warn", !!stale);
   L.innerHTML = "";
   offres.forEach((o) => {
     const d = ageDays(o.publiee);
@@ -134,28 +143,31 @@ function renderList() {
     b.innerHTML = `<span class="o-txt"><p class="o-title">${esc(o.titre)}</p>
       <span class="o-sub">${esc(o.entreprise)} · ${esc(o.contrat)} · ${esc(o.lieu)}</span>
       <span class="meta">${d <= 2 ? '<span class="fresh">Tout frais</span>' : ""}<span class="age ${ageCls(d)}">${ageTxt(d)}</span>${cand[o.id] ? `<span class="applied${cand[o.id].etape === "Prête" ? " ready" : ""}">${esc(cand[o.id].etape)}</span>` : ""}</span></span>
-      <span class="pc">${Number(o.match) || 0}<small>%</small></span>`;
+      <span class="pc">${matchOf(o)}<small>%</small></span>`;
     b.onclick = () => openSheet(o);
     L.appendChild(b);
   });
   if (!offres.length) L.innerHTML = oldCount
     ? '<p class="empty">Aucune offre de moins de 2 semaines pour l\'instant. La prochaine veille en apportera de nouvelles.</p>'
-    : '<p class="empty">Pas encore d\'offre aujourd\'hui. Reviens après la veille du matin.</p>';
+    : '<p class="empty">Pas encore d\'offre. Elles apparaîtront après le prochain passage de la veille.</p>';
 }
 
+// Seules les étapes qui contiennent une candidature sont affichées.
 function renderStages() {
-  $("#stages").innerHTML = STAGES.map((st) => {
+  const html = STAGES.map((st) => {
     const items = Object.entries(cand).filter(([, c]) => c.etape === st);
-    return `<div class="stage${items.length ? " on" : ""}"><div class="stage-h"><b>${st}</b><span class="count">${items.length}</span></div>` +
-      (items.length
-        ? items.map(([id, c]) => `<button class="app-row" data-id="${esc(id)}"><span>${esc(c.titre)}</span><span>${esc(c.entreprise)}</span></button>`).join("")
-        : '<p class="empty">Rien pour l\'instant.</p>') + "</div>";
+    if (!items.length) return "";
+    return `<div class="stage on"><div class="stage-h"><b>${st}</b><span class="count">${items.length}</span></div>` +
+      items.map(([id, c]) => {
+        const o = offerById(id) || {};
+        return `<button class="app-row" data-id="${esc(id)}"><span>${esc(o.titre || c.titre || "Offre retirée de la veille")}</span><span>${esc(o.entreprise || c.entreprise || "")}</span></button>`;
+      }).join("") + "</div>";
   }).join("");
+  $("#stages").innerHTML = html || '<p class="empty">Aucune candidature pour l\'instant. Ouvre une offre et touche « Postuler » pour commencer.</p>';
   $$(".app-row").forEach((r) => {
     r.onclick = () => {
       const id = r.dataset.id;
-      const o = data.offres.find((x) => String(x.id) === id) || { id, ...cand[id] };
-      openSheet(o);
+      openSheet(offerById(id) || { id, ...cand[id] });
     };
   });
 }
@@ -163,7 +175,7 @@ function renderStages() {
 function renderTrends() {
   const T = data.tendances || [];
   $("#trends").innerHTML = T.length
-    ? T.map((t) => `<div class="trend"><span>${esc(t.nom)}</span><span class="pct">${Number(t.pct) || 0} %</span><span class="bar"><i style="width:${Number(t.pct) || 0}%"></i></span></div>`).join("")
+    ? T.map((t) => { const p = Math.min(100, Math.max(0, Number(t.pct) || 0)); return `<div class="trend"><span>${esc(t.nom)}</span><span class="pct">${p} %</span><span class="bar"><i style="width:${p}%"></i></span></div>`; }).join("")
     : '<p class="empty">Les tendances apparaîtront après quelques jours de veille.</p>';
   renderSources();
   const tip = $("#tip");
@@ -176,7 +188,7 @@ function renderSources() {
   $("#coulisses").hidden = !S.length && !data.derniereVeille;
   if (data.derniereVeille) {
     const t = new Date(data.derniereVeille);
-    $("#lastRun").textContent = `Dernier passage : ${t.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" })} à ${t.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" })}`;
+    $("#lastRun").textContent = `Dernier passage : ${fmtDay(t, { weekday: "long", day: "numeric", month: "long" })} à ${fmtTime(t)}`;
   }
   $("#sources").innerHTML = S.map((x) => {
     const ok = x.statut === "ok";
@@ -191,7 +203,8 @@ function renderSources() {
 // Compétences de base de Robin, utilisées si la veille n'a pas fourni la liste "communs".
 const BASE_SKILLS = ["adobe", "photoshop", "illustrator", "indesign", "premiere", "after effects", "montage", "vidéo", "video",
   "motion", "graphi", "identité", "branding", "brand", "social", "réseaux", "reels", "tiktok", "formats courts", "tournage",
-  "prise de vue", "ia ", "ia générative", "création", "contenu", "community", "calendrier", "direction artistique", "print", "affiche", "web"];
+  "prise de vue", "ia ", "ia générative", "intelligence artificielle", "génératif", "midjourney", "firefly", "runway", "3d", "cinema 4d",
+  "blender", "animation", "création", "contenu", "community", "calendrier", "direction artistique", "print", "affiche", "web"];
 function commonSkills(o) {
   if (Array.isArray(o.communs) && o.communs.length) return o.communs;
   const keys = [...BASE_SKILLS, ...(profile.motsCles || []).map((k) => k.toLowerCase())];
@@ -214,12 +227,12 @@ function openSheet(o) {
   $("#sheet").innerHTML = `<div class="grip"></div>
     ${d !== null && o.publiee ? `<span class="age ${ageCls(d)}">Publiée ${ageTxt(d).toLowerCase()}</span>` : ""}
     <h3>${esc(o.titre)}</h3><span class="o-sub">${esc(o.entreprise)}${o.contrat ? " · " + esc(o.contrat) : ""}${o.lieu ? " · " + esc(o.lieu) : ""}</span>
-    ${o.pourquoi ? `<div class="why"><span class="pc">${Number(o.match) || 0}<small>%</small></span><p>${esc(o.pourquoi)}</p></div>` : ""}
+    ${o.pourquoi ? `<div class="why"><span class="pc">${matchOf(o)}<small>%</small></span><p>${esc(o.pourquoi)}</p></div>` : ""}
     ${communs.length ? `<div class="sec"><h4>Ce qui matche avec ton profil</h4><div class="tags">${communs.map((x) => `<span class="tag match">${esc(x)}</span>`).join("")}</div></div>` : ""}
     ${list(o.missions) ? `<div class="sec"><h4>Missions</h4><ul>${o.missions.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
     ${list(o.attendus) ? `<div class="sec"><h4>Ce qu'ils attendent</h4><div class="tags">${o.attendus.map((x) => `<span class="tag">${esc(x)}</span>`).join("")}</div></div>` : ""}
     ${o.angle ? `<div class="sec"><h4>Ton angle</h4><p>${esc(o.angle)}</p></div>` : ""}
-    ${o.lien ? `<a class="link" href="${esc(o.lien)}" target="_blank" rel="noopener">Voir l'annonce</a>` : ""}
+    ${safeUrl(o.lien) ? `<a class="link" href="${esc(safeUrl(o.lien))}" target="_blank" rel="noopener">Voir l'annonce</a>` : ""}
     <div id="applyFlow"></div>
     <div class="actions">
       <button class="btn" id="close">Fermer</button>
@@ -234,6 +247,7 @@ function openSheet(o) {
   sheet.scrollTop = 0;
   sheet.style.transform = "";
   $("#sheetBg").hidden = false;
+  document.body.classList.add("locked");
   $("#close").onclick = closeSheet;
   const set = (etape) => {
     cand[o.id] = { ...(c || {}), etape, titre: o.titre, entreprise: o.entreprise, contrat: o.contrat, lieu: o.lieu, date: new Date().toISOString().slice(0, 10) };
@@ -245,7 +259,10 @@ function openSheet(o) {
   if ($("#refus")) $("#refus").onclick = () => set("Refus");
   if ($("#remove")) $("#remove").onclick = () => { delete cand[o.id]; save(); closeSheet(); renderAll(); };
 }
-function closeSheet() { $("#sheetBg").hidden = true; }
+function closeSheet() {
+  $("#sheetBg").hidden = true;
+  if ($("#profile").hidden) document.body.classList.remove("locked");
+}
 
 // Postuler en 3 étapes : le CV, la lettre, puis l'envoi (mail avec pièces jointes, ou site de candidature).
 async function applyFlow(o, c, set) {
@@ -254,7 +271,7 @@ async function applyFlow(o, c, set) {
   const lettres = files.filter((f) => f.type === "lettre");
   const target = (c && c.postuler) || o.postuler || "";
   const email = isEmail(target) ? target : "";
-  const site = !email ? (target || o.lien || "") : "";
+  const site = !email ? safeUrl(target) || safeUrl(o.lien) : "";
   const pick = (arr, name) => arr.length
     ? arr.map((f, k) => `<label class="pick"><input type="radio" name="${name}" value="${f.id}" ${k === 0 ? "checked" : ""}><span>${esc(f.nom)}</span></label>`).join("")
     : "";
@@ -262,7 +279,7 @@ async function applyFlow(o, c, set) {
   $("#startApply").hidden = true;
   $("#applyFlow").innerHTML = `<div class="flow">
     <div class="step"><span class="num">1</span><div><h4>Ton CV</h4>
-      ${cvs.length ? pick(cvs, "cv") : '<p class="hint">Aucun CV pour l\'instant. Ajoute-le dans ton <button class="inline" data-open-profile>profil</button>.</p>'}</div></div>
+      ${cvs.length ? pick(cvs, "cv") : '<p class="hint">Aucun CV pour l\'instant : <button class="inline" data-open-profile>ajoute-le dans ton profil</button></p>'}</div></div>
     <div class="step"><span class="num">2</span><div><h4>Ta lettre</h4>
       ${pick(lettres, "lettre")}<label class="pick"><input type="radio" name="lettre" value="" ${lettres.length ? "" : "checked"}><span>Sans lettre</span></label>
       ${c && c.etape === "Prête" ? '<p class="hint">Ta lettre pour cette offre est prête : télécharge le PDF depuis le fil des lettres et ajoute-le à ton profil.</p>' : ""}</div></div>
@@ -285,9 +302,12 @@ async function applyFlow(o, c, set) {
     try { await navigator.clipboard.writeText(email); $("#copyMail").textContent = "Adresse copiée"; } catch (e) { $("#copyMail").textContent = email; }
   };
   if ($("#sendMail")) $("#sendMail").onclick = async () => {
-    const fs = chosen().map((f) => new File([f.blob], f.nom, { type: f.blob.type || "application/pdf" }));
+    const picked = chosen();
+    const fs = picked.map((f) => new File([f.blob], f.nom, { type: f.blob.type || "application/octet-stream" }));
     const subject = `Candidature : ${o.titre}`;
-    const body = `Bonjour,\n\nJe vous adresse ma candidature pour le poste de ${o.titre}. Vous trouverez mon CV${fs.length > 1 ? " et ma lettre de motivation" : ""} en pièce jointe.\n\nBien à vous,\n${profile.nom || ""}`;
+    const parts = [picked.some((f) => f.type === "cv") && "mon CV", picked.some((f) => f.type === "lettre") && "ma lettre de motivation"].filter(Boolean);
+    const joint = parts.length ? ` Vous trouverez ${parts.join(" et ")} en pièce jointe.` : "";
+    const body = `Bonjour,\n\nJe vous adresse ma candidature pour le poste de ${o.titre}.${joint}\n\nBien à vous,\n${profile.nom || ""}`;
     if (fs.length && navigator.canShare && navigator.canShare({ files: fs })) {
       try { await navigator.share({ files: fs, title: subject, text: body }); return; } catch (e) { if (e.name === "AbortError") return; }
     }
@@ -370,7 +390,9 @@ function sendToVeille() {
     "Zone : " + (profile.localisation || "inchangée"),
   ].join("\n");
   const url = `https://github.com/${REPO}/issues/new?title=${encodeURIComponent("Profil veille")}&body=${encodeURIComponent(body)}`;
-  window.open(url, "_blank", "noopener") || (location.href = url);
+  // window.open avec "noopener" renvoie toujours null : on passe par un lien pour ne pas quitter l'app.
+  const a = Object.assign(document.createElement("a"), { href: url, target: "_blank", rel: "noopener" });
+  a.click();
 }
 
 /* ---------- Gestes : glisser pour fermer, tirer pour actualiser ---------- */
@@ -442,16 +464,20 @@ async function mergeRemote() {
 async function refresh() {
   try {
     const res = await fetch("data/offres.json", { cache: "no-cache" });
-    data = await res.json();
+    if (!res.ok) throw new Error(res.status);
+    const d = await res.json();
+    data = { ...d, offres: Array.isArray(d.offres) ? d.offres : [], tendances: Array.isArray(d.tendances) ? d.tendances : [] };
   } catch (e) {
+    // Hors ligne : on garde l'affichage actuel et les candidatures du téléphone.
+    renderStages(); paintEye();
     $("#lead").textContent = "Impossible de charger la veille. Vérifie ta connexion.";
+    return;
   }
   await mergeRemote();
   renderAll();
-  renderTrends();
 }
 
-function renderAll() { renderList(); renderStages(); paintEye(); }
+function renderAll() { renderList(); renderStages(); renderTrends(); paintEye(); }
 
 /* ---------- Démarrage ---------- */
 
