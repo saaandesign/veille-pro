@@ -1,5 +1,5 @@
 {
-  "miseAJour": "2026-12-23",
+  "miseAJour": "2026-12-24",
   "exemple": false,
   "offres": [
     {
@@ -52,30 +52,6 @@
         "Soirées et week-ends ponctuels"
       ],
       "angle": "Montre 2 ou 3 formats courts institutionnels ou événementiels et insiste sur ta capacité à tourner et monter seul."
-    },
-    {
-      "id": "jobijoba-0a010de48f91d691d21ef2d8b1775c2f",
-      "titre": "Social media manager",
-      "entreprise": "Université Paris-Saclay (OVSQ, Académie spatiale d'Île-de-France)",
-      "contrat": "CDD 1 an",
-      "lieu": "Guyancourt (78), 22 km de Rambouillet",
-      "teletravail": false,
-      "publiee": "2026-12-03",
-      "match": 74,
-      "lien": "https://www.jobijoba.com/fr/annonce/54/0a010de48f91d691d21ef2d8b1775c2f",
-      "pourquoi": "Vrai poste de social media manager près de chez toi, accessible (première expérience appréciée). Moins créatif : animation de communautés et événements. Candidature jusqu'au 30 janvier 2027, prise de poste le 1er février.",
-      "missions": [
-        "Animer Instagram et LinkedIn",
-        "Mobiliser étudiants, chercheurs et industriels",
-        "Organiser ou couvrir des événements"
-      ],
-      "attendus": [
-        "Bac+2 à Master en communication",
-        "CMS et outils de contenu web",
-        "Mesure d'audience",
-        "Anglais B1-B2"
-      ],
-      "angle": "Propose d'ajouter de la vidéo courte à leurs réseaux : c'est ce qui manque dans l'annonce et c'est ton point fort."
     },
     {
       "id": "jobijoba-45d659686e2f3a7437201f2e195d6e83",
@@ -238,6 +214,42 @@
         "Ta zone"
       ],
       "publiee": "2026-12-11"
+    },
+    {
+      "id": "jobijoba-36055c0d7203f703",
+      "titre": "Brand Designer Vidéo & Motion (Responsable Studio) H/F",
+      "entreprise": "linxea",
+      "contrat": "CDI",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 65,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/34ec104f8d471556b64dbacc1d38c00d",
+      "source": "Jobijoba",
+      "reperee": "2026-12-24T14:39+01:00",
+      "famille": "motion",
+      "motsTrouves": [
+        "Motion",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-23"
+    },
+    {
+      "id": "jobijoba-dc75c8e749ca32df",
+      "titre": "Motion Designer – Communication Prévention (H/F)",
+      "entreprise": "Spstn",
+      "contrat": "Freelance",
+      "lieu": "Paris 15ème",
+      "teletravail": false,
+      "match": 65,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/596fe16fb72a928e5a3a8af3b101cf3e",
+      "source": "Jobijoba",
+      "reperee": "2026-12-24T14:39+01:00",
+      "famille": "motion",
+      "motsTrouves": [
+        "Motion designer",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-23"
     },
     {
       "id": "jobijoba-c16bb9e886bed2d0c1d020132a019d26",
@@ -857,6 +869,150 @@
       "publiee": "2026-12-18"
     },
     {
+      "id": "jobijoba-d34d2c9e30a92e91",
+      "titre": "GRAPHISTE H/F",
+      "entreprise": "Ville de Stains",
+      "contrat": "CDI",
+      "lieu": "Stains",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/4c3ba6a0eb0b242416882caca8eb4d59",
+      "source": "Jobijoba",
+      "reperee": "2026-12-24T14:39+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-24"
+    },
+    {
+      "id": "jobijoba-165fdba710160fb4",
+      "titre": "graphiste H/F - EC22337",
+      "entreprise": "Ville de STAINS",
+      "contrat": "CDI",
+      "lieu": "Stains",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/b80922629d70ab314939f4e50537a882",
+      "source": "Jobijoba",
+      "reperee": "2026-12-24T14:39+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-23"
+    },
+    {
+      "id": "jobijoba-22e0c9645beb88d8",
+      "titre": "Graphiste (H/F)",
+      "entreprise": "Mairie de Stains",
+      "contrat": "",
+      "lieu": "Stains",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/3e8e45652d7f66e87233da34138eef2b",
+      "source": "Jobijoba",
+      "reperee": "2026-12-24T14:39+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-23"
+    },
+    {
+      "id": "jobijoba-c86a38323a11abec",
+      "titre": "CAB-B- Photographe / Vidéaste",
+      "entreprise": "Ministère de l'interieur",
+      "contrat": "",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/d7936cd1b9a26e1657cff6e83746803d",
+      "source": "Jobijoba",
+      "reperee": "2026-12-24T14:39+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Vidéaste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-23"
+    },
+    {
+      "id": "jobijoba-a0ad1ebb97491df7",
+      "titre": "Graphiste (h/f)",
+      "entreprise": "Stains",
+      "contrat": "CDI",
+      "lieu": "Stains",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/54605205243d25a1a17be5087ad6bf29",
+      "source": "Jobijoba",
+      "reperee": "2026-12-24T14:39+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-23"
+    },
+    {
+      "id": "jobijoba-d48a3d9d9eac487e",
+      "titre": "Graphiste (h/f) - Bonneuil-sur-Marne",
+      "entreprise": "Fonction publique Territoriale",
+      "contrat": "",
+      "lieu": "Bonneuil-sur-Marne",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/8c58875a6192849c26de05a6974f46ca",
+      "source": "Jobijoba",
+      "reperee": "2026-12-24T14:39+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-23"
+    },
+    {
+      "id": "jobijoba-b5b7e4bb3fe8f92f",
+      "titre": "Directeur Artistique Image - Studio Premium & Leadership",
+      "entreprise": "Bonsoirs",
+      "contrat": "",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/66dddd68b4056d9130d4b7a54250b116",
+      "source": "Jobijoba",
+      "reperee": "2026-12-24T14:39+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-23"
+    },
+    {
+      "id": "jobijoba-b02147b6695bd15b",
+      "titre": "DIRECTEUR ARTISTIQUE - SCÈNES DE GUYANCOURT (h/f) - Mairie de GUYANCOURT",
+      "entreprise": "Fonction publique Territoriale",
+      "contrat": "",
+      "lieu": "Guyancourt",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/08292c1a4dc9f15a5e16e27d73ce18c0",
+      "source": "Jobijoba",
+      "reperee": "2026-12-24T14:39+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-23"
+    },
+    {
       "id": "pagecarriere-d3087d24d63f701a",
       "titre": "Senior Visual Designer (x/f/m)",
       "entreprise": "Doctolib",
@@ -963,6 +1119,60 @@
         "Ta zone"
       ],
       "publiee": "2026-12-15"
+    },
+    {
+      "id": "jobijoba-81f5e8702cb5113c",
+      "titre": "CDI - Directeur artistique Senior (H/F)",
+      "entreprise": "Make Up For Ever",
+      "contrat": "CDI",
+      "lieu": "Levallois-Perret",
+      "teletravail": false,
+      "match": 40,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/0d126cd490028a107dd8a7f4471f0a45",
+      "source": "Jobijoba",
+      "reperee": "2026-12-24T14:39+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-24"
+    },
+    {
+      "id": "jobijoba-f0866f7a84546e82",
+      "titre": "Graphiste & Creative Lead (H/F) - €2.500 - €3.000 Par Mois",
+      "entreprise": "Storkeo",
+      "contrat": "",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 40,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/5a837b950532b86d5ab54590d1abde24",
+      "source": "Jobijoba",
+      "reperee": "2026-12-24T14:39+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-23"
+    },
+    {
+      "id": "jobijoba-e8a2746e107d86d5",
+      "titre": "Directeur Artistique senior H/F - CDI",
+      "entreprise": "Publicis Groupe",
+      "contrat": "CDI",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 40,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/d134b13ca790c842b1466a903f9731ed",
+      "source": "Jobijoba",
+      "reperee": "2026-12-24T14:39+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-23"
     }
   ],
   "tendances": [
@@ -991,14 +1201,14 @@
       "pct": 2
     }
   ],
-  "conseil": "Nouvelle offre à saisir : « Content Creator – Gastronomie & Univers du Luxe Premium (F/H) » chez CULINARY AGENCY (50 %). Postule aujourd'hui, tant qu'elle est fraîche.",
-  "derniereVeille": "2026-12-23T21:33+01:00",
+  "conseil": "Nouvelle offre à saisir : « Brand Designer Vidéo & Motion (Responsable Studio) H/F » chez linxea (65 %). Postule aujourd'hui, tant qu'elle est fraîche.",
+  "derniereVeille": "2026-12-24T14:39+01:00",
   "sources": [
     {
       "nom": "Pages carrière",
       "statut": "ok",
-      "lues": 742,
-      "offres": 1,
+      "lues": 743,
+      "offres": 0,
       "entreprises": [
         "Jellyfish (ashby)",
         "Homa (workable)",
@@ -1032,14 +1242,14 @@
     {
       "nom": "Jobijoba",
       "statut": "ok",
-      "lues": 290,
-      "offres": 3
+      "lues": 283,
+      "offres": 13
     },
     {
       "nom": "Arbeitnow",
       "statut": "ok",
       "lues": 900,
-      "offres": 1
+      "offres": 0
     }
   ],
   "motsClesProfil": []
