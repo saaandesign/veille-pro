@@ -1013,6 +1013,24 @@
       "publiee": "2026-12-23"
     },
     {
+      "id": "jobijoba-3b85a26742af97e0",
+      "titre": "Graphiste",
+      "entreprise": "Mairie",
+      "contrat": "CDD",
+      "lieu": "Juvisy-sur-Orge",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/a05d7deaa40a0e911a9154d5b92277f0",
+      "source": "Jobijoba",
+      "reperee": "2026-12-24T20:53+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-21"
+    },
+    {
       "id": "pagecarriere-d3087d24d63f701a",
       "titre": "Senior Visual Designer (x/f/m)",
       "entreprise": "Doctolib",
@@ -1201,13 +1219,13 @@
       "pct": 2
     }
   ],
-  "conseil": "Nouvelle offre à saisir : « Brand Designer Vidéo & Motion (Responsable Studio) H/F » chez linxea (65 %). Postule aujourd'hui, tant qu'elle est fraîche.",
-  "derniereVeille": "2026-12-24T14:39+01:00",
+  "conseil": "Nouvelle offre à saisir : « Graphiste » chez Mairie (50 %). Postule aujourd'hui, tant qu'elle est fraîche.",
+  "derniereVeille": "2026-12-24T20:53+01:00",
   "sources": [
     {
       "nom": "Pages carrière",
       "statut": "ok",
-      "lues": 743,
+      "lues": 742,
       "offres": 0,
       "entreprises": [
         "Jellyfish (ashby)",
@@ -1242,8 +1260,8 @@
     {
       "nom": "Jobijoba",
       "statut": "ok",
-      "lues": 283,
-      "offres": 13
+      "lues": 286,
+      "offres": 1
     },
     {
       "nom": "Arbeitnow",
