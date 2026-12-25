@@ -1,5 +1,5 @@
 {
-  "miseAJour": "2026-12-24",
+  "miseAJour": "2026-12-25",
   "exemple": false,
   "offres": [
     {
@@ -250,6 +250,24 @@
         "Ta zone"
       ],
       "publiee": "2026-12-23"
+    },
+    {
+      "id": "jobijoba-78a8fe67b0305836",
+      "titre": "Vidéaste Motion Designer (H/F) - €12,0 Par Heure - Temps Partiel",
+      "entreprise": "Insercall",
+      "contrat": "",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 65,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/8cbff36333a47ab70d17798a184a6945",
+      "source": "Jobijoba",
+      "reperee": "2026-12-25T01:02+01:00",
+      "famille": "motion",
+      "motsTrouves": [
+        "Motion designer",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-24"
     },
     {
       "id": "jobijoba-c16bb9e886bed2d0c1d020132a019d26",
@@ -1031,6 +1049,24 @@
       "publiee": "2026-12-21"
     },
     {
+      "id": "jobijoba-f2090b25fbe4df2c",
+      "titre": "Graphiste Export & Designer Packaging - Cdi - €30.000 - €32.000 Par An",
+      "entreprise": "La Rosée",
+      "contrat": "CDI",
+      "lieu": "Montrouge",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/51ef35b3511a2411b2c6f37273f6d523",
+      "source": "Jobijoba",
+      "reperee": "2026-12-25T01:02+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-24"
+    },
+    {
       "id": "pagecarriere-d3087d24d63f701a",
       "titre": "Senior Visual Designer (x/f/m)",
       "entreprise": "Doctolib",
@@ -1219,8 +1255,8 @@
       "pct": 2
     }
   ],
-  "conseil": "Nouvelle offre à saisir : « Graphiste » chez Mairie (50 %). Postule aujourd'hui, tant qu'elle est fraîche.",
-  "derniereVeille": "2026-12-24T20:53+01:00",
+  "conseil": "Nouvelle offre à saisir : « Vidéaste Motion Designer (H/F) - €12,0 Par Heure - Temps Partiel » chez Insercall (65 %). Postule aujourd'hui, tant qu'elle est fraîche.",
+  "derniereVeille": "2026-12-25T01:02+01:00",
   "sources": [
     {
       "nom": "Pages carrière",
@@ -1260,8 +1296,8 @@
     {
       "nom": "Jobijoba",
       "statut": "ok",
-      "lues": 286,
-      "offres": 1
+      "lues": 285,
+      "offres": 2
     },
     {
       "nom": "Arbeitnow",
