@@ -1067,6 +1067,24 @@
       "publiee": "2026-12-24"
     },
     {
+      "id": "jobijoba-8d66a1ff9ecf5239",
+      "titre": "Vidéaste (h/f) - Le Blanc-Mesnil",
+      "entreprise": "Fonction publique Territoriale",
+      "contrat": "",
+      "lieu": "Le Blanc-Mesnil",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/d2800c62761b0ac4388285b3606438ae",
+      "source": "Jobijoba",
+      "reperee": "2026-12-25T14:29+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Vidéaste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-24"
+    },
+    {
       "id": "pagecarriere-d3087d24d63f701a",
       "titre": "Senior Visual Designer (x/f/m)",
       "entreprise": "Doctolib",
@@ -1227,36 +1245,54 @@
         "Ta zone"
       ],
       "publiee": "2026-12-23"
+    },
+    {
+      "id": "arbeitnow-fb8bc533de1abd06",
+      "titre": "Social Media Manager",
+      "entreprise": "Joko",
+      "contrat": "Freelance",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 30,
+      "lien": "https://www.arbeitnow.fr/jobs/companies/joko/social-media-manager-paris-294172",
+      "source": "Arbeitnow",
+      "reperee": "2026-12-25T14:29+01:00",
+      "famille": "social",
+      "motsTrouves": [
+        "Social media manager",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-25"
     }
   ],
   "tendances": [
     {
       "nom": "5 à 8 ans en stratégie social media",
-      "pct": 2
+      "pct": 1
     },
     {
       "nom": "Montage vidéo (y compris avec IA)",
-      "pct": 2
+      "pct": 1
     },
     {
       "nom": "Meta Business, Google Ads",
-      "pct": 2
+      "pct": 1
     },
     {
       "nom": "Anglais",
-      "pct": 2
+      "pct": 1
     },
     {
       "nom": "Disponible week-ends, déplacements",
-      "pct": 2
+      "pct": 1
     },
     {
       "nom": "Adobe Creative Cloud, Canva, CapCut",
-      "pct": 2
+      "pct": 1
     }
   ],
-  "conseil": "Nouvelle offre à saisir : « Vidéaste Motion Designer (H/F) - €12,0 Par Heure - Temps Partiel » chez Insercall (65 %). Postule aujourd'hui, tant qu'elle est fraîche.",
-  "derniereVeille": "2026-12-25T01:02+01:00",
+  "conseil": "Nouvelle offre à saisir : « Vidéaste (h/f) - Le Blanc-Mesnil » chez Fonction publique Territoriale (50 %). Postule aujourd'hui, tant qu'elle est fraîche.",
+  "derniereVeille": "2026-12-25T14:29+01:00",
   "sources": [
     {
       "nom": "Pages carrière",
@@ -1296,14 +1332,14 @@
     {
       "nom": "Jobijoba",
       "statut": "ok",
-      "lues": 285,
-      "offres": 2
+      "lues": 280,
+      "offres": 1
     },
     {
       "nom": "Arbeitnow",
       "statut": "ok",
       "lues": 900,
-      "offres": 0
+      "offres": 1
     }
   ],
   "motsClesProfil": []
