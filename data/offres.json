@@ -1,5 +1,5 @@
 {
-  "miseAJour": "2026-12-25",
+  "miseAJour": "2026-12-26",
   "exemple": false,
   "offres": [
     {
@@ -1085,6 +1085,78 @@
       "publiee": "2026-12-24"
     },
     {
+      "id": "jobijoba-1f8bde21a4315538",
+      "titre": "Monteur Vidéo Social First — Création & Prod - €36.000 - €40.000 Par An",
+      "entreprise": "Horace",
+      "contrat": "",
+      "lieu": "Gentilly",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/99a8a5a4c7674042a288baf6999469f8",
+      "source": "Jobijoba",
+      "reperee": "2026-12-26T00:50+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Monteur vidéo",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-25"
+    },
+    {
+      "id": "jobijoba-a2ce655228f7dfa4",
+      "titre": "Cdi - Directeur Artistique Middle F/H/Nb",
+      "entreprise": "Havas Life",
+      "contrat": "CDI",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/98b11c9fb0c6fa5e9d0fbe45f811caaa",
+      "source": "Jobijoba",
+      "reperee": "2026-12-26T00:50+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-25"
+    },
+    {
+      "id": "jobijoba-09d813e86c6b34c2",
+      "titre": "Graphiste (h/f) - Stains",
+      "entreprise": "Fonction publique Territoriale",
+      "contrat": "",
+      "lieu": "Stains",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/47d7499ee964c8075d2fca25e485a030",
+      "source": "Jobijoba",
+      "reperee": "2026-12-26T00:50+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-25"
+    },
+    {
+      "id": "jobijoba-a811fa5c1e22a69c",
+      "titre": "graphiste - Mairie de JUVISY-SUR-ORGE",
+      "entreprise": "Choisir le Service Public",
+      "contrat": "",
+      "lieu": "Juvisy-sur-Orge",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/4a91103bca7c7e4951b9f249705f2fa8",
+      "source": "Jobijoba",
+      "reperee": "2026-12-26T00:50+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-25"
+    },
+    {
       "id": "pagecarriere-d3087d24d63f701a",
       "titre": "Senior Visual Designer (x/f/m)",
       "entreprise": "Doctolib",
@@ -1291,8 +1363,8 @@
       "pct": 1
     }
   ],
-  "conseil": "Nouvelle offre à saisir : « Vidéaste (h/f) - Le Blanc-Mesnil » chez Fonction publique Territoriale (50 %). Postule aujourd'hui, tant qu'elle est fraîche.",
-  "derniereVeille": "2026-12-25T20:41+01:00",
+  "conseil": "Nouvelle offre à saisir : « Monteur Vidéo Social First — Création & Prod - €36.000 - €40.000 Par An » chez Horace (50 %). Postule aujourd'hui, tant qu'elle est fraîche.",
+  "derniereVeille": "2026-12-26T00:50+01:00",
   "sources": [
     {
       "nom": "Pages carrière",
@@ -1333,7 +1405,7 @@
       "nom": "Jobijoba",
       "statut": "ok",
       "lues": 280,
-      "offres": 0
+      "offres": 4
     },
     {
       "nom": "Arbeitnow",
