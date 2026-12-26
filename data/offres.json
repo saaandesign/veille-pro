@@ -3,32 +3,6 @@
   "exemple": false,
   "offres": [
     {
-      "id": "jobijoba-912b7b6d3f52dceb55f20956fe550d35",
-      "titre": "Digital & Content Manager",
-      "entreprise": "Fédération Française de Cyclisme",
-      "contrat": "Non précisé",
-      "lieu": "Montigny-le-Bretonneux (78), 20 km de Rambouillet",
-      "teletravail": false,
-      "publiee": "2026-12-05",
-      "match": 86,
-      "lien": "https://www.jobijoba.com/fr/annonce/54/912b7b6d3f52dceb55f20956fe550d35",
-      "pourquoi": "Social media dans le sport, avec un studio et une web TV à gérer : c'est ta famille n°3 et ton passé broadcast sur le Tour de France parle directement au cyclisme. Seul frein : 5 à 8 ans de pilotage social media demandés.",
-      "missions": [
-        "Définir la ligne éditoriale des réseaux de la FFC (équipe de France, événements)",
-        "Créer du contenu et lancer des campagnes social media et display",
-        "Gérer le studio et la web TV",
-        "Encadrer stagiaires, alternants et prestataires"
-      ],
-      "attendus": [
-        "5 à 8 ans en stratégie social media",
-        "Montage vidéo (y compris avec IA)",
-        "Meta Business, Google Ads",
-        "Anglais",
-        "Disponible week-ends, déplacements"
-      ],
-      "angle": "Ouvre sur le Tour de France et la vidéo broadcast, puis montre un compte que tu as fait grandir avec des chiffres avant/après."
-    },
-    {
       "id": "jobijoba-5567e49c429081f150eaf09798e6f7f2",
       "titre": "Chargé de communication numérique",
       "entreprise": "Mairie de Versailles",
@@ -1157,6 +1131,60 @@
       "publiee": "2026-12-25"
     },
     {
+      "id": "jobijoba-9b4d6027088486eb",
+      "titre": "Tiktok Reels Content Creator - €38.000 Par An",
+      "entreprise": "Horace",
+      "contrat": "",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/5ebac08b8cec2a13307c33a37a791dd3",
+      "source": "Jobijoba",
+      "reperee": "2026-12-26T13:42+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Content creator",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-25"
+    },
+    {
+      "id": "jobijoba-60ba0e132fc6695c",
+      "titre": "DICOM : Photographe-vidéaste polyvalent",
+      "entreprise": "Choisir le Service Public",
+      "contrat": "",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/2e27c35345df039d1e8c27ba431bc694",
+      "source": "Jobijoba",
+      "reperee": "2026-12-26T13:42+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Vidéaste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-25"
+    },
+    {
+      "id": "jobijoba-574e4f2766322164",
+      "titre": "graphiste - Mairie de JUVISY-SUR-ORGE",
+      "entreprise": "Fonction publique Territoriale",
+      "contrat": "",
+      "lieu": "Juvisy-sur-Orge",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/56d821009e88cf65e01c0eaee12920c7",
+      "source": "Jobijoba",
+      "reperee": "2026-12-26T13:42+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-25"
+    },
+    {
       "id": "pagecarriere-d3087d24d63f701a",
       "titre": "Senior Visual Designer (x/f/m)",
       "entreprise": "Doctolib",
@@ -1339,37 +1367,37 @@
   ],
   "tendances": [
     {
-      "nom": "5 à 8 ans en stratégie social media",
-      "pct": 1
-    },
-    {
-      "nom": "Montage vidéo (y compris avec IA)",
-      "pct": 1
-    },
-    {
-      "nom": "Meta Business, Google Ads",
-      "pct": 1
-    },
-    {
-      "nom": "Anglais",
-      "pct": 1
-    },
-    {
-      "nom": "Disponible week-ends, déplacements",
-      "pct": 1
-    },
-    {
       "nom": "Adobe Creative Cloud, Canva, CapCut",
+      "pct": 1
+    },
+    {
+      "nom": "Agorapulse, Meta Business Suite",
+      "pct": 1
+    },
+    {
+      "nom": "2 à 5 ans d'expérience",
+      "pct": 1
+    },
+    {
+      "nom": "Soirées et week-ends ponctuels",
+      "pct": 1
+    },
+    {
+      "nom": "À lire sur l'annonce",
+      "pct": 1
+    },
+    {
+      "nom": "Cinema 4D",
       "pct": 1
     }
   ],
-  "conseil": "Nouvelle offre à saisir : « Monteur Vidéo Social First — Création & Prod - €36.000 - €40.000 Par An » chez Horace (50 %). Postule aujourd'hui, tant qu'elle est fraîche.",
-  "derniereVeille": "2026-12-26T00:50+01:00",
+  "conseil": "Nouvelle offre à saisir : « Tiktok Reels Content Creator - €38.000 Par An » chez Horace (50 %). Postule aujourd'hui, tant qu'elle est fraîche.",
+  "derniereVeille": "2026-12-26T13:42+01:00",
   "sources": [
     {
       "nom": "Pages carrière",
       "statut": "ok",
-      "lues": 741,
+      "lues": 740,
       "offres": 0,
       "entreprises": [
         "Jellyfish (ashby)",
@@ -1404,8 +1432,8 @@
     {
       "nom": "Jobijoba",
       "statut": "ok",
-      "lues": 280,
-      "offres": 4
+      "lues": 282,
+      "offres": 3
     },
     {
       "nom": "Arbeitnow",
