@@ -1,5 +1,5 @@
 {
-  "miseAJour": "2026-12-26",
+  "miseAJour": "2026-12-27",
   "exemple": false,
   "offres": [
     {
@@ -1185,6 +1185,24 @@
       "publiee": "2026-12-25"
     },
     {
+      "id": "jobijoba-681124c6ac280cd5",
+      "titre": "Social Media Manager & Content Creator F/H/X",
+      "entreprise": "Garance",
+      "contrat": "",
+      "lieu": "Paris 2ème",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/f3ac641e9d0bde201a7c041d28bd8ece",
+      "source": "Jobijoba",
+      "reperee": "2026-12-27T13:53+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Content creator",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-26"
+    },
+    {
       "id": "pagecarriere-d3087d24d63f701a",
       "titre": "Senior Visual Designer (x/f/m)",
       "entreprise": "Doctolib",
@@ -1391,8 +1409,8 @@
       "pct": 1
     }
   ],
-  "conseil": "Nouvelle offre à saisir : « Tiktok Reels Content Creator - €38.000 Par An » chez Horace (50 %). Postule aujourd'hui, tant qu'elle est fraîche.",
-  "derniereVeille": "2026-12-26T20:19+01:00",
+  "conseil": "Nouvelle offre à saisir : « Social Media Manager & Content Creator F/H/X » chez Garance (50 %). Postule aujourd'hui, tant qu'elle est fraîche.",
+  "derniereVeille": "2026-12-27T13:53+01:00",
   "sources": [
     {
       "nom": "Pages carrière",
@@ -1432,8 +1450,8 @@
     {
       "nom": "Jobijoba",
       "statut": "ok",
-      "lues": 288,
-      "offres": 0
+      "lues": 289,
+      "offres": 1
     },
     {
       "nom": "Arbeitnow",
