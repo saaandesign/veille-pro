@@ -1,32 +1,7 @@
 {
-  "miseAJour": "2026-12-27",
+  "miseAJour": "2026-12-28",
   "exemple": false,
   "offres": [
-    {
-      "id": "jobijoba-5567e49c429081f150eaf09798e6f7f2",
-      "titre": "Chargé de communication numérique",
-      "entreprise": "Mairie de Versailles",
-      "contrat": "Fonction publique (titulaire ou contractuel)",
-      "lieu": "Versailles (78), 27 km de Rambouillet",
-      "teletravail": false,
-      "publiee": "2026-12-07",
-      "match": 82,
-      "lien": "https://www.emploi-territorial.fr/offre/o078261207000067-charge-communication-numerique",
-      "pourquoi": "Réseaux sociaux (dont TikTok et YouTube) et création de vidéos, animations et photos : très proche de ton quotidien. 2 à 5 ans demandés, outils que tu maîtrises (Adobe, CapCut).",
-      "missions": [
-        "Co-administrer les réseaux sociaux, le site et l'appli de la Ville",
-        "Créer des vidéos, animations, photos et articles",
-        "Suivre les statistiques et l'e-réputation",
-        "Monter des opérations spéciales (jeux-concours)"
-      ],
-      "attendus": [
-        "Adobe Creative Cloud, Canva, CapCut",
-        "Agorapulse, Meta Business Suite",
-        "2 à 5 ans d'expérience",
-        "Soirées et week-ends ponctuels"
-      ],
-      "angle": "Montre 2 ou 3 formats courts institutionnels ou événementiels et insiste sur ta capacité à tourner et monter seul."
-    },
     {
       "id": "jobijoba-45d659686e2f3a7437201f2e195d6e83",
       "titre": "Chargé(e) de communication",
@@ -1203,6 +1178,60 @@
       "publiee": "2026-12-26"
     },
     {
+      "id": "jobijoba-04e17d6b2a09e966",
+      "titre": "Monteur Graphiste (F/H) - €30.000 Par An",
+      "entreprise": "Kto",
+      "contrat": "",
+      "lieu": "Boulogne-Billancourt",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/057580d17d4eedb910a3db7480583a92",
+      "source": "Jobijoba",
+      "reperee": "2026-12-28T17:14+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-27"
+    },
+    {
+      "id": "jobijoba-34ba79688a58ef62",
+      "titre": "Graphiste / Brand Designer / Onlylyon & Co – H/F - €33.000 - €35.000 Par An",
+      "entreprise": "Onlylyon & Co",
+      "contrat": "",
+      "lieu": "Gentilly",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/06cd40fbe526e4cd566c005c187674a1",
+      "source": "Jobijoba",
+      "reperee": "2026-12-28T17:14+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Brand designer",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-27"
+    },
+    {
+      "id": "jobijoba-e2e80f03df60c586",
+      "titre": "Directeur/Directrice Artistique Digital (H/F) En Cdi À Marseille - €40.000 - €45.000 Par An",
+      "entreprise": "Jalis",
+      "contrat": "CDI",
+      "lieu": "Le Pré-Saint-Gervais",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/6f9bfbed8bda50aa743e8d203421d984",
+      "source": "Jobijoba",
+      "reperee": "2026-12-28T17:14+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directrice artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-27"
+    },
+    {
       "id": "pagecarriere-d3087d24d63f701a",
       "titre": "Senior Visual Designer (x/f/m)",
       "entreprise": "Doctolib",
@@ -1385,37 +1414,37 @@
   ],
   "tendances": [
     {
-      "nom": "Adobe Creative Cloud, Canva, CapCut",
-      "pct": 1
-    },
-    {
-      "nom": "Agorapulse, Meta Business Suite",
-      "pct": 1
-    },
-    {
-      "nom": "2 à 5 ans d'expérience",
-      "pct": 1
-    },
-    {
-      "nom": "Soirées et week-ends ponctuels",
-      "pct": 1
-    },
-    {
       "nom": "À lire sur l'annonce",
       "pct": 1
     },
     {
       "nom": "Cinema 4D",
       "pct": 1
+    },
+    {
+      "nom": "Magnific",
+      "pct": 1
+    },
+    {
+      "nom": "3D",
+      "pct": 1
+    },
+    {
+      "nom": "IA générative",
+      "pct": 1
+    },
+    {
+      "nom": "6 ans d'expérience minimum",
+      "pct": 1
     }
   ],
-  "conseil": "Nouvelle offre à saisir : « Social Media Manager & Content Creator F/H/X » chez Garance (50 %). Postule aujourd'hui, tant qu'elle est fraîche.",
-  "derniereVeille": "2026-12-27T20:30+01:00",
+  "conseil": "Nouvelle offre à saisir : « Monteur Graphiste (F/H) - €30.000 Par An » chez Kto (50 %). Postule aujourd'hui, tant qu'elle est fraîche.",
+  "derniereVeille": "2026-12-28T17:14+01:00",
   "sources": [
     {
       "nom": "Pages carrière",
       "statut": "ok",
-      "lues": 740,
+      "lues": 730,
       "offres": 0,
       "entreprises": [
         "Jellyfish (ashby)",
@@ -1450,8 +1479,8 @@
     {
       "nom": "Jobijoba",
       "statut": "ok",
-      "lues": 288,
-      "offres": 0
+      "lues": 279,
+      "offres": 3
     },
     {
       "nom": "Arbeitnow",
