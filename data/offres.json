@@ -1466,6 +1466,24 @@
         "Ta zone"
       ],
       "publiee": "2026-12-25"
+    },
+    {
+      "id": "arbeitnow-d1b37636a94e7cb9",
+      "titre": "Setter Instagram / Community Manager confirmé (H/F)",
+      "entreprise": "Eva Travel",
+      "contrat": "Freelance",
+      "lieu": "Paris",
+      "teletravail": true,
+      "match": 30,
+      "lien": "https://www.arbeitnow.fr/jobs/companies/eva-travel/setter-instagram-community-manager-confirme-h-f-paris-348926",
+      "source": "Arbeitnow",
+      "reperee": "2026-12-29T22:47+01:00",
+      "famille": "social",
+      "motsTrouves": [
+        "Community manager",
+        "Télétravail"
+      ],
+      "publiee": "2026-12-29"
     }
   ],
   "tendances": [
@@ -1494,13 +1512,13 @@
       "pct": 1
     }
   ],
-  "conseil": "Nouvelle offre à saisir : « AI Creative Production Lead – Media & Social » chez Jellyfish (69 %). Postule aujourd'hui, tant qu'elle est fraîche.",
-  "derniereVeille": "2026-12-29T15:52+01:00",
+  "conseil": "Nouvelle offre à saisir : « Setter Instagram / Community Manager confirmé (H/F) » chez Eva Travel (30 %). Postule aujourd'hui, tant qu'elle est fraîche.",
+  "derniereVeille": "2026-12-29T22:47+01:00",
   "sources": [
     {
       "nom": "Pages carrière",
       "statut": "ok",
-      "lues": 734,
+      "lues": 735,
       "offres": 0,
       "entreprises": [
         "Jellyfish (ashby)",
@@ -1535,14 +1553,14 @@
     {
       "nom": "Jobijoba",
       "statut": "ok",
-      "lues": 279,
+      "lues": 289,
       "offres": 0
     },
     {
       "nom": "Arbeitnow",
       "statut": "ok",
       "lues": 900,
-      "offres": 0
+      "offres": 1
     }
   ],
   "motsClesProfil": []
