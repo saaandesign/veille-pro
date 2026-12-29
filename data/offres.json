@@ -1,5 +1,5 @@
 {
-  "miseAJour": "2026-12-28",
+  "miseAJour": "2026-12-29",
   "exemple": false,
   "offres": [
     {
@@ -91,6 +91,26 @@
         "Motion apprécié"
       ],
       "angle": "Envoie un portfolio de projets réalisés par toi à hr@emraude.com, avec un exemple de motion."
+    },
+    {
+      "id": "arbeitnow-01263c21d760b90c",
+      "titre": "AI Creative Production Lead – Media & Social",
+      "entreprise": "Jellyfish",
+      "contrat": "CDI",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 69,
+      "lien": "https://www.arbeitnow.fr/jobs/companies/jellyfish/ai-creative-production-lead-media-social-paris-495294",
+      "source": "Arbeitnow",
+      "reperee": "2026-12-29T01:55+01:00",
+      "famille": "motion-ia",
+      "motsTrouves": [
+        "Ai creative",
+        "Figma",
+        "IA générative",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-28"
     },
     {
       "id": "jobijoba-c7f3b3578fe944a6",
@@ -1232,6 +1252,42 @@
       "publiee": "2026-12-27"
     },
     {
+      "id": "jobijoba-e35a1d3f516a812f",
+      "titre": "Cdi - Directeur Artistique Middle F/H/Nb",
+      "entreprise": "Arsenal",
+      "contrat": "CDI",
+      "lieu": "Gentilly",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/5cecc013cbb04051d63426dab8d0ce56",
+      "source": "Jobijoba",
+      "reperee": "2026-12-29T01:55+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-28"
+    },
+    {
+      "id": "jobijoba-e9573ca108139b5a",
+      "titre": "Assistant.e Directrice Artistique - HOPSCOTCH LUXE H/F",
+      "entreprise": "Hopscotch",
+      "contrat": "",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/678c457b02126791c67fc9ebe41f0315",
+      "source": "Jobijoba",
+      "reperee": "2026-12-29T01:55+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directrice artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-28"
+    },
+    {
       "id": "pagecarriere-d3087d24d63f701a",
       "titre": "Senior Visual Designer (x/f/m)",
       "entreprise": "Doctolib",
@@ -1414,6 +1470,10 @@
   ],
   "tendances": [
     {
+      "nom": "IA générative",
+      "pct": 2
+    },
+    {
       "nom": "À lire sur l'annonce",
       "pct": 1
     },
@@ -1430,16 +1490,12 @@
       "pct": 1
     },
     {
-      "nom": "IA générative",
-      "pct": 1
-    },
-    {
       "nom": "6 ans d'expérience minimum",
       "pct": 1
     }
   ],
-  "conseil": "Nouvelle offre à saisir : « Monteur Graphiste (F/H) - €30.000 Par An » chez Kto (50 %). Postule aujourd'hui, tant qu'elle est fraîche.",
-  "derniereVeille": "2026-12-28T17:14+01:00",
+  "conseil": "Nouvelle offre à saisir : « AI Creative Production Lead – Media & Social » chez Jellyfish (69 %). Postule aujourd'hui, tant qu'elle est fraîche.",
+  "derniereVeille": "2026-12-29T01:55+01:00",
   "sources": [
     {
       "nom": "Pages carrière",
@@ -1479,14 +1535,14 @@
     {
       "nom": "Jobijoba",
       "statut": "ok",
-      "lues": 279,
-      "offres": 3
+      "lues": 289,
+      "offres": 2
     },
     {
       "nom": "Arbeitnow",
       "statut": "ok",
       "lues": 900,
-      "offres": 0
+      "offres": 1
     }
   ],
   "motsClesProfil": []
