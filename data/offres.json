@@ -1470,6 +1470,24 @@
       "publiee": "2026-12-27"
     },
     {
+      "id": "jobijoba-b7c3e08497317ad8",
+      "titre": "Vidéaste (H/F)",
+      "entreprise": "Triangle Intérim Solutions RH Service Recrutement",
+      "contrat": "CDI",
+      "lieu": "Cergy",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/ff3617193a73f20ca87730eea581d53b",
+      "source": "Jobijoba",
+      "reperee": "2026-12-30T21:39+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Vidéaste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-28"
+    },
+    {
       "id": "pagecarriere-d3087d24d63f701a",
       "titre": "Senior Visual Designer (x/f/m)",
       "entreprise": "Doctolib",
@@ -1694,13 +1712,13 @@
       "pct": 1
     }
   ],
-  "conseil": "Nouvelle offre à saisir : « Vidéaste / Monteur / Motion Designer (H/F) » chez Banque De France (65 %). Postule aujourd'hui, tant qu'elle est fraîche.",
-  "derniereVeille": "2026-12-30T15:00+01:00",
+  "conseil": "Nouvelle offre à saisir : « Vidéaste (H/F) » chez Triangle Intérim Solutions RH Service Recrutement (50 %). Postule aujourd'hui, tant qu'elle est fraîche.",
+  "derniereVeille": "2026-12-30T21:39+01:00",
   "sources": [
     {
       "nom": "Pages carrière",
       "statut": "ok",
-      "lues": 743,
+      "lues": 738,
       "offres": 0,
       "entreprises": [
         "Jellyfish (ashby)",
@@ -1735,8 +1753,8 @@
     {
       "nom": "Jobijoba",
       "statut": "ok",
-      "lues": 280,
-      "offres": 10
+      "lues": 283,
+      "offres": 1
     },
     {
       "nom": "Arbeitnow",
