@@ -1,5 +1,5 @@
 {
-  "miseAJour": "2026-12-29",
+  "miseAJour": "2026-12-30",
   "exemple": false,
   "offres": [
     {
@@ -239,6 +239,42 @@
       "publiee": "2026-12-24"
     },
     {
+      "id": "jobijoba-b5ca46dc2606199a",
+      "titre": "Vidéaste / Monteur / Motion Designer (H/F)",
+      "entreprise": "Banque De France",
+      "contrat": "CDD",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 65,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/1991271faa0d454386664461344f14ee",
+      "source": "Jobijoba",
+      "reperee": "2026-12-30T15:00+01:00",
+      "famille": "motion",
+      "motsTrouves": [
+        "Motion designer",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-30"
+    },
+    {
+      "id": "jobijoba-0a072f2ccfb2a2d8",
+      "titre": "Digital Learning Manager: Motion Design & E‑learning - €22.000 - €28.000 Par An - Sans Expérience",
+      "entreprise": "Le Bahut by iA",
+      "contrat": "",
+      "lieu": "Montrouge",
+      "teletravail": false,
+      "match": 65,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/2305a4f380dc51613c3ea18837056c3e",
+      "source": "Jobijoba",
+      "reperee": "2026-12-30T15:00+01:00",
+      "famille": "motion",
+      "motsTrouves": [
+        "Motion design",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-29"
+    },
+    {
       "id": "jobijoba-c16bb9e886bed2d0c1d020132a019d26",
       "titre": "Chargé(e) de communication",
       "entreprise": "Mairie du Mesnil-Saint-Denis",
@@ -260,6 +296,44 @@
         "Horaires variables selon les événements"
       ],
       "angle": "Propose de prendre en main les réseaux et la vidéo de la ville."
+    },
+    {
+      "id": "jobijoba-0fcbc97856178481",
+      "titre": "Ia Content Creator - €3.000 - €5.000 Par Mois",
+      "entreprise": "MyFitRace",
+      "contrat": "",
+      "lieu": "Gentilly",
+      "teletravail": false,
+      "match": 60,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/6290715b7ce5cb297a9e3805607d9c73",
+      "source": "Jobijoba",
+      "reperee": "2026-12-30T15:00+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Content creator",
+        "IA générative",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-29"
+    },
+    {
+      "id": "jobijoba-23c86b6e945c3c0a",
+      "titre": "Directeur Artistique 3D pour l'Architecture (H/F)",
+      "entreprise": "Asap.Work",
+      "contrat": "CDI",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 54,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/4c5590db6680adf2f9b5cb60419fad41",
+      "source": "Jobijoba",
+      "reperee": "2026-12-30T15:00+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "3D",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-26"
     },
     {
       "id": "jobijoba-2bcd385985aa796d",
@@ -1288,6 +1362,114 @@
       "publiee": "2026-12-28"
     },
     {
+      "id": "jobijoba-84483a7d68d8bf07",
+      "titre": "Directeur artistique Chef de Projet Paris H/F",
+      "entreprise": "Vene Recrutement et Intérim",
+      "contrat": "CDD",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/cdd179faa53cb01ebc42331080ce9ea7",
+      "source": "Jobijoba",
+      "reperee": "2026-12-30T15:00+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-30"
+    },
+    {
+      "id": "jobijoba-3e7cbf9a6a76fe18",
+      "titre": "Photographe / Vidéaste - Secteur Bâtiment (H/F) - €1.900 - €2.250 Par Mois",
+      "entreprise": "France Travail",
+      "contrat": "",
+      "lieu": "Montrouge",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/ba7e178f86e87565262b122713dd8a60",
+      "source": "Jobijoba",
+      "reperee": "2026-12-30T15:00+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Vidéaste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-29"
+    },
+    {
+      "id": "jobijoba-7d7350ed0ec5b434",
+      "titre": "Graphiste H/F - Cdd - €35.000 - €38.000 Par An",
+      "entreprise": "Hellio",
+      "contrat": "CDD",
+      "lieu": "Asnières-sur-Seine",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/415927e5abca4a93291a0b2627afea00",
+      "source": "Jobijoba",
+      "reperee": "2026-12-30T15:00+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-29"
+    },
+    {
+      "id": "jobijoba-7e38d27d83d46e65",
+      "titre": "Assistant Directeur Artistique - €900 Par Mois",
+      "entreprise": "CTZAR",
+      "contrat": "",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/a79c14e9f6803914089b956d5995da41",
+      "source": "Jobijoba",
+      "reperee": "2026-12-30T15:00+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-29"
+    },
+    {
+      "id": "jobijoba-d9a3aa296c308744",
+      "titre": "Remote Community Manager & Content Creator (Freelance) - €2.000 - €3.000 Par Mois - À Distance",
+      "entreprise": "Merraki Studio",
+      "contrat": "Freelance",
+      "lieu": "Gentilly",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/6b0985e16d3637e7f3437ee8f9fda4ed",
+      "source": "Jobijoba",
+      "reperee": "2026-12-30T15:00+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Content creator",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-29"
+    },
+    {
+      "id": "jobijoba-a6b739f54bc43564",
+      "titre": "Graphiste H/F",
+      "entreprise": "Premier Ministre",
+      "contrat": "",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/139abfacab59b257de543e055906eaac",
+      "source": "Jobijoba",
+      "reperee": "2026-12-30T15:00+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-27"
+    },
+    {
       "id": "pagecarriere-d3087d24d63f701a",
       "titre": "Senior Visual Designer (x/f/m)",
       "entreprise": "Doctolib",
@@ -1489,6 +1671,10 @@
   "tendances": [
     {
       "nom": "IA générative",
+      "pct": 3
+    },
+    {
+      "nom": "3D",
       "pct": 2
     },
     {
@@ -1504,21 +1690,17 @@
       "pct": 1
     },
     {
-      "nom": "3D",
-      "pct": 1
-    },
-    {
       "nom": "6 ans d'expérience minimum",
       "pct": 1
     }
   ],
-  "conseil": "Nouvelle offre à saisir : « Setter Instagram / Community Manager confirmé (H/F) » chez Eva Travel (30 %). Postule aujourd'hui, tant qu'elle est fraîche.",
-  "derniereVeille": "2026-12-29T22:47+01:00",
+  "conseil": "Nouvelle offre à saisir : « Vidéaste / Monteur / Motion Designer (H/F) » chez Banque De France (65 %). Postule aujourd'hui, tant qu'elle est fraîche.",
+  "derniereVeille": "2026-12-30T15:00+01:00",
   "sources": [
     {
       "nom": "Pages carrière",
       "statut": "ok",
-      "lues": 735,
+      "lues": 743,
       "offres": 0,
       "entreprises": [
         "Jellyfish (ashby)",
@@ -1553,14 +1735,14 @@
     {
       "nom": "Jobijoba",
       "statut": "ok",
-      "lues": 289,
-      "offres": 0
+      "lues": 280,
+      "offres": 10
     },
     {
       "nom": "Arbeitnow",
       "statut": "ok",
       "lues": 900,
-      "offres": 1
+      "offres": 0
     }
   ],
   "motsClesProfil": []
