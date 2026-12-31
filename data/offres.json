@@ -1481,6 +1481,24 @@
       "publiee": "2026-12-30"
     },
     {
+      "id": "jobijoba-a181c0e073821971",
+      "titre": "Cdi - Directeur Artistique Middle F/H/Nb",
+      "entreprise": "Altavia Group",
+      "contrat": "CDI",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/663db659ed7718021921851a0746b513",
+      "source": "Jobijoba",
+      "reperee": "2026-12-31T22:18+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-31"
+    },
+    {
       "id": "pagecarriere-d3087d24d63f701a",
       "titre": "Senior Visual Designer (x/f/m)",
       "entreprise": "Doctolib",
@@ -1705,13 +1723,13 @@
       "pct": 1
     }
   ],
-  "conseil": "Nouvelle offre à saisir : « Brand Designer junior H/F » chez Bforbank (50 %). Postule aujourd'hui, tant qu'elle est fraîche.",
-  "derniereVeille": "2026-12-31T15:16+01:00",
+  "conseil": "Nouvelle offre à saisir : « Cdi - Directeur Artistique Middle F/H/Nb » chez Altavia Group (50 %). Postule aujourd'hui, tant qu'elle est fraîche.",
+  "derniereVeille": "2026-12-31T22:18+01:00",
   "sources": [
     {
       "nom": "Pages carrière",
       "statut": "ok",
-      "lues": 739,
+      "lues": 740,
       "offres": 0,
       "entreprises": [
         "Jellyfish (ashby)",
@@ -1747,12 +1765,12 @@
       "nom": "Jobijoba",
       "statut": "ok",
       "lues": 280,
-      "offres": 2
+      "offres": 1
     },
     {
       "nom": "Arbeitnow",
       "statut": "ok",
-      "lues": 889,
+      "lues": 900,
       "offres": 0
     }
   ],
