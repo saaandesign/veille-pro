@@ -1,27 +1,7 @@
 {
-  "miseAJour": "2026-12-30",
+  "miseAJour": "2026-12-31",
   "exemple": false,
   "offres": [
-    {
-      "id": "jobijoba-45d659686e2f3a7437201f2e195d6e83",
-      "titre": "Chargé(e) de communication",
-      "entreprise": "SOLIHA",
-      "contrat": "CDI",
-      "lieu": "Magny-les-Hameaux (78), 19 km de Rambouillet",
-      "teletravail": false,
-      "publiee": "2026-12-10",
-      "match": 72,
-      "lien": "https://www.jobijoba.com/fr/redirect/offer/54/45d659686e2f3a7437201f2e195d6e83",
-      "pourquoi": "CDI tout récent avec création de vidéos dans les missions, dans une association de l'habitat. Annonce complète non lisible automatiquement : à vérifier en ouvrant le lien.",
-      "missions": [
-        "Communication de l'association",
-        "Création de vidéos"
-      ],
-      "attendus": [
-        "À lire sur l'annonce"
-      ],
-      "angle": "Postule vite (4 jours) avec un portfolio qui mêle print, réseaux et vidéo."
-    },
     {
       "id": "jobijoba-8a40c388a17505bb",
       "titre": "GRAPHISTE - ASSISTANT DA (F/H/X)",
@@ -273,29 +253,6 @@
         "Ta zone"
       ],
       "publiee": "2026-12-29"
-    },
-    {
-      "id": "jobijoba-c16bb9e886bed2d0c1d020132a019d26",
-      "titre": "Chargé(e) de communication",
-      "entreprise": "Mairie du Mesnil-Saint-Denis",
-      "contrat": "Fonction publique",
-      "lieu": "Le Mesnil-Saint-Denis (78), 13 km de Rambouillet",
-      "teletravail": false,
-      "publiee": "2026-12-10",
-      "match": 62,
-      "lien": "https://www.emploi-territorial.fr/offre/o078261104001500-charge-e-communication",
-      "pourquoi": "Le plus proche de Rambouillet. Republiée le 10 décembre, mais première parution le 4 novembre : sans doute peu de candidats retenus. Poste généraliste (supports, web, protocole).",
-      "missions": [
-        "Supports de communication et charte graphique",
-        "Communication web et numérique",
-        "Communication institutionnelle et protocole"
-      ],
-      "attendus": [
-        "Outils informatiques",
-        "Organisation",
-        "Horaires variables selon les événements"
-      ],
-      "angle": "Propose de prendre en main les réseaux et la vidéo de la ville."
     },
     {
       "id": "jobijoba-0fcbc97856178481",
@@ -1488,6 +1445,42 @@
       "publiee": "2026-12-28"
     },
     {
+      "id": "jobijoba-5a78b97e52d41947",
+      "titre": "Brand Designer junior H/F",
+      "entreprise": "Bforbank",
+      "contrat": "Freelance",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/9032c385b5844a87f7492f76ff82b23d",
+      "source": "Jobijoba",
+      "reperee": "2026-12-31T15:16+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Brand designer",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-31"
+    },
+    {
+      "id": "jobijoba-0b5f3051f683f82b",
+      "titre": "Graphiste Social Media (H/F) – Freelance",
+      "entreprise": "hello-travel",
+      "contrat": "Freelance",
+      "lieu": "Paris",
+      "teletravail": false,
+      "match": 50,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/2f8cf241d8d1f9ffe867117abfea4b23",
+      "source": "Jobijoba",
+      "reperee": "2026-12-31T15:16+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Graphiste",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-30"
+    },
+    {
       "id": "pagecarriere-d3087d24d63f701a",
       "titre": "Senior Visual Designer (x/f/m)",
       "entreprise": "Doctolib",
@@ -1696,10 +1689,6 @@
       "pct": 2
     },
     {
-      "nom": "À lire sur l'annonce",
-      "pct": 1
-    },
-    {
       "nom": "Cinema 4D",
       "pct": 1
     },
@@ -1710,15 +1699,19 @@
     {
       "nom": "6 ans d'expérience minimum",
       "pct": 1
+    },
+    {
+      "nom": "Contenu visuel et vidéo",
+      "pct": 1
     }
   ],
-  "conseil": "Nouvelle offre à saisir : « Vidéaste (H/F) » chez Triangle Intérim Solutions RH Service Recrutement (50 %). Postule aujourd'hui, tant qu'elle est fraîche.",
-  "derniereVeille": "2026-12-30T21:39+01:00",
+  "conseil": "Nouvelle offre à saisir : « Brand Designer junior H/F » chez Bforbank (50 %). Postule aujourd'hui, tant qu'elle est fraîche.",
+  "derniereVeille": "2026-12-31T15:16+01:00",
   "sources": [
     {
       "nom": "Pages carrière",
       "statut": "ok",
-      "lues": 738,
+      "lues": 739,
       "offres": 0,
       "entreprises": [
         "Jellyfish (ashby)",
@@ -1753,13 +1746,13 @@
     {
       "nom": "Jobijoba",
       "statut": "ok",
-      "lues": 283,
-      "offres": 1
+      "lues": 280,
+      "offres": 2
     },
     {
       "nom": "Arbeitnow",
       "statut": "ok",
-      "lues": 900,
+      "lues": 889,
       "offres": 0
     }
   ],
