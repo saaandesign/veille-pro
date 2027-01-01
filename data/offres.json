@@ -1,5 +1,5 @@
 {
-  "miseAJour": "2026-12-31",
+  "miseAJour": "2027-01-01",
   "exemple": false,
   "offres": [
     {
@@ -145,24 +145,6 @@
         "Ta zone"
       ],
       "publiee": "2026-12-16"
-    },
-    {
-      "id": "jobijoba-16242a5c959fb2a7",
-      "titre": "Graphiste - Motion - Designer H/F",
-      "entreprise": "Cdg 69",
-      "contrat": "CDI",
-      "lieu": "Essonne",
-      "teletravail": false,
-      "match": 65,
-      "lien": "https://www.jobijoba.com/fr/annonce/54/4674ab2a62b4c135b8ff4938efd671e2",
-      "source": "Jobijoba",
-      "reperee": "2026-12-23T15:35+01:00",
-      "famille": "motion",
-      "motsTrouves": [
-        "Motion",
-        "Ta zone"
-      ],
-      "publiee": "2026-12-11"
     },
     {
       "id": "jobijoba-36055c0d7203f703",
@@ -777,42 +759,6 @@
         "Ta zone"
       ],
       "publiee": "2026-12-15"
-    },
-    {
-      "id": "jobijoba-d7c46c3b1f7cefee",
-      "titre": "Photographe- Vidéaste- Monteur (h/f)",
-      "entreprise": "Cdg 69",
-      "contrat": "CDI",
-      "lieu": "Val-de-Marne",
-      "teletravail": false,
-      "match": 50,
-      "lien": "https://www.jobijoba.com/fr/annonce/54/bd96003efc0f3223c573310a3b1e4deb",
-      "source": "Jobijoba",
-      "reperee": "2026-12-23T15:35+01:00",
-      "famille": "brand-video",
-      "motsTrouves": [
-        "Vidéaste",
-        "Ta zone"
-      ],
-      "publiee": "2026-12-11"
-    },
-    {
-      "id": "jobijoba-1ffc73281e0f8f37",
-      "titre": "Community Manager & Content Creator",
-      "entreprise": "kawa-coffee",
-      "contrat": "",
-      "lieu": "Paris",
-      "teletravail": false,
-      "match": 50,
-      "lien": "https://www.jobijoba.com/fr/annonce/54/db7417ed66b25186ce2e407160de14ed",
-      "source": "Jobijoba",
-      "reperee": "2026-12-23T15:35+01:00",
-      "famille": "brand-video",
-      "motsTrouves": [
-        "Content creator",
-        "Ta zone"
-      ],
-      "publiee": "2026-12-11"
     },
     {
       "id": "arbeitnow-fb7e2f663694be5a",
@@ -1661,6 +1607,42 @@
       "publiee": "2026-12-23"
     },
     {
+      "id": "jobijoba-a86c694e495a1dcc",
+      "titre": "Directeur Artistique Senior -- Campagnes 360 Santé",
+      "entreprise": "Havas Business Science",
+      "contrat": "",
+      "lieu": "Puteaux",
+      "teletravail": false,
+      "match": 40,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/ccfb21b0d6f43846059dc4bff2981e4e",
+      "source": "Jobijoba",
+      "reperee": "2027-01-01T15:49+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-29"
+    },
+    {
+      "id": "jobijoba-1693fa9b0cfce87e",
+      "titre": "DIRECTEUR ARTISTIQUE (CONFIRMÉ / SENIOR) - F/H",
+      "entreprise": "Havas Business Science",
+      "contrat": "",
+      "lieu": "Puteaux",
+      "teletravail": false,
+      "match": 40,
+      "lien": "https://www.jobijoba.com/fr/annonce/54/81902f6ba9f1baecf349e0e7c72944ce",
+      "source": "Jobijoba",
+      "reperee": "2027-01-01T15:49+01:00",
+      "famille": "brand-video",
+      "motsTrouves": [
+        "Directeur artistique",
+        "Ta zone"
+      ],
+      "publiee": "2026-12-28"
+    },
+    {
       "id": "arbeitnow-fb8bc533de1abd06",
       "titre": "Social Media Manager",
       "entreprise": "Joko",
@@ -1723,8 +1705,8 @@
       "pct": 1
     }
   ],
-  "conseil": "Nouvelle offre à saisir : « Cdi - Directeur Artistique Middle F/H/Nb » chez Altavia Group (50 %). Postule aujourd'hui, tant qu'elle est fraîche.",
-  "derniereVeille": "2026-12-31T22:18+01:00",
+  "conseil": "Nouvelle offre à saisir : « Directeur Artistique Senior -- Campagnes 360 Santé » chez Havas Business Science (40 %). Postule aujourd'hui, tant qu'elle est fraîche.",
+  "derniereVeille": "2027-01-01T15:49+01:00",
   "sources": [
     {
       "nom": "Pages carrière",
@@ -1764,13 +1746,13 @@
     {
       "nom": "Jobijoba",
       "statut": "ok",
-      "lues": 280,
-      "offres": 1
+      "lues": 284,
+      "offres": 2
     },
     {
       "nom": "Arbeitnow",
       "statut": "ok",
-      "lues": 900,
+      "lues": 897,
       "offres": 0
     }
   ],
