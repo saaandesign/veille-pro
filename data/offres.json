@@ -1,5 +1,5 @@
 {
-  "miseAJour": "2027-01-01",
+  "miseAJour": "2027-01-02",
   "exemple": false,
   "offres": [
     {
@@ -23,54 +23,6 @@
         "Ta zone"
       ],
       "publiee": "2026-12-19"
-    },
-    {
-      "id": "jobijoba-0fa4d07356c5bd697333c42daa49b43e",
-      "titre": "Social Media & Content Manager",
-      "entreprise": "Léon Grosse (BTP)",
-      "contrat": "Non précisé (probablement CDI)",
-      "lieu": "Versailles (78), 27 km de Rambouillet",
-      "teletravail": false,
-      "publiee": "2026-12-12",
-      "match": 70,
-      "lien": "https://www.jobijoba.com/fr/annonce/54/0fa4d07356c5bd697333c42daa49b43e",
-      "pourquoi": "Stratégie social media, production texte/photo/vidéo et campagnes sponsorisées pour un groupe de 3 000 personnes. 6 ans minimum demandés : à tenter si tu comptes tes années indépendant et Ogilvy.",
-      "missions": [
-        "Stratégie social media et calendrier éditorial",
-        "Piloter la production photo et vidéo",
-        "Campagnes sponsorisées",
-        "Programme d'ambassadeurs salariés"
-      ],
-      "attendus": [
-        "6 ans d'expérience minimum",
-        "Contenu visuel et vidéo",
-        "Pilotage par les KPI"
-      ],
-      "angle": "Présente-toi comme quelqu'un qui pilote ET produit, avec des résultats chiffrés."
-    },
-    {
-      "id": "remotefr-emraude-da-digital",
-      "titre": "Directeur artistique digital UX/UI",
-      "entreprise": "Emraude (agence, clients luxe)",
-      "contrat": "Freelance",
-      "lieu": "100 % télétravail",
-      "teletravail": true,
-      "publiee": "2026-12-12",
-      "match": 70,
-      "lien": "https://remotefr.com/emploi-teletravail/directeur-artistique-digital--directrice-artistique-digitale--uxui--expriences-interactives-recQ1H2slUOM8Zgra",
-      "pourquoi": "Freelance 100 % à distance, 3,5 à 5 jours par semaine, en DA pour des formations digitales de marques de luxe. Demande surtout de l'UX/UI et Figma : à toi de voir si ça te tente.",
-      "missions": [
-        "Définir l'univers visuel (moodboards 2D/3D)",
-        "Concevoir parcours UX/UI et design systems",
-        "Produire écrans et assets"
-      ],
-      "attendus": [
-        "3 ans de DA digitale",
-        "Figma, Photoshop, Illustrator",
-        "IA créative",
-        "Motion apprécié"
-      ],
-      "angle": "Envoie un portfolio de projets réalisés par toi à hr@emraude.com, avec un exemple de motion."
     },
     {
       "id": "arbeitnow-01263c21d760b90c",
@@ -1733,16 +1685,12 @@
       "pct": 1
     },
     {
-      "nom": "6 ans d'expérience minimum",
-      "pct": 1
-    },
-    {
-      "nom": "Contenu visuel et vidéo",
+      "nom": "Figma",
       "pct": 1
     }
   ],
   "conseil": "Nouvelle offre à saisir : « Monteur Video/Motion Graphics » chez Le Briefing. (65 %). Postule aujourd'hui, tant qu'elle est fraîche.",
-  "derniereVeille": "2027-01-01T22:39+01:00",
+  "derniereVeille": "2027-01-02T14:19+01:00",
   "sources": [
     {
       "nom": "Pages carrière",
@@ -1782,13 +1730,13 @@
     {
       "nom": "Jobijoba",
       "statut": "ok",
-      "lues": 289,
-      "offres": 2
+      "lues": 267,
+      "offres": 0
     },
     {
       "nom": "Arbeitnow",
       "statut": "ok",
-      "lues": 899,
+      "lues": 897,
       "offres": 0
     }
   ],
